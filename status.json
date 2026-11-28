@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-11-28T18:56:00+09:00",
-  "lastOk": "2026-11-28T18:56:00+09:00",
+  "lastRun": "2026-11-29T03:01:00+09:00",
+  "lastOk": "2026-11-29T03:01:00+09:00",
   "failStreak": 0,
-  "latestRaw": "raw/2026/11/28/1856.json",
-  "lastWarning": "ENTERTAINMENT: HTTP 429 https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=ko&gl=KR&ceid=KR:ko"
+  "latestRaw": "raw/2026/11/29/0301.json",
+  "lastWarning": "TECHNOLOGY: HTTP 429 https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGRqTVhZU0FtdHZHZ0pMVWlnQVAB?hl=ko&gl=KR&ceid=KR:ko"
 }
