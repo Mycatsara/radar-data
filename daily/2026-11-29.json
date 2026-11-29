@@ -501,6 +501,228 @@
           "date": "2026-11-28"
         }
       ]
+    },
+    "수원fc 대 충북청주": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": []
+    },
+    "박성웅": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": []
+    },
+    "오윤아": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": [
+        {
+          "title": "오윤아, 4살 연하 남편과 발리서 웨딩 촬영... 손 꼭 잡고 ‘신혼’이네",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/11/27/GA3TIYRRGRRTIYRVMM3DGZJXMU/",
+          "source": "조선일보",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "'재혼' 오윤아, 4세 연하 남편에 꿀 뚝뚝…큰 키·듬직 어깨 '훈훈 피지컬'",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6369055",
+          "source": "뉴스1",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "오윤아, 발리 웨딩드레스 자태 눈길…몸매 관리 비결은 '단백질'",
+          "url": "https://www.newsis.com/view/NISX20261128_0003887149",
+          "source": "뉴시스",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "김용범": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": [
+        {
+          "title": "이 대통령, 자본시장 대전환위 민관 공동위원장안에 “단박에 NO”",
+          "url": "https://www.khan.co.kr/article/202611291125001",
+          "source": "경향신문",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "李대통령, 자본시장대전환위 공동위원장안 거절…\"김용범 원톱\"",
+          "url": "https://www.mt.co.kr/politics/2026/11/29/2026112914014138709",
+          "source": "머니투데이",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "임광현 \"대통령, 자본시장위 민간위원 '원톱'·직보 지시\"",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/6869396_36911.html",
+          "source": "MBC 뉴스",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "박치국": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": [
+        {
+          "title": "두산 양의지 “팀에 남을 생각 99%…유종의 미 거두고 싶어”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725152",
+          "source": "KBS 뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "\"韓 야구에 지면, 일본은 수치스러울 정도 '인프라 격차' 좁히기 전에 상대전적 논할 가치도 없다\" 박찬호 충격 소신 발언 [잠실 현장] - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/29/2026112813021891637",
+          "source": "머니투데이",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "두산, 잠실 고별행사‥'팬들과 마지막 추억을'",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869355_37004.html",
+          "source": "MBC 뉴스",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "hardik pandya": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": [
+        {
+          "title": "Suryakumar Yadav Sends One-Line Message To MI Fans After Rohit Sharma's Appointment As Captain For IPL 2027",
+          "url": "https://sports.ndtv.com/ipl-2027/suryakumar-yadav-sends-one-line-message-to-mi-fans-after-rohit-sharmas-appointment-as-captain-for-ipl-2027-12386805",
+          "source": "NDTV Sports",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Top five oldest captains in IPL history ft. MS Dhoni",
+          "url": "https://khelnow.com/cricket/five-oldest-captains-ipl-history-ft-ms-dhoni",
+          "source": "Khel Now",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Mumbai Indians hand captaincy back to Rohit Sharma after three-year gap",
+          "url": "https://sports.yahoo.com/cricket/articles/mumbai-indians-hand-captaincy-back-064700646.html",
+          "source": "Yahoo Sports",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "대치동 아파트 화재": {
+      "count": 1,
+      "maxTraffic": 10000,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": [
+        {
+          "title": "서울 대치동 아파트서 화재‥70대 부부 사망",
+          "url": "https://imnews.imbc.com/replay/2026/nw1200/article/6869410_36967.html",
+          "source": "MBC 뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "\"둘째 아들이 지적 장애\"… 대치동 아파트 화재로 70대 부모 사망",
+          "url": "https://www.chosun.com/national/national_general/2026/11/29/ZKM3FW2FIRAXVHBB2QTHST7J6Y/",
+          "source": "조선일보",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "대치동 아파트 불로 노부부 사망...인천 선박 충돌",
+          "url": "https://www.ytn.co.kr/_ln/0103_202611291359215859",
+          "source": "YTN",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "울산 대 전북": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": [
+        {
+          "title": "'3연패' 정정용 감독의 각오 \"우리에게 이날 경기는 생존이자 전쟁!\"[현장 인터뷰]",
+          "url": "https://www.chosun.com/sports/football/2026/11/29/GFSDKOJTMM4WINZVMEZTQMBYMI/",
+          "source": "조선일보",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "굿바이 레전드! 'K리그 402경기·월드컵 출전 2회' 이용, 데뷔팀 울산서 마지막 인사...29일 '현대가 더비'서 은퇴식 - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/28/202611281140777597O",
+          "source": "머니투데이",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "울산·전북서 뛴 '레전드' 이용, 29일 '현대가더비'서 은퇴식",
+          "url": "https://www.newsis.com/view/NISX20261128_0003887078",
+          "source": "뉴시스",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "노로바이러스": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": [
+        {
+          "title": "“러시안 ‘굴’렛” 굴 먹고 노로바이러스로 고생…취약한 혈액형은 따로 있다",
+          "url": "https://www.khan.co.kr/article/202611291100001",
+          "source": "경향신문",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "노로바이러스 검출률 상승…개인 위생 주의",
+          "url": "https://news.kbs.co.kr/news/mobile/view/view.do?ncd=8724393",
+          "source": "KBS 뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "추울 때 먹어야 제맛이라더니 “화장실 들락날락”...3주 새 환자 52% 급증한 ‘이 병’ [헬시타임]",
+          "url": "https://www.sedaily.com/article/20120097",
+          "source": "서울경제",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "키움 히어로즈": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-11-29T15:20:00+09:00",
+      "lastSeen": "2026-11-29T15:20:00+09:00",
+      "news": [
+        {
+          "title": "친정 돌아온 서건창, 연말 온정 나눴다! 키움 선수단, 13년째 '사랑 나눔' 실천→서울SOS어린이마을 찾아 500만원 기부 - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/27/2026112719555864878",
+          "source": "머니투데이",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "키움 뜻깊은 봉사활동, 서울SOS어린이마을에 500만원 기부...\"아이들 좋은 추억으로 남길\"",
+          "url": "https://www.chosun.com/sports/baseball/2026/11/27/GY2WKY3GGYYWIYTBMVTGKYZTME/",
+          "source": "조선일보",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "‘올겨울은 서건창과 함께’ 사랑은 히어로즈를 타고!…키움, 13년째 ‘서울SOS어린이마을’서 나눔 행사",
+          "url": "https://www.sportsseoul.com/news/read/1652899",
+          "source": "스포츠서울",
+          "date": "2026-11-29"
+        }
+      ]
     }
   },
   "sections": {
@@ -1650,6 +1872,66 @@
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA0eDl1MXZrLWdXWEFmcUZ2a3hwUlRsVElIZzVIbjVESVN3Y0NjcHgtc2NSdU5yTmx5R2RKaXNCMWNkYjZpSEZtWnVjb1JKckRtWEZPckJ0Slp4M3FkLVdacnpLY3BBaDhfVWc?oc=5",
         "source": "인벤",
         "date": "2026-11-27"
+      },
+      {
+        "title": "LAFC 손흥민 시즌 첫 멀티골‥ 경기 최우수 선수 선정",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5vUWpfN01JVmd1a2lSc3FYQlZINHFTVUZoTUNyM2htMzhrNjlsU1hWY3pOUUJGM2E3UnJqdktkZFZlVnZ6c3RrODYzbHFPdllMR09kdUhRd3lQS1pIb1RxYXQ4UVBVZ2NtWTFFQ25TTUwwOFlfSUHSAXZBVV95cUxNbERKUU5mOHJvMzg5QW0zZW1lZmJUTURPWWRyRnRiWUJYSXZnME5Kc2h6UGtWVEpULWRtYzk4aTRTSDJLdkRKVjdwTk5VTFZ4aEV5a0lsSzhsVVpJczdKb1V1YmVwa0lVb3Blb0lTTDYxR0tRRTl3?oc=5",
+        "source": "MBC 뉴스",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "이강인 73일 만에 시즌 3호 골…AT마드리드 엘체 3-2 격파 견인",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBfRUpqVHhFR3BvLUo5ZUZfSkVHd2xUUFNYc1lBektBMXZtc3cwLVc0d0k5eVlUZ0VZeGhHTFFYVHE0VGFBMVBwMjR3ZHNzYWRQY0szdEg1UjJmdVE?oc=5",
+        "source": "경기일보",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "\"꼭 이 자리에서 인사드리고 싶었다\" FA 홍창기·박동원 깜짝 등장! LG 팬들은 뜨거운 박수로 화답했다 [잠실 현장] - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB2UHJUeVN6bGdkdHEyVUJ6ZUFMMENzcWtEU08zeDIydEdubzRIYmZXdWJwTWx0TkY4WjJ0U2M5YXZ2MXJYZy1FUVowbGNreTlIeEZ0dG1KMHpSNHR3NzBDQjh4R0lJcWZDclHSAW9BVV95cUxQcUtkOTZYdVg4cTE4M3RScUVLUDdEa0NpTFU0S1BjTVJyS3I5enRQVzltRlA3dW5Xc0VYNnNRM0tRdmhzM0ZlZHA1dk5NaUpXMWRMZ3VrLVFWdHBnSU9GUE9nOXZqYXJNTzV2cGF5dEE?oc=5",
+        "source": "머니투데이",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "이제 예열은 끝났다! 박지수의 시간이 돌아왔다! 우승후보 BNK 골밑 초토화. 20-20 박지수. KB 파죽의 3연승",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSl9lOGRFS3k5bTR4bWJNdUlMcWlfSUJhNmJmY05SZ19rYkVnZTFVQ2MySndLQU5nZnVMalBwdklkczlMdEJSUFZYWno3bThLNDVSWk5tcjlsUUh5c0ZjQURnTHIzU0NQcUFEY3F3ZVAzZUFFTFBGeEtiYS1QUTRDc3k5b2JJUQ?oc=5",
+        "source": "조선일보",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "'K리그1 챔피언' FC서울 10년 만의 성대한 대관식",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9wdmprcU54YXEzdVlNNEhMVi1wa043RW1OOUotSkJfMFU4LTB5YS0tQ1ZTWExNY3psSkVpUzRTV1NGdlM5T3V3MWJ2aUpVZXNWS1ZUUU5KcFA4R3c3Q1pFelNRQW1RcXpabG9PSmdn0gFzQVVfeXFMTVlqMVpVNmp6a3c0SEUwWlZ4SHNfTGRaYU1TdmVKXzhiVFRHTWswbllXbVFkZDNGaFRJajZ5ZUNqVHd0THhXNHRKLXBaUlNkU1p0Q2FVdEY2Z29JeUNDdnlySXN6dE5GVTh4RWJsV2ljeTVvbw?oc=5",
+        "source": "한국일보",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "피겨 신지아, 시니어 그랑프리 개인 최고 기록 ‘금’…유영은 ‘동’",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LdFRtcUMtSmVQRDJoRlRTVjdrZXZORDU3R05nbVJadHBtR0lYT0RqeE16Sm9oU05FYnV3dUZKM2dyZk05X05aN0tWREVtdnRaUUtvcTFSMmI1YVdoNWV4bkpEMjNLRktFYUZFYV9Cdw?oc=5",
+        "source": "한겨레",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "LPBA 정수빈, '여제' 김가영 꺾고 시즌 2승",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1ScHJjRDJidUhORVBFZ3loaWFPY2dONVRhMGdLcnpLZUgtWGZPdGF5aWF0OEpTZVZ5Y2JfdHJZVmFHdHF6TGhGWjNaSkUteEtHcllCc3ozWGdKMjBrbERyUVFIcGxzb3RJX3c?oc=5",
+        "source": "SBS 뉴스",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "[핌in인천] '레드카드' 흥국생명 요시하라 감독 \"2세트 경고 인지 못했다\"",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1NWVJHa20yWlBaZ3JsTm5BOFZZMUhna1JwU2Q0LUgzNEd3aEFJY213VUZqbTczUzg1UlVPLWh2aFFVRW5LTVMxVW9CaWd3RWpxVnVIam9reUJOUQ?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-11-27"
+      },
+      {
+        "title": "“최민정, 국대 은퇴 안 하면 안 돼?”···주종목도 아닌 1000m서 ‘월드투어 4연속 금’ 적수가 없다",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQLVdjLWVZYVBsQm4zNXA2bmhVSG1TeDB0NFh3RUpwdFh3X3ItVnJsMVJNcG83Z2xoellldHQ0ODRfaHBDeUFTbHc2NlJqNC1HNDlHbGRpOG5LWGI2NlEtWnZIa2NoOENDODdraWdYc2ZSZVQ1Mjl6ZDdYaTJWV0RsN2QxMWswSTZTdDRFTkZVX0NWVGkweHZSTU14cjhYWjV5RWo0N1NPMGhGUdIBX0FVX3lxTFBCSDN4Ukg5SS15VUNhMmtDS2tKUGMxWllFdGp4WXNUWGVOSmd3eGRqaE5RNUdxWFZCTW5RUHdvcGpNdUloN19qT0xwd1p5ZUFMcUdHOGJmZkU2VWloX01v?oc=5",
+        "source": "경향신문",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "김하성 땡큐 땡큐! '트레이드 4회 떠돌이 → 400억 인생역전' 주전 유격수가 바뀌었다",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQUFNobEFNeGJPSzRVR1ZVeTJLNHd4c3dQTm1OLTlsTXRXeVVIOFB5WnppZFQ0YjVrcnBXdmgyLUtWd1FzUHVTUUJWckd5N19SUlJBcWFVR21UOHprRmp0bEVORC1tc0pVeHFibDkxdkExemZNTUlhRW1XM2U5REtHWm1Hcm14SmZsYjd3?oc=5",
+        "source": "조선일보",
+        "date": "2026-11-29"
       }
     ]
   }
