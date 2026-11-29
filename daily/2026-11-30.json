@@ -260,6 +260,266 @@
           "date": "2026-11-29"
         }
       ]
+    },
+    "como vs juventus": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "Holo Muani se hizo expulsar comenzando el duelo",
+          "url": "https://fdpradio.com/holo-muani-se-hizo-expulsar-comenzando-el-duelo/",
+          "source": "FDP Radio",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Cesc Fàbregas: sus jóvenes sueñan con City o Juventus",
+          "url": "https://www.tufutbolero.com/novedades/cesc-fabregas-sus-jovenes-suenan-con-city-o-juventus-c30434",
+          "source": "Tu Futbolero",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "¡Gol de Tasos Douvikas! Como aprovecha un rebote y aumenta su ventaja ante Juventus",
+          "url": "https://www.telemundo.com/deportes/serie-a/video/gol-de-tasos-douvikas-como-aprovecha-un-rebote-y-aumenta-su-ventaja-ante-juventus-tmvo13249412",
+          "source": "Telemundo",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "비행기": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "비행기 다시 뜨고 진열대 흔들리고…미국 LA 인근 규모 5.0 지진",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725451",
+          "source": "KBS 뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "\"착륙 중단!\"‥12년 만의 LA 강진에 착륙 직전 비행기 기수 올려",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/6869491_37004.html",
+          "source": "MBC 뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "美 LA에서 강진 발생…착륙하던 비행기까지 다급히 재이륙 [지금이뉴스]",
+          "url": "https://www.ytn.co.kr/_ln/0545_202611291010406977",
+          "source": "YTN",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "화장실": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "\"고약한 유행\"… 휴지 뭉치로 '탕탕' 초토화된 놀이터 화장실 [어떻게 생각하세요]",
+          "url": "https://www.fnnews.com/news/202611270842566921",
+          "source": "파이낸셜뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "“이게 장난으로 보이냐”…화장실 갔다가 분노, 요즘 아이들 사이에 유행?",
+          "url": "https://www.mk.co.kr/news/society/12220902",
+          "source": "매일경제",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "“이게유행?” 젖은휴지로 화장실 초토화 女어린이들",
+          "url": "https://www.munhwa.com/article/11634879",
+          "source": "문화일보",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "이승우": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "박문성, 이승우 '멱살 잡기'에 쓴소리…\"쉴드 안 된다\"",
+          "url": "https://www.newsis.com/view/NISX20261129_0003887378",
+          "source": "뉴시스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "격차 이 정도로 커졌나···‘5전 전패에 0골 11실점’ 일본 원정서 ‘벽 느꼈다’ 망신 당한 K리그",
+          "url": "https://www.khan.co.kr/article/202611261438001",
+          "source": "경향신문",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "\"이승우 멱살잡이 용납 못 해! 레드카드 받아야 했다\" 일본 팬들 맹비난…마쓰모토 태클은 정당하다고 주장",
+          "url": "https://www.chosun.com/sports/football/2026/11/28/MI4DOYRUMQZGCYLCGE3TOZJYGA/",
+          "source": "조선일보",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "투수": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "MLB 메츠, 스쿠벌 이어 베시아까지 3년 3천900만달러 영입",
+          "url": "https://www.yna.co.kr/view/AKR20261129016100007",
+          "source": "연합뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "다저스 왜 이렇게 조용하지? 스쿠발도 빼앗겼는데…사라진 FA 큰손, 마이너리그 시장만 바라본다",
+          "url": "https://www.chosun.com/sports/world-baseball/2026/11/29/MUZDSOBXHBRGEOJWMVQTAMBVGA/",
+          "source": "조선일보",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "MLB 메츠, '특급 유망주' 벤지와 8년 1738억원 연장 계약",
+          "url": "https://www.newsis.com/view/NISX20261129_0003887497",
+          "source": "뉴시스",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "앨리스 황": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "“中스파이 아니라며”…앨리스 황 데이터센터서 ‘젠슨황 비밀병기’ 발견",
+          "url": "https://www.mk.co.kr/news/world/12221217",
+          "source": "매일경제",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "백악관 \"첨단 반도체 中유입 확인시 수출통제 강화\"",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01266086645650968",
+          "source": "마켓인",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
+          "url": "https://zdnet.co.kr/view/?no=20261129025205",
+          "source": "지디넷코리아",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "치어리더": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "막판 대역전! 박성한·안지현, 스포츠서울 ‘올해의 상’ 인기상 주인공",
+          "url": "https://www.sportsseoul.com/news/read/1652827",
+          "source": "스포츠서울",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "'2026 팔색미인 치어리더 스타 대상', 사직구장 특유의 응원 열기를 이어간 롯데 치어리더단",
+          "url": "https://www.osen.co.kr/article/G1112915405",
+          "source": "OSEN",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "'2026 팔색미인 치어리더 스타 대상', 우승을 함께한 '엘도라도' 삼성 치어리더들 - 머니투데이",
+          "url": "https://www.mt.co.kr/sports/2026/11/29/202611281410778675O",
+          "source": "머니투데이",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "명진": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "故 명진 스님에 국민훈장 무궁화장 추서",
+          "url": "https://www.chosun.com/culture-life/relion-academia/2026/11/29/FWYKUIRDY5CY3AWL42LMWYBKQE/",
+          "source": "조선일보",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "정부, 고 명진스님에 무궁화장 추서…“불교 신뢰 높이는 데 이바지”",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8725366",
+          "source": "KBS 뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "정부, 전 봉은사 주지 故 명진스님에 무궁화장 추서…\"불교 개혁으로 신뢰 높여\"",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261129133200W7R",
+          "source": "연합뉴스TV",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "러시아": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "푸틴 “우크라는 러시아 땅”에… 최측근의 반론[지금, 이 사람]",
+          "url": "https://www.donga.com/news/Inter/article/all/20261129/135111653/2",
+          "source": "동아일보",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "루카셴코, 푸틴에 이례적 반론‥\"푸틴 논리면 러시아는 몽골땅?\"",
+          "url": "https://imnews.imbc.com/news/2026/world/article/6869311_36925.html",
+          "source": "MBC 뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "“러·우 역사적으로 하나” 푸틴 주장에 이례적 반론 나선 ‘최측근’",
+          "url": "https://www.chosun.com/international/europe/2026/11/28/6WVGG6FRWRFSPI5W6CK7TWWNW4/",
+          "source": "조선일보",
+          "date": "2026-11-29"
+        }
+      ]
+    },
+    "가스 터빈": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-11-30T07:33:00+09:00",
+      "lastSeen": "2026-11-30T07:33:00+09:00",
+      "news": [
+        {
+          "title": "\"5년 뒤에도 AI 연산 공급난\"…AIDC가 한국의 새 성장동력 될까",
+          "url": "https://www.yna.co.kr/view/AKR20261127085200017",
+          "source": "연합뉴스",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "[알림]'AI인프라' 포럼 12월8일 개최…\"AI 강국 도약 해법 논한다\" - 머니투데이",
+          "url": "https://www.mt.co.kr/index.php/tech/2026/11/30/2026111515214782976",
+          "source": "머니투데이",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "AI 전력戰 격화…가스터빈 지난달 美수출 6500만弗 찍었다",
+          "url": "https://www.hankyung.com/article/2026112972701",
+          "source": "한국경제",
+          "date": "2026-11-29"
+        }
+      ]
     }
   },
   "sections": {
@@ -1312,6 +1572,84 @@
         "title": "임찬규♥손새은 12월 결혼…'처형' 손나은까지 '스타 가족' 탄생(종합)",
         "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE8tX1Zkc0U2YTZzOFdITktjNExpNkNtMl9uRzg1LXI4eUhTYThmV0ZyZlJLenBwSXlHNnV1M2g5NTYwUERpNTJxcUVoX3ZObHFfR19WejNUb3VER0hOVmlLdFJPa0Y?oc=5",
         "source": "뉴스1",
+        "date": "2026-11-28"
+      },
+      {
+        "title": "손흥민은 '멀티골' 캐리했는데...메시 이어 레반도프스키도 2연패 충격 탈락! \"MLS 마지막 경기였을 것\" 결별설까지 제기 - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE95RGdSNEppX3FEeGxrdVA0N3lUTkRzQUIyOTFVQWxlVVF0NHNhZ1hQajkwcmZwdTdoazI5NUNIOEhaR09hUDM3YmFtMlZFMmNFWXdmRFZHLXNFQlNYbF9NWUpDMW1tVmJQTHfSAW9BVV95cUxQdnRkcUlJWVhlSC0xT3lFZlFZUmRkVGY0cF9SaWhWMWN6cVUwRm9DVDJVRFlTQ0xVTldhaUpKcEV5dFprLWZINE1tS25YUHRxX29QUEVMOVFBNGozNkpBRzRETXA3V0JtWDlHaVZsclE?oc=5",
+        "source": "머니투데이",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "김도균 감독의 서울 이랜드 3위 확정…6위 부산 아이파크와 준 플레이오프",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9LZnh5UWpENmlGUlJtdmVuVjFyNk8zejltek1MOG0yMzZONkI3MVJZeE5LdWY5T3NJVmdDa05HQXJzWVNLQ2pOenBaZDVxU1BhOWFseXZHX2s5Q2ViWDRuOEw1dGg?oc=5",
+        "source": "한겨레",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "'미쳤다' 야구 선수야, 예능인이야...'우산 아저씨' 조건희 퍼포먼스 MVP, 호빵맨 이재원 2등 \"너무 낭만 있었다\" [오!쎈 잠실]",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcG9VNzFTRXZKUHdiSjdPMmZjd0FrTjJoY0xkcVdEa0hudFJCMEhzOUk5aHR6TGwyLUJrY2U3aHF4LUlZM0t4WFpxLW1kdFhZRHI4Qi13VE4wZUVmX2hxVEhScUx6REJrXzQzYmx5RTNaeGpTdURxSlhfMGp2b09hYzY0bw?oc=5",
+        "source": "조선일보",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "서울시, 다자녀 가족 100가구 프로배구 경기 무료 초청",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBIZVNNM2JDamRMRmJkTFMtMXhReUZyRTdIMU9DMmc0V2VoMmFYQzU0MGxuNExZdjREVEJFbTVGZ0FwcHVwTi1waUdaemJfR1otUlp6Z0ZfRGZjOWfSAWBBVV95cUxNM2puRzZ0dEhzNk5odXZKdXVUZGhJZnIzMlNPSzRQQk5Xanh5bHptbWF1WW1IaVlLQlhNYWpHQWJYMFJGQ19DNVJxamtKZzJvNjU4QWVnQ2pQb2xtZUcxbm0?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "[AI그래픽] 29일 KOVO 삼성화재-현대캐피탈전, 삼성화재 공격 성공률 51.47%",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1hNVBPOXh1c1pidmZuVEFudExTMXNHeWV2U09XVjJJRmREcnl2LXZoOF9mNi1QeW9HRmtQQ1BBSVBra0Y2c3l0Wl9TOEh4ZlpvRGJyTWk5VnZxUDlv?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "MVP 시즌인데 포지션을 바꾼다니…‘모험 아니냐’는 물음, 김도영은 약속했다 “어떻게든 해내겠습니다”",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE00X29qbmZPVHJNOFV5czFmN2YzTWF1WVBsLURTSW5jMndVdXZoTXkzdWo2MW96RzNOb3FWcWFlU3N3TjJ1Z25tMERnNDZTckdFUmNqOThidTNOcWNxMWfSAWNBVV95cUxPTU1jN1dUWWZSYmhQTGNlekcxVUtYMUUyd1Z6WEIzdHJuM3k5enBQdi1kTVFGXzFvdjJqaTVqTlBncF8wQTc5WnF3eDZDcnZBQVNZUmgwb3pRLUhGUXJpU1BnTms?oc=5",
+        "source": "스포츠경향",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "레알 마드리드 밀어낸 이강인, 이제 바르셀로나 잡으러 간다...득점 확률 3% 뚫어낸 환상골에도 \"아직 적응하는 중\"",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFA5amZTZXdnSW1nako4UHFyLWdHTXV2U3g4cEJhYjRWWWFPb1NoMkxpTDFvaXBNaDlxTXdaamNvRmNkbXJyTFZPMTJpcDJzMDUyQ2NtcjhMaHZUenZTSU81aEV3?oc=5",
+        "source": "미주중앙일보",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "피겨 신지아, 시니어 그랑프리 개인 최고 기록 ‘금’…유영은 ‘동’",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LdFRtcUMtSmVQRDJoRlRTVjdrZXZORDU3R05nbVJadHBtR0lYT0RqeE16Sm9oU05FYnV3dUZKM2dyZk05X05aN0tWREVtdnRaUUtvcTFSMmI1YVdoNWV4bkpEMjNLRktFYUZFYV9Cdw?oc=5",
+        "source": "한겨레",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "'5명 두 자릿수 득점' BNK, 리그 3위 도약",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5XcGRLZDFwUG12YUFQU3lIVE1EMDY5SXdUcUM4MU1hSVdpRGxxc1l2Qjl5U1pLWmI4ZWxwUTdFZUgyRHlUVHVLQmlXOVd1R3E1YnFqVlRPRnh3TEZ5V0E?oc=5",
+        "source": "YTN",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "쇼트트랙 최민정, 4차 월드투어 500ｍ서 값진 동메달",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Tzc1QXdkWUJ1dDhkeDY1UnpwMWRhN1RKdE81Rmd0U2VhU0Y3c2lMTWRXTGhWQmwwVXlaV2l2WmJab3dDTGs3MzFnRzdTN0oxSVRxMmtCcVh2TnM?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "\"맨유라는 이름이 강등 막아주지 않아\" 포체티노의 충격 발언...리그 19위 추락에 선수단 겨냥 \"생각부터 바꿔라\" 일갈 - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA5ZzV4eXJSMG0yakxqOGlyZHBBSTRUUV9ucW9rYmY5RnZ4blIxSzNWeVpUM3ROa2hZWUlld2xYT2hTZ2RKYTdud2N5bDdMU2RaMXRRVjM3bzZMYW5wMVdwUVZnZTBRWENtM1HSAW9BVV95cUxQQWVfMDBCZldyaXFsaFAycjhuWU43eWN6d1UwTnFjWndURDk2VVVNRWZZN1p5RDdZcUZXY0VPV2RpN3Rwc1BMdl9LMkFWWG56V3EtU3FzanhkQ2dlZk1uRU1BNHdvZXNOZWNSYzBkWWs?oc=5",
+        "source": "머니투데이",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "U-17 월드컵 32강서 한일전 성사…다음달 1일 운명의 승부",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9WUWhwX3lNZkw0bHJEQVpwSEM0a1hSX1ZWSkF1cmZvZVNqUWhCblVCaHAxQ2IzWGIyMlJVR0dpQS1qM1ZMNVVsc1FUb3dOUW5GT1ZNUlB4UHVZSHZjRk0wa3VUUWgxUVNaM2liUXFiYV80QQ?oc=5",
+        "source": "스포츠동아",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "‘당구 여신’ 정수빈, ‘무적’ 김가영 또 꺾었다 ... 시즌 2승",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFFINkY0S3RGNUhXbUF1dUo5MC1XV1NsS3BqQTFLUVQ1YW16a0syMTZtZkhab2t2SmUyVnZHWGlZQzZNV3hHbE1OMVM0T0VXcXVHWjRiTTIyXzJmbWMwOEFrZXRjT0x4QjJZdHRjWGdGdlR2ZWh1SElsRTdHaGxfNzFCNktWVGwtMzlJ?oc=5",
+        "source": "조선일보",
         "date": "2026-11-28"
       }
     ]
