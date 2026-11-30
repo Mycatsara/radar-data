@@ -520,6 +520,266 @@
           "date": "2026-11-29"
         }
       ]
+    },
+    "리조트": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "한화리조트 평창, 겨울 패키지 ‘스노우 플레이 IN 평창’ 선보여",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=316515",
+          "source": "스트레이트뉴스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "\"눈썰매·스키 렌털권에 조식·숙박까지\" 한화리조트 평창, 겨울 올인원 패키지",
+          "url": "https://www.newsis.com/view/NISX20261130_0003887994",
+          "source": "뉴시스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "\"숙박은 한화, 스키는 휘닉스\"…평창 두 리조트 묶은 겨울 ��키지",
+          "url": "https://www.news1.kr/industry/hotel-tourism/6369900",
+          "source": "뉴스1",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "김영익": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "\"코스피, 내년 상반기 4100선 하락 가능\"…韓 '닥터둠' 김영익 교수",
+          "url": "https://www.newsis.com/view/NISX20261127_0003885580",
+          "source": "뉴시스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "김영익 교수, 기준금리 3.25% 인상 “마지막일 가능성” 제기",
+          "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=491728",
+          "source": "스페셜타임스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "“코스피 4100까지 떨어질 수도”…한국의 '닥터둠' 김영익, 내년 상반기 충격 경고",
+          "url": "https://www.daily25news.com/news/articleView.html?idxno=9585",
+          "source": "데일리25",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "주일석": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "[속보] 장성인사 발표…합참의장에 김규하 현 육군총장, 주일석 해병대사령관 대장 진급해 합참 차장 내정",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8725916",
+          "source": "KBS 뉴스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "[속보] 해병대사령관, 55년 만에 대장 진급…합참차장 임명",
+          "url": "https://www.chosun.com/politics/diplomacy-defense/2026/11/30/MVJG5XIKXBATXG6YHZRCCS4PGQ/",
+          "source": "조선일보",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "[속보] 정부, 합참의장·육군참모총장 등 대장급 6명 인선",
+          "url": "https://www.ytn.co.kr/_cs/_ln_0101_202611301110505179_005.html",
+          "source": "YTN",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "증안펀드": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "증안펀드 10.7조원 오늘부터 납입‥펀드 규모도 키운다",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/6869646_36932.html",
+          "source": "MBC 뉴스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "증안펀드 2배 증액 본격화, 금융당국-업계 논의…\"RWA 완화 건의\" - 머니투데이",
+          "url": "https://www.mt.co.kr/stock/2026/11/30/2026113010440334043",
+          "source": "머니투데이",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "증시 변동성 확대에 정부, 증시안정펀드 즉시 가동 준비",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148976310",
+          "source": "대한민국 정책브리핑",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "정재승": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "정재승, 세 딸 이렇게 가르친다…AI 이기는 ‘도파민 공부법’",
+          "url": "https://www.joongang.co.kr/article/25482836",
+          "source": "중앙일보",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "[디지털 리터러시] 생각의 근육 키우자",
+          "url": "https://mobile.busan.com/view/busan/view.php?code=2026112517535535866",
+          "source": "부산일보",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "정재승, 세 딸 이렇게 가르친다…AI 이기는 ‘도파민 공부법’",
+          "url": "https://www.koreadaily.com/article/20261129120049688",
+          "source": "미주중앙일보",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "폐기물": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "오도창 영양군수 “깨끗하고 안전한 농촌환경 조성할 수 있도록 최선”",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=807252",
+          "source": "일간투데이",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "농협 천안시지부 영농폐기물 수거 캠페인 실시",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196014",
+          "source": "금강일보",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "‘가을걷이 끝낸 들녘과 바닷가 새 단장’ 태안군, 올해 마지막 숨은자원 찾기 시동",
+          "url": "https://www.tanews.co.kr/news/articleView.html?idxno=35987",
+          "source": "태안미래",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "세종 중학교": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "세종시 소담동 중학교서 흉기 난동 신고...3명 중상",
+          "url": "https://www.ytn.co.kr/_ln/0115_202611301129104572",
+          "source": "YTN",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "세종 중학교 흉기난동 피의자, 스토킹 처벌 전력 前교육청 공무원",
+          "url": "https://www.yna.co.kr/view/AKR20261130090800063",
+          "source": "연합뉴스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "세종 중학교 칼부림…여성 교사 1명 심정지 등 3명 중상",
+          "url": "https://news.jtbc.co.kr/article/NB12330451",
+          "source": "JTBC",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "수소 자동차": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "수소차 10만대 보급 앞둔 중국… 현대차 28년 기술력으로 도전장",
+          "url": "https://www.chosun.com/economy/industry-company/2026/11/30/OCNNT7NBY5CT3PIAZVG663U3UA/",
+          "source": "조선일보",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "중국, AI 전력 공급에도 수소 활용 추진…수소산업 육성 가속",
+          "url": "https://www.yna.co.kr/view/AKR20261129032500003",
+          "source": "연합뉴스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "'수소차 심장' 만드는 현대차 中공장의 3일[르포] - 머니투데이",
+          "url": "https://www.mt.co.kr/industry/2026/11/30/2026113008421567663",
+          "source": "머니투데이",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "안드레아 바바소리": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "이탈리아의 데이비스컵 4연패 이끈 바바소리, ATP가 추진 중인 복식 축소안에 강력 반발",
+          "url": "https://www.tennis.co.kr/news/articleView.html?idxno=54416",
+          "source": "테니스코리아",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "ATP, 선수 보상 3억5000만 달러 확대 추진 : 테니스",
+          "url": "https://news.jkn.co.kr/post/1111119",
+          "source": "재경일보",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "ATP의 변화로 남자 테니스 상금이 3억 5000만 달러를 넘어설 전망, 시점은 2028이다",
+          "url": "https://mezha.net/ko/news/mezha-663328f73385913658eaa688_atp-changes-will-lift-men-s/",
+          "source": "Mezha.net",
+          "date": "2026-11-30"
+        }
+      ]
+    },
+    "혼인": {
+      "count": 1,
+      "maxTraffic": 20000,
+      "firstSeen": "2026-11-30T12:59:00+09:00",
+      "lastSeen": "2026-11-30T12:59:00+09:00",
+      "news": [
+        {
+          "title": "출생신고서 '혼인 외 출생' 표현 없앤다…호적법 시행후 67년만",
+          "url": "https://www.yna.co.kr/view/AKR20261130059300530",
+          "source": "연합뉴스",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "출생신고서에서 ‘혼인 외 출생자’ 표현 67년 만에 사라진다",
+          "url": "https://www.khan.co.kr/article/202611301200011/?utm_source=khan_rss&utm_medium=rss&utm_campaign=society_news",
+          "source": "경향신문",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "출생신고서 '혼인 외 출생' 표현 없앤다…출생 시점으로 표기",
+          "url": "https://www.nocutnews.co.kr/news/6614508",
+          "source": "노컷뉴스",
+          "date": "2026-11-30"
+        }
+      ]
     }
   },
   "sections": {
@@ -1651,6 +1911,84 @@
         "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNWFFINkY0S3RGNUhXbUF1dUo5MC1XV1NsS3BqQTFLUVQ1YW16a0syMTZtZkhab2t2SmUyVnZHWGlZQzZNV3hHbE1OMVM0T0VXcXVHWjRiTTIyXzJmbWMwOEFrZXRjT0x4QjJZdHRjWGdGdlR2ZWh1SElsRTdHaGxfNzFCNktWVGwtMzlJ?oc=5",
         "source": "조선일보",
         "date": "2026-11-28"
+      },
+      {
+        "title": "SOOP, 창단 첫 승…여자배구 1위 도로공사 3-0 완파",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1JYjZQcXVvZ3hMclpVdDFfekNLYzc5cTJnU0tfbl8yMDBia1doTkNBbEp1QVUzb0hTSXBLelFLQkI2aE9iSmpwRU9PNGFtU21maEVtMllhaWRlcUpKc2tQV3AwNGZNNHVnQnfSAW5BVV95cUxOQzZqZzFWeElqeGNOa3VmOGZMd0J2MDNUaV8xdnE3U2EyOE1wdmNQZmhkRzVZRFQ4WU9xcGVFMDVyVnF1RjJoeER0OU83ZDNmZ19fVEMtSEJWMzRfT1R2VDQwNWtNNlVYNGFLUVhtZw?oc=5",
+        "source": "중부매일",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "“셀틱 양현준도 경기 중 인종 차별 피해”...하츠전 리그 1호 도움 뒤 ‘눈 찢기’ 논란",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBieU94bUg4YmVkZ1BPSE1ZNmpuVzM2WTZfR0pscC1LQTNldTY3NzFGalFSTEVfRGtfX1F2U0theGtwMmFOODdEcmdlMUE0Ul9za1N3dEtkUjQ1eDQ?oc=5",
+        "source": "경기일보",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "19세 김영원, 76분 만에 최단시간 우승 ... 프로당구 통산 5승 고지 올라",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOc3J6ZFR1RVpEV2tFNXM5d2N1V093c0xIOUoyT3M4ckNGWXZ0RHlzdmRRR0F1cDd0ZFRjWFlQZnFhRUtmV3VMdEdfYThqWjFxWHlVVVk2MV9aODA1U2I3d0V4bUJWZFZGVkZvdjNMWDZRbEhMNTRqS0xSUEY4WVY0VlVwWDR0N1ZhZkow?oc=5",
+        "source": "조선일보",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "LAFC 구해낸 손흥민...경기력은 여전히 들쑥날쑥",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1HVFM0Q0RON2xlLUN4cWpMSXNfTHNzdzI1VGY5dk9PTFk2c29wMWg0OTFkLTF5T1lOU2ZveFRKU2VJM0gzTlZlTzczbE0wMFBieFNtTEQxZmpGSDFucFE?oc=5",
+        "source": "YTN",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "남자농구대표팀, 사우디에 역전패‥월드컵 본선행 '불투명'",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBhWG5ZY2J1WWUtekRYOU4ySWJVU2NJdmVYSkx4T1ZtUXMzLTZrWGhESmNfQThMalZhM2p2RHNfZ01GTktLSXdLTDhEdC1NSm9XcWxOSGQtUEhLZVV2NHRQYVEweUtHWEp4R1VGeGk4b0h1TnBIZGfSAXZBVV95cUxOU1JCd1VXOEctZWprZWVDMGxGV0RIbXR0dU9VZ1l2Vnd0Z3NoTEcybk91T05xZU50QXdYOVFYSmw5RUlNaXZBYkw2eXg3TVM5aFpNNFFkUG5FRnNVdThoakZFeDQ4cGctOXlUcjdQR2g0SjZXQlVR?oc=5",
+        "source": "MBC 뉴스",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "‘3년 만에 1위’ 남자배구 삼성화재, 9년 만의 6연승 도전",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83VUFFVlM5QUUzRk94WUVBMURoOW52X1R5TDZjaVFHeDhLV0tvUjJQUEJrQVo5eUxERDVSc0RlZkVucTIyS19Sd2o0VDI1dV9KMXMwVG1SNjMtb1lhc1VtN29WVUFkdw?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "화성FC, 김포 원정서 1-0 극장승으로 정규리그 5위 확정... 대구와 준PO 격돌",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE5TNDQ5SnR0QjB5OW1UM2lYa1YxLUFwb3N3NVpoSFo2NEpnclBKTTRzVDlLRkNfMlZ4cDdlMEJxQ2c4bFNvbU0yOW0xa0NIYjA0c2NSS1FvaGFPN2x4T1dWNw?oc=5",
+        "source": "비전21뉴스",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "수원FC, '강등 1년 만에 K리그1 복귀'… 박건하 감독 “승격 기쁨은 오늘까지, 이제부터 시작”",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1Kb3RmbUJ4Zm9CeVFjLXNhN2ZUWEtuUm02Rmw0WWdZSktMRzJoQ1JaWkxfT21MMFZVRFFnb3FReThpWTFSMVIzSTBXQXMwc1BMUnJpM2t6aklRNGhEQjBseHp2YnF5aHdqX2Jr?oc=5",
+        "source": "서울뉴스통신",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "‘충격’ 김도영 유격수 도전 반대 의견 등장! ‘KIA→두산’ 80억 유격수의 외침 “GG 노렸는데, 왜 생태계 파괴하나” - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9SdE1lY3B0U3lYZWRWUmViV2lZNF9hNmlMYnFNUk44VE9OcHJRdGxLTnZnV29oaXRtMHlOb0dYZEFUdWNJZDdCS2RraWVTNzE5QkM2TFk4VjBRcF9RRkV0aUpVYmFsYlNPdWfSAW9BVV95cUxNQmRkTkphQjFVNVZVNE9Ya1dWZkF4bGhHVFhtaTE4WllsVy1fVzd3MlNvT29VUG1FOTNOU3h3TkJhcVNKZ2ttNVlfUC0tczc4Rl9YSGlNTkFKTzBtUnQ3YmdaR2lOTlB6SVVvWnpKZDQ?oc=5",
+        "source": "머니투데이",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "EPL 19위 추락에 뿔난 맨유 팬들…훈련장 앞 시위에 경찰 출동",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE45ZXh3a3RVR0NQcjN0X05EODZVOUhHbEdSVEZxVDZjNTctcXJEVW9PdkYtWGVfTTN6SHBCRDVyUVh6Wk9udC1WWVJaZmNCTWNiRnpKQWRZWlpCT3PSAWBBVV95cUxPRHp6UUk5dDMwazBLQ0VLWnNnTUxwdnAwZUVZeGp2OURNczU1VTlWai0wQ1BQbkJGZVRXUHJhV0FmVkFDV043MzdCSGtHNWtjdVZsdXBra2FRTElJRjdPamQ?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "‘FIFA·AFC 관계자 12월 한국 온다!’ 대한축구협회 회장 선거 탄력 받을까…정부·체육회와 면담 추진 - 머니투데이",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBYLU1rSmk1cXdBR3dRMFFzTEhJTGhXZHlyS1JvYmhCYkVXMnBwNEg0dFpXVy0yblpqdE5WYnFxT3FMOUVkYXU5VU1zRU5maldHY2dnRHBad3pZZTVZNjRGMkpPcHYyOVhOcXfSAW9BVV95cUxPYmFkbVBQcWJuUUEwT195S3FZY2lsOUNZWVBKTkpNRWF1UkN4bHRPLUdsTkxKdzE3M1dVRThJbjVETWFhSkFwN1I0Zm40dFRkeUxmb19uZmZILWRyS0M2czFZdHR5YVlRZkJYRjNCRFk?oc=5",
+        "source": "머니투데이",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "삼성화재배 우승 기세 탄 변상일, 농심배 거침없는 4연승 행진",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5maG5DWDFwUEZDUG5fSTRBajVGazdfTUZFZE5KbTZNLXBjSDR1NHVDbDY1NEJHV3ZkSGZ5MnVNYmNMdV9qc29fOXFkd1V4SWFpcVJ1MndXemw3OEZTNDNJM1h4bw?oc=5",
+        "source": "한겨레",
+        "date": "2026-11-29"
+      },
+      {
+        "title": "신인감독김연경2, 4연승…최고6.9%",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1ZbWxjWWpUTTJqQmEtMm9kazgxdEhuQkM5dU1jTWtrWlVmOHhWX3Iyc3dLaXRHV1QxT0theXVHd3VGdVQ2T0o4VEptallsWUdSY25zbWVrNmFHMlYyYURMLVdLRHU?oc=5",
+        "source": "bnt뉴스",
+        "date": "2026-11-29"
       }
     ]
   }
