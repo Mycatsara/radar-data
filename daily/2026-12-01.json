@@ -260,6 +260,266 @@
           "date": "2026-11-30"
         }
       ]
+    },
+    "여자 기성전": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "탈환이냐 새 챔피언이냐…오유진·김주아, 결승최종국으로",
+          "url": "https://www.cyberoro.com/news/news_view.oro?num=532995",
+          "source": "사이버오로",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "김주아 4단, 승률 1%대 열세 딛고 오유진 꺾고 여자기성전 결승 1국 승리",
+          "url": "https://www.dailysportshankook.co.kr/news/articleView.html?idxno=435935",
+          "source": "데일리스포츠한국",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "오유진, 1국 역전패 설욕! 1일 최종국서 우승 가린다",
+          "url": "https://m.tygem.com/news/news_view.html?seq=39905&gubun=0",
+          "source": "타이젬바둑",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "박동원": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "\"밑으로 내려가라고 했다, 남쪽으로\" LG 2023년 우승 멤버였는데…FA 박동원에게 왜 이런 말을",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1022710",
+          "source": "SPOTV NEWS",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "2027 KBO FA 일정·현황 총정리",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1196700",
+          "source": "금강일보",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "\"박동원에 밑으로 내려가라 했다...원하지 않는 팀에 있을 필요 없어\" 허도환 'FA 포수'에 왜 이런 말은? LG팬들�� '납득 불가'",
+          "url": "https://mydaily.co.kr/page/view/2026120109185869983",
+          "source": "마이데일리",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "유해란": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "유해란, 세계랭킹 3위 유지…김효주·김세영·최혜진·윤이나·황유민은? [LPGA]",
+          "url": "https://golfhankook.hankooki.com/news/articleView.html?idxno=20022790",
+          "source": "골프한국",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "공의 출발 방향이 퍼트 성공 좌우 [톱골퍼 비밀노트]",
+          "url": "https://www.mk.co.kr/news/columnists/12220298",
+          "source": "매일경제",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "유해란은 한국 선수 중 시즌 상금 1위, 김세영은 박인비 통산 상금 추월 눈앞…LPGA 상금 순위 살펴보니",
+          "url": "https://sports.khan.co.kr/article/202611291112003",
+          "source": "스포츠경향",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "박해민": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "믿고 맡길 중견수가 없다?…LG 박해민이 짚은 '차세대 중견수' 조건",
+          "url": "https://www.newsis.com/view/NISX20261130_0003889291",
+          "source": "뉴시스",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "ADT캡스, ‘2026 KBO 수비상’ 시상하며 야구의 ‘지키는 힘’으로 물리보안 가치 확산",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147622",
+          "source": "보안뉴스",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "오늘도 ‘수비 달인’은 실수를 복기한다",
+          "url": "https://sports.khan.co.kr/article/202612010600006",
+          "source": "스포츠경향",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "sk텔레콤": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "SKT, 5G 단독모드(SA) 상용화 특화 네트워크 서비스 기반 마련",
+          "url": "https://news.sktelecom.com/233390",
+          "source": "SK텔레콤 뉴스룸",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "7년 만에 '반쪽짜리' 벗어났다…'진짜' 통신망 요금은?",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008870922",
+          "source": "SBS 뉴스",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "“7년 만에 LTE 꼬리표 뗐다”…통신 3사, ‘진짜 5G’ 전국망 대전 본격화",
+          "url": "https://stock.mk.co.kr/news/view/1208276",
+          "source": "매일경제 마켓",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "강유정": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "[단독]강유정, 세금 체납으로 아파트 압류 이력",
+          "url": "https://www.munhwa.com/article/11635339",
+          "source": "문화일보",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "출판·영상업계 “강유정 문체장관 후보 지명 환영…현장 이해하는 전문가”",
+          "url": "https://www.khan.co.kr/article/202611301921001",
+          "source": "경향신문",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "[광화문·뷰] ‘신춘문예 3관왕’ 강유정 장관 후보자께",
+          "url": "https://www.chosun.com/opinion/2026/11/30/VRPBPYBWGBGOFJWZ6DGKNIMO5U/",
+          "source": "조선일보",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "빌보드": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "BTS, 美빌보드 '올해의 아티스트' 그룹 부문 정상…전체 18위",
+          "url": "https://www.yna.co.kr/view/AKR20261201008200075",
+          "source": "연합뉴스",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "BTS, 빌보드 연말 결산 톱 아티스트 그룹 부문 1위…전체 18위",
+          "url": "https://www.donga.com/news/Culture/article/all/20261201/135121822/1",
+          "source": "동아일보",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "BTS, 올해 빌보드 최고 그룹 등극…전체 가수 중 18위",
+          "url": "https://www.kmib.co.kr/article/20261201500833",
+          "source": "국민일보",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "삼성전자": {
+      "count": 1,
+      "maxTraffic": 10000,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "올해도 500억 통 크게 내놨다…이재용의 삼성 '1조 눈앞'",
+          "url": "https://www.hankyung.com/article/202612011482g",
+          "source": "한국경제",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "삼성, 연말 이웃사랑 성금 기부 “약자와 동행”",
+          "url": "https://www.khan.co.kr/article/202612011200011",
+          "source": "경향신문",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "삼성, 이웃사랑 성금 500억원 기탁…28년째 연말 나눔",
+          "url": "https://www.yna.co.kr/view/AKR20261201037500003",
+          "source": "연합뉴스",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "인플레이션": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "이란 리알화 가치 사상최저로 추락…美봉쇄 속 경제난 심화",
+          "url": "https://www.yna.co.kr/view/AKR20261201052600009",
+          "source": "연합뉴스",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "이란, 전쟁에 경제난…\"국민들, 난방·빵 공급 끊길 위기\"",
+          "url": "https://www.newsis.com/view/NISX20261201_0003890466",
+          "source": "뉴시스",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "[이 시각 세계] 과일 몇 개 사려면 지폐 2kg‥초인플레이션 장보기",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/6869571_37012.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-01"
+        }
+      ]
+    },
+    "아시아나": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-01T14:59:00+09:00",
+      "lastSeen": "2026-12-01T14:59:00+09:00",
+      "news": [
+        {
+          "title": "통합 대한항공, 정비 내재화·공동구매로 '규모의 경제' 구축",
+          "url": "https://www.newsis.com/view/NISX20261130_0003888741",
+          "source": "뉴시스",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "경북보건대 스마트물류과 대한항공/아시아나항공 합병 주제 전문가 특강.. '여객 노선부터 항공화물 시장 재편까지'",
+          "url": "https://www.veritas-a.com/news/articleView.html?idxno=640245",
+          "source": "베리타스알파",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "통합 대한항공, '규모의 경제'로 비용 절감·신사업 확대 나선다",
+          "url": "https://www.mt.co.kr/industry/2026/12/01/2026120108503866351",
+          "source": "머니투데이",
+          "date": "2026-12-01"
+        }
+      ]
     }
   },
   "sections": {
@@ -1360,6 +1620,114 @@
         "title": "3년간 FA 외부 영입 없었던 NC, 원태인 잡을까",
         "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0yXzQ0Uktmd1Vpckl4TlNkRDVvVUpIay0tUnJHV2ZaUUtlYXFKbm1fTGNBWmFRUHFKZGhrSFZoMmZJYXZ0QTBNOVAzVEtXcHpVSkZYc1JPWWFWRE9QVjVKanVpLUlIcHdHQnc?oc=5",
         "source": "경남도민일보",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "'프로야구 MVP' 김도영, 선수들이 뽑은 '올해의 선수'로도 선정",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8weWU4Q0p5bjNvRlN0VUc2MjFXeTRQTTVHMEN6WE5aR3Nwc09kMTVQOVlZcFRkQWJlZ1JUTmxOTXZsdnJaQUx3UnhXc3lsaUU2RU5BNDFTLVpZNUV1MTRrcnVraWNQNzFCWmdhR0FrQ29HTnlrTWfSAXZBVV95cUxOLVdUMElIZktZQXBJdVB4QzUtVUw1cldiN2x2UlVBZWlaSUoycTRieUhrbDVxVTJ0c1ZJUXlQQ3VST2h0SkJ3MDBuSlJiNzFXTWlObFJpWUQ4c240ZndUR2xQVlhhb0pDdUxPSWpUdnczdTRlQlVn?oc=5",
+        "source": "MBC 뉴스",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "이강인, 세계 스포츠기자 선정 ‘아시아 최고 축구 선수’…김민재 2위",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Jb2JfRTJNMTNwWGhzMXQ2X3h2OFk5cUl2dk9NZ2x2QXFpNUVwZGJBbnBYSlF5cWcwY1lUcWUyclVmcWJseVQxTmV4THQ5QzNSZThyb2RqVlBXU1U?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "노시환, 빅리그 진출 무산되나…ESPN \"한화 잔류 전망\"",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE55bkJmdkxjX0ZjY0Z0MVA3cjk3dGpLRzAzTW9BVTNOMVJQaFlhdTFWMjVyTXliYVc5WDg2RTJ1S3dESl9KelYxQTd4QU9LNlRJVU0xbHdLelR0anfSAWBBVV95cUxNM0pEMDk1QUtRcFRuTDlacU1wUDM4bDlYWVJyQlg1MUR5dkRDY2xySmxTc3FYLW1HeEVPXzBhVDBrQkgtLWdac01fdy1xZ3E2NEE1R1dpR3VWcGJtcl9GczM?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "한화 팬들이 꿈꾸는 ‘03년생 신인왕 배터리’…허인서 “(문)동주 건강히 돌아올 것”",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBScE5BbWlzVlR5SlFZUlR5bjBJajhRXzB4SWdMMVJrRTdJdFZXYkFHUUNER2NYQWZNRFZEVjdyYzRGaWRscElnbTd3dmFJS19zZDNFVXk2QUhTc1VyYUZGRHNhc2hPVG5iWjJj0gFvQVVfeXFMUHM2VFpvMUF2SHktUWpRTm5RdFVoVGxmNlo4dXBpYjlxekpYcUtnbFMyd3pZc2ZXemFXWEFPZkVhVTBFLVdqdC01cWdyTXA4MmtoWDNvQ2dCc1pjS1djVmhMY090WjlMQWwwV1RJcmhv?oc=5",
+        "source": "한국아이닷컴",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "손흥민 371일 만의 멀티골, 계약 연장 대반전 이루나?",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9kMnRyTUR2NVh4YXlOSFBMZ2Jpb0NJT2VUWDN6b09CQ2V4eGhMY3dGRWxyT1FleWVlbV9VTVdpZXFiOXl4cnEwVlBlUU5rMGoydldsQlpsWW02SUJ6dWc?oc=5",
+        "source": "YTN",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "유승민 대한체육회장, 내일 축구협회 방문…\"선거인단 확대 등 논의\"",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oYkdqWjV6cHhYQ0FQWTFveG5QbWVfeHBCZXp1VjgwajNUZXVYdWpLWkZMVFFRWFZTRkdBcWdjRmxreFBMLTFvWVFQNG1LZENZdHU4bmhQNmRHRnV0RzNJRERwUjltOUk?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "신진서·신민준 이어 세 번째 도전…변상일, 농심배 6연승 도전",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ibHBuUGxzRXEyenhQM1Q5a28zajlVMnE4TTRJV3hPUDZGS3RuUThQTkx4R2dEb0xkdjFXMFFKYnZ4UXAzT1hDOFBXRUNyVzRtRDRGdWwwSmdzVjJjUGc?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "[핌 포커스] 뼈아픈 1점 차 패배…마줄스호, 8년 만의 농구 월드컵 복귀 '적신호'",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBWcm5fdTR0cVAxdlY3c3JSblBZMktlaVBGX2tjaUJrekxnTEstSWh0NnF5STFhN3dIZ2FJT0tSVXFwWmFPaFpsXzlKR1VKVjFIVmdUdHp3cGxkNE54?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "[영상] 사쿠라 열풍 잠재운 ‘이슬비’ 강이슬·김단비",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9Ed1ZsLTlpTWp5RVJZLWtqMWliTWNEMTZYcWxYZzJpb0dJUmlxeEVQTXdqR1lTdGFSNFdzYll4OUpuVDdZMWhJc1FWMVBIU0lPc1hiWE5PaXppZ0U?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "[프로축구 ���망] 'K리그1까지 단 두 걸음' K리그2 화성FC, 대구 상대로 승격 첫 관문 통과할까",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0zX2dteVNSdUs5YjQwRGhDbWVwWUI5c0FTa05JVzFuQ09JREZVVlk0VTB4b0xEdVFBek03LVJldVBmRkR6VEtUM282cDN6SHhIMzZvOGs2YWJkRHRkTW00Rw?oc=5",
+        "source": "경기신문",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "'해트트릭' 강원 최병찬, 프로축구 K리그1 37라운드 MVP",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9wOGd5Rm1Ob29UTnFldXc3aFhmZE5RbFVUdEtySjlWV25UcTBtZXZNQk9aWlBpSjBHZ0JRZUFwallvYllWWnhsLURDSEJfNTFPRjRfV3RJQmxIX0HSAWBBVV95cUxPcTduU3QwNHMtODh1dS1jaE5vMklyeTVpLUp2MDQ1Vjl5b2NJOUlfXzUyY3MxUHBJTU56aW9xeE9pVDBoLUZyTmVWOWJLclFjRktXTjRZbUFWSzNzZkJLQ0k?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "[공식발표] 美 여자프로야구 개척한 김라경·김현아·박주아 일구회 특별공로상 수상! '팀 ERA 1위' 두산 정재훈 코치도 지도자상",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9Cam04YUZ2Tmk1b0RtdnAwU0dJeW13RVRpRGRJZlMxOU12Mmo4V0F2d0NySkJGVmlYX05ybjNjdjktVkd2Sm5xS1dHVU1pMWQ2a1pVLVBlSDVDWnRFR3JOcWhKVFNSbUZhTWfSAW9BVV95cUxQZjQ0RzNRZC1JSG1TdjlETC1ZM1hJRk9DdEdmTUloZDVmNWI4UTVDdTZ0d29DLTRVb2VpNXhSU3Y1UzBrbl90QzZud0g0UFhiUjNjYkxjeE5fTy1nS0g4MmNIaHdoM3pYcFFQUFdFU2s?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "김세진 SOOP 감독 “약속한 플레이가 통했다···쉽게 무너지지 않는 팀 돼야”",
+        "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9PZ0lYbDdfbkdwNE9fUC1yQV9YcWp0bEsxYmhLV21TZ05EY1RaUlJIeXBGZ0xWbTZwY3F4ZVhVSk1YbFk4bHY2eGJhMDh4eTV0QzIw?oc=5",
+        "source": "무등일보",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "\"가장 눈에 띄는 경기\" 전 세계가 주목…'세계 1호' 대한민국, '3위 와일드 카드' 일본과 '운명의 한일전'",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQR2xnOFN0NnJ1UWdYRHhBSE80U2VIeWZCVmY4NXZCZzhUcVRXQjZhekxtWi03YWtNSk1OU0VsVHI3YS0wejlJWHJjdFJPMzJUNTJpMlZLeEZmTXlVWG1SbF9lWVFaLUtrSkM3QUdvaWxNVDdQRFlTWml0SWlHRkV6a0pFaw?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "눈 찢기 인종차별 당한 양현준, 감독은 “정말 역겨운 일”",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9LVlNUSjJrMVhnVjZGM1NFS2pMSGJDa2xyV3VoVzJhUTFwbXhaM3dlQzJhbGJKdk9fQ29zQ2dFVnoxZjVIdk9vVHFOc2t3cnNobHQ2Nm55OTZjenVZdE1fRm1Pb3NJUQ?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "\"단두대 매치, 어떻게든 결과 가져오겠다\" 대구FC의 절박한 승격 도전...최성용 감독도 약속 \"반드시 승격하겠다\"",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9TMWhjellQOVd4QUxkOElpQlBJQW9pZEh2T0tGRjNkelp5REFXd292dGdlUm5XeHJabGpGNURGaTFjNFdGcmxjdUZoRkhGZ1JVRFVxaWhFSkd0d1lWX2ZHbmhDNnMwMzdhTFHSAW9BVV95cUxPOFpUN2Z6MHBISGVLMlk2Mk82RU04QmlZc0tMVW55a05LLTBiTER3RUY3a3ZYZWJNc2VtSFd3Y3AteDl4QVpaM21aTEdsRHBxUjJ0NGdQbXo4YUx4WDdIOWFjME9IWElGUEZWMG9CM0k?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-01"
+      },
+      {
+        "title": "\"이현중, 경기 감각 되찾았다\" 4점→곧바로 16점 반등... '르브론 아들' 브로니와 나란히 3점슛 3방",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9WTFRSWV8xQ0Uyay1xN21pQ0FGZmkwWExsaGhab0Z5dTY2M2lVdmZMMnRnMC15RDZvakdWZEFRM0xGc1RlU2pWNXgtYWtVdlNSbG1YWG0yalJibVBhZ1R5RXFmTlNROFdvb0HSAW9BVV95cUxQSkI2TkVSbGM2aXdJNVBTQTZZUW5QNWhjWUJfSzdQclN5SzhSTFZLeVNfSkZjcjE5Yklna3NXb2JIRTBuMWpVUjRoQVcybFU3QTc4amU3YnFQd1lKem45Z3J6cS15S2hoa1Y5YzE2Qk0?oc=5",
+        "source": "머니투데이",
+        "date": "2026-11-30"
+      },
+      {
+        "title": "‘폭풍 전야’ FA 시장…구자욱·원태인 거취에 달렸다",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE8zM1gtSFlWVUhPZDNlTkpqNmlIM3p3bnFQaHdmT1ZWMkVXZnloLWROM0NKSlFSUGFyQXFSY0JYRWdSZEZTeGJ4dDg4SWx6cnVGSHRJZEVBcHF2WWtUZmFqWHdyRnNTWlU?oc=5",
+        "source": "한겨레",
         "date": "2026-11-30"
       }
     ]
