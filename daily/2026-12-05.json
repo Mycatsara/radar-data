@@ -520,6 +520,266 @@
           "date": "2026-12-05"
         }
       ]
+    },
+    "브래드 갈링하우스": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "리플 CEO \"양자컴퓨터 위협 현실…내년까지 대응 서두를 것\"",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=02460006645675240",
+          "source": "마켓인",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "비트코인(BTC) 5만 1,000달러 붕괴…리플(XRP)은 양자컴퓨터 공격에 더 안전할까",
+          "url": "https://www.coinreaders.com/275582",
+          "source": "코인리더스",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "XRP 원장 재단, 리플·프로젝트 일레븐과 NSA 촉구 직후 다단계 양자 전환 계획 개발",
+          "url": "https://www.wikitree.co.kr/articles/1180245",
+          "source": "위키트리",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "육군사관학교": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "폐교 없다더니… 분노하는 軍 원로들",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=60402",
+          "source": "주간조선",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "국군사관학교 창설 기본계획 수정안 쉽게 정리해드립니다 - 영상 | 멀티미디어",
+          "url": "https://www.korea.kr/multi/mediaNewsView.do?newsId=148977074",
+          "source": "대한민국 정책브리핑",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "[인물포커스]-김순택 경남도의원",
+          "url": "https://news.knn.co.kr/news/article/195284",
+          "source": "부산경남대표방송 KNN 뉴스",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "김간지": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "구독자 92만 ‘머니그라피’, 민희진 출연 방송 통째로 폐지…“사업적 관계 고려”",
+          "url": "https://www.hani.co.kr/arti/culture/culture_general/1290653.html",
+          "source": "한겨레",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "\"민희진 나온다\" 예고편 공개한 토크쇼…돌연 불방 선언 무슨일?",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/05/2026120514061843977",
+          "source": "머니투데이",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "‘민희진 출연 예고’ 유튜브 ‘무아지경’ 전격 폐지…“사업적 관계 고려”",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261205/135148190/1",
+          "source": "동아일보",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "루원시티": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "인천 서해구의회 공정숙 위원장, \"재정위기 극복 지역경제 활성화에서 해법 찾아야\"",
+          "url": "https://www.dtoday.co.kr/news/articleView.html?idxno=808639",
+          "source": "일간투데이",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "서해구의회, 제284회 정례회 제3차 본회의서 안건 50건 의결",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3772766",
+          "source": "국제뉴스",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "인천 서해구의회, 구민의 쾌적한 일상과 지속가능한 도시 성장에 ‘정책 역량’ 집중",
+          "url": "https://sports.donga.com/region/article/all/20261204/135143068/1",
+          "source": "스포츠동아",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "실버팰리스": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "출시 앞둔 中 신작게임 시연에 최장 3시간 대기…韓팬심 공략",
+          "url": "https://www.yna.co.kr/view/AKR20261204146500017",
+          "source": "연합뉴스",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "엘리멘타, 신작 RPG '실버 팰리스' 12월 5일 프리뷰 특별 방송",
+          "url": "https://zdnet.co.kr/view/?no=20261204150942",
+          "source": "지디넷코리아",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "출시 열흘 앞둔 ‘실버 팰리스’ … 킨텍스에 펼쳐진 추리의 세계",
+          "url": "https://biz.newdaily.co.kr/site/data/html/2026/12/04/2026120450276.html",
+          "source": "뉴데일리 경제",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "이종범": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "[포토] 정윤진 감독, 지도자 부문 아마특별상",
+          "url": "https://www.mt.co.kr/sports/2026/12/03/2026120315452010834",
+          "source": "머니투데이",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "[포토] 인사말하는 이종범 한은회 회장",
+          "url": "https://www.chosun.com/sports/sports_photo/2026/12/03/MZRGMNTBMJTGKMBQHFRDEZTEMI/",
+          "source": "조선일보",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "[MD포토] 양현종, `이제는 육아에 전념할게요`",
+          "url": "https://mydaily.co.kr/page/view/2026120312490827610",
+          "source": "마이데��리",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "김용건": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "\"31년 떨어져 지냈다\"...박정수, 둘째 딸 생각에 '울컥'",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/03/2026120320541450505",
+          "source": "머니투데이",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "박정수, '정경호 父' 정을영에 '230억대 건물 선물' 입 열었다",
+          "url": "https://www.newsis.com/view/NISX20261203_0003893370",
+          "source": "뉴시스",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "\"손 너무 많이 가\" 박정수, 김용건 캐스팅한 나영석에 극대노",
+          "url": "https://www.koreadaily.com/article/20261204050227193",
+          "source": "미주중앙일보",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "대구": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "대구의료계 '80년 역사' 한눈에",
+          "url": "https://www.news1.kr/photos/8249357",
+          "source": "뉴스1",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "'대구시의사회 창립 80주년 기획전시' 경북대 박물관서 개막",
+          "url": "https://www.news1.kr/photos/8249363",
+          "source": "뉴스1",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "'은퇴가 없는 삶' 헐크 이만수",
+          "url": "https://www.news1.kr/photos/8249341",
+          "source": "뉴스1",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "어린이": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "캠핑장서 SUV가 앉아있던 아이들 치어…6살 여아 사망",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261205161001dX9",
+          "source": "연합뉴스TV",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "거제 캠핑장서 SUV가 어린이 3명 덮쳐…6세 여아 숨지고 2명 부상",
+          "url": "https://www.khan.co.kr/article/202612051234001",
+          "source": "경향신문",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "경남 거제시 캠핑장에서 SUV가 어린이들 들이받아‥1명 사망",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6871200_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-05"
+        }
+      ]
+    },
+    "눈꽃": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-05T21:30:00+09:00",
+      "lastSeen": "2026-12-05T21:30:00+09:00",
+      "news": [
+        {
+          "title": "\"곤돌라 15분에 걸어서 20분이면 눈꽃 정상이라니\"… 입장 무료에 주차까지 되는 겨울 국립공원",
+          "url": "https://www.ardentnews.co.kr/news/articleView.html?idxno=22419",
+          "source": "아던트뉴스",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "15화 16. 덕유산과의 불시착",
+          "url": "https://brunch.co.kr/@sun0707-a519/103",
+          "source": "브런치",
+          "date": "2026-12-05"
+        },
+        {
+          "title": "겨울 산문이 닫힌 자리, 와인의 온기와 꺾이지 않은 예술혼, 12m 거인의 발차기를 만나다",
+          "url": "https://www.d-art.co.kr/news/articleView.html?idxno=6757",
+          "source": "https://www.d-art.co.kr/",
+          "date": "2026-12-05"
+        }
+      ]
     }
   },
   "sections": {
@@ -1088,6 +1348,42 @@
         "title": "“일본도라도 챙겨야”…치안 강국 日서 호신용품 불티난 이유",
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9rM09FRGJ4S0xMM1c4SkYzclF2N1BqNXBkNjNuWEtuWDgwSDhjWGk5Z3BTbzFtZG1KcnZfQVVBNTRNYzdMOGNoR21iU21feHh3cTNtRmF3ZzU?oc=5",
         "source": "국민일보",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "“삼전 69만·하닉 370만 간다”는 증권가…오픈AI 악재 딛고 재시동 걸까",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1EV0JsT3JyVjBKTWt5TkZ1TTBvUVZ4Zi1JOXZIcnhzR0c3UVJ1SzRJVUtPZjktNTBHVkRiWDFqN1k0WVlYQ18tekZIYm9sdmFUV244OGJESlfSAVRBVV95cUxQdzRQYUhzVnNpNDRuU0ZtU2hCcVVxTDZsWWNxbWtsMkVrc25nWHZVMUNldHJKX0hSelliYXNqQU9TdVRiX1lkYnMyMG11TnRUSER3ZGo?oc=5",
+        "source": "세계일보",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "\"3000만원? 비싸도 할래요\" 10년 새 8배 늘었다...수술실 꿰찬 로봇",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GUTRfanFEYWJSS3pFMDZ1TEVmdzhfczV6U0dEblFST1oyQmhrbkpwd1VLel9UQWZxT0FHalVLNTdnRUxMNW5aOUJOUjh4NmZlQnhoWUZlY1lDbTRmZGFiWVJaQjdyRGdLdUHSAW9BVV95cUxPOFVkenh1RFEzMVhWYWFiajVqdnlvZXI5MzEtTFpoZDQ0dVFpdG5uVG1TLVBINXJJdFg1c214N2U5dENlRTZ0Z25YNEk1SFRlRl9PcnQxc2NnQXNocFJ6X1JHcmVQU1dLczA1N3VNNmc?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-04"
+      },
+      {
+        "title": "젠슨 황 \"앨리스 황에 내가 먼저 접근… 2024년부터 베이징 등서 성적 관계 맺어\"",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNkprY1pUeUNKREZaRmhvdzZYUGNkWkgxQ1dLamc2ZW5ZT1hzdHpQSG5JM3ZOSkFKQlZaMnVoeVdEUEVjRzJ2YlB2MlpOczBfa1FhODZmTE5KT0FPNUhQaUo1anpYb09oRVRCTkxXUzMtUlUtMmZVdDVqaVhsQUE0ZmhPQ1RFeEx0ZENibFl1VlBJT2FnUVJRQlZFcUotUQ?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "“머리에 카메라 숨겨 수학 外 전부 1등급”…‘내신냥이’ 수사",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15ZmpIQjRyTFV3WVFRc0F5bnFjSEFlTHY5VzlxOTYwd19zSEFMTG1pZXpTeEM0MjZ1NUcyeVFpb2d4N2NvUnp4TGtIRVQtY1FLVXc5NW5mWDc4MHlUVU5La0FNd0lzOU5oRi1DZDhaSEpZeUNSQmfSAWZBVV95cUxObVp6SVloRUpaUXRRdVk3eU0xNk14X19kVHRYYkVZRE5Dcld6SG8xN0lQQlcyekt1SWhVelFmMXRYRDJvY3RZMU1IeU44aXZXdm1kc2VZblE1QUxhQ3o5VDVuRmhPc3c?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "비트코인 창시자 사토시, “양자컴 나와도 대비 가능” 시사⋯ 2010년 문답 재조명",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBNQVdXcmxZenpYNWtnRVRRbHM2WDAzTlRKcjJLZG5kLU5xem03ZVJHMHg5dkVnYkplY3IwenM5bFRQWmw0bXAzdzVpNWRYTXo4eGlPdXlLSzk?oc=5",
+        "source": "블록미디어",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "\"SK하이닉스, 미 뉴욕주 60조 원 규모 낸드 공장 계획 철회\"",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1sUVpPVmZCM2lhZS1OTFB3SlZpWUQ0T3RvbUxuekNPNUIwNkdhbHdycjJiR2tpRG5DQ2pxQnY0YW1qZF9XdHVuOWVqdGVFTTc0eG0zamZYU015UVNPOXJHMFhBaGFfY1BCYUVnSEVtT2RNYk5w0gF0QVVfeXFMUEktZFgwTm5XT2JiMElBV0pmb3RwRmYtZjc0MFJlOEllM1BMOW83VXpmbjhrLVhqMDVzcTh6alltYi1NYWRjSjhEOVBSTWt0ZU84VjI1cURRek1LUGttMU1PX2xVb1lsYTdRcTEzb0dJYWEtVlg?oc=5",
+        "source": "MBC 뉴스",
         "date": "2026-12-04"
       }
     ],
