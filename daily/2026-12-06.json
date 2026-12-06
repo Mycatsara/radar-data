@@ -520,6 +520,247 @@
           "date": "2026-12-05"
         }
       ]
+    },
+    "복면가왕": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "첫 무대는 6연승 강승윤..美에 팔린 '복면가왕', 11개월만 돌아온다",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/05/G42TEOLEMZRWIMTBGFQTINBRMI/",
+          "source": "조선일보",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "'복면가왕 시즌2' 첫 회부터 김범수 극찬 우승 후보·반전 정체 공개",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773715",
+          "source": "국제뉴스",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "[SC초점]'음악 예능 명가' MBC의 자존심…12월 편성표에 담긴 승부수",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-04/202612040100030050002113",
+          "source": "스포츠조선",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "관저": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "이 대통령 부부, 오늘 청와대 관저 복귀‥\"국정 컨트롤타워 완성\"",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/6871308_36911.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "이 대통령 부부, 청와대 관저 입주…문 전 대통령 퇴임 후 1,672일만",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8731202",
+          "source": "KBS 뉴스",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "이 대통령 부부, ‘한남동→청와대’ 관저 이사…“1672��� 만에 ‘완전체’ 청와대”",
+          "url": "https://www.khan.co.kr/article/202612061634001",
+          "source": "경향신문",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "sbs": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "Magnitude 2.3 earthquake strikes west of Jeju, with no damage expected",
+          "url": "https://biz.chosun.com/en/en-society/2026/12/06/IV5LVMHLDNFC7HP7TEPU47HBM4/",
+          "source": "Chosunbiz",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Korea Meteorological Administration Reports Magnitude 2.3 Earthquake West of Jeju",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879942",
+          "source": "news.sbs.co.kr",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Man in 60s Injured in Battery Explosion at Incheon Villa",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008879848",
+          "source": "news.sbs.co.kr",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "상담사": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "인간상담사에게 한숨쉬며 전화 안끊는 'AI비서'…악성민원인 됐다",
+          "url": "https://www.yna.co.kr/view/AKR20261204160300004",
+          "source": "연합뉴스",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "한 달 만에 57만명 몰린 '앱' 뭐길래…네이버·쿠팡 '날벼락'",
+          "url": "https://www.hankyung.com/article/2026120406361",
+          "source": "한국경제",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "[크랩] 구글 제미나이도 제쳤다…한국을 뒤집은 AI 비서 ‘피클’의 정체",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731156",
+          "source": "KBS 뉴스",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "원희": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "런닝맨 : [선공개] 나연, 유재석×지석진×하하에게서 악착같이 지켜낸 튜브♨ (ft. 원희)",
+          "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC484564528",
+          "source": "programs.sbs.co.kr",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "있지 채령, 재킷 벗고 칼각 댄스…파워풀한 춤사위에 '런닝맨' 폭소",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6377660",
+          "source": "뉴스1",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "트와이스 나연·있지 채령·아일릿 원희 '런닝맨' 총출동",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773671",
+          "source": "국제뉴스",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "persebaya vs persib bandung": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "Bobotoh Gelar Nobar PERSIB di 10 Lokasi Bandung",
+          "url": "https://twaslnews1.twaslnews.com/8947582/",
+          "source": "شبكة تواصل الإخبارية",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Link Live Streaming Persebaya vs Persib: Tanpa Peralta, Tolic Pasang Beckham di Winger, Klok Hadapi Kreativitas Rivera! Tayang di TV",
+          "url": "https://afu.id/olahraga/link-live-streaming-persebaya-vs-persib-tanpa-peralta-tolic-pasang-beckham-di-winger-klok-hadapi-kreativitas-rivera-tayang-di-tv",
+          "source": "AFU.id",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Persebaya Turunkan Sananta dan Lagoa Hadapi Persib Bandung",
+          "url": "https://cwibc.co.id/persebaya-turunkan-sananta-lagoa-persib",
+          "source": "cwibc.co.id",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "무기": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "中, 인공위성서 무기 쏴 미사일 요격 시도…‘스타워즈’ 현실로?",
+          "url": "https://www.chosun.com/economy/science/2026/12/06/A4R2LSGXEFBNNIMNRHHJAEYBJI/",
+          "source": "조선일보",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "중국, 세계 유일 신개념 우주 무기 첫 시험",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=724587",
+          "source": "뉴스타운",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "미군 \"中, 위성으로 지상발사 미사일 요격 시험\" 공식 확인",
+          "url": "https://www.yna.co.kr/view/AKR20261206030700009",
+          "source": "연합뉴스",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "조세": {
+      "count": 1,
+      "maxTraffic": 20000,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": []
+    },
+    "더 제너레이션 매치": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "밝은 표정의 원태인",
+          "url": "https://mobile.newsis.com/photo/NISI20261206_0021557991",
+          "source": "뉴시스",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "[포토] 곽빈-원태인 '우리가 한 팀에서 뛴다면'",
+          "url": "https://www.mt.co.kr/sports/2026/12/06/2026120618155917668",
+          "source": "머니투데이",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "류현진 vs 이정후 '2026 더 제너레이션' 실시간 중계 채널 및 출전 명단",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3773779",
+          "source": "국제뉴스",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "수학": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-06T19:44:00+09:00",
+      "lastSeen": "2026-12-06T19:44:00+09:00",
+      "news": [
+        {
+          "title": "리만가설 푼 AI…옥스퍼드 석학 \"수학자 더 필요해진다\"",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01689206645675896",
+          "source": "마켓인",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "이제 난제는 AI의 몫…인간은 증명 파헤치는 '수학 고고학자' 된다",
+          "url": "https://www.hankyung.com/article/2026120623081",
+          "source": "한국경제",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "167년 묵은 수학계 최대 난제 ‘리만 가설’, 정말 클로드가 풀었나",
+          "url": "https://www.sciencetimes.co.kr/nscvrg/view/menu/248?searchCategory=220&nscvrgSn=262741",
+          "source": "사이언스타임즈",
+          "date": "2026-12-06"
+        }
+      ]
     }
   },
   "sections": {
