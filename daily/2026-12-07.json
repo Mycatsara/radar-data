@@ -248,6 +248,266 @@
           "date": "2026-12-06"
         }
       ]
+    },
+    "샘 올트먼": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "앤트로픽, '페이블 5.2' 능가하는 미공개 모델 2개 공식 확인",
+          "url": "https://www.aitimes.com/news/articleView.html?idxno=218152",
+          "source": "AI타임스",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "샘 올트먼 \"AI 특이점 임박…기존 반도체 가치 달라질 수도\" [IT썰]",
+          "url": "https://www.mt.co.kr/tech/2026/12/07/2026120708320681109",
+          "source": "머니투데이",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Anthropic은 자신의 이상에 부응하지 못하고 있다",
+          "url": "https://news.hada.io/topic?id=38436",
+          "source": "GeekNews",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "애널리스트": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "한준호, 서울역 노숙했다던 그 때…저서엔 \"가이드로 일하며 싱가포르 방문\"",
+          "url": "https://news.jtbc.co.kr/article/NB12331653",
+          "source": "JTBC",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "[속보] 한준호 \"학벌 보는 시선서 자유롭지 못했다… 진심으로 송구\"",
+          "url": "https://www.chosun.com/national/national_general/2026/12/07/7IVKSST3MZCMRJSX55PNE4YFGI/",
+          "source": "조선일보",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "[단독] 한준호 석사논문, ’과다인용’ 의혹…계산 오류·영문 오기도",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261207051029etU",
+          "source": "연합뉴스TV",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "김시우": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "우즈, 골프 황제가 돌아왔다…첫날 최하위",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8730709",
+          "source": "KBS 뉴스",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "[PGA] 우즈, 2년 만의 복귀전서 '꼴찌' 탈출 실패…\"긍정적인 부분 분명히 있어\"",
+          "url": "https://www.newspim.com/news/view/20261207000301",
+          "source": "뉴스핌",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "김시우, 히어로 월드 챌린지 공동 3위…세계 1위 셰플러 ’우승’",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261207100533ZrW",
+          "source": "연합뉴스TV",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "qwen4": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "Run Qwen4 35B A3B on AMD Ryzen™ AI Max Agentic PCs and Radeon™ GPUs",
+          "url": "https://www.amd.com/en/blogs/2026/run-qwen4-35b-a3b-on-amd-ryzen-ai-max-agentic-and-pcs-radeon-gpus.html",
+          "source": "AMD",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Alibaba’s Free Qwen4 AI Closes In on Leading Local LLMs With Just 24 GB of VRAM, but GPT-6.2 and Claude Opus 5.5 Remain Ahead",
+          "url": "https://wccftech.com/alibabas-free-qwen4-ai-closes-in-on-leading-local-llms-with-just-24-gb-of-vram-but-gpt-6-2-and-claude-opus-5-5-remain-ahead/",
+          "source": "Wccftech",
+          "date": "2026-12-07"
+        },
+        {
+          "title": "Qwen4-35B-A3B stuns: a small, fast, cheap Apache 2.0 open weights model that can run locally on standard laptops",
+          "url": "https://venturebeat.com/technology/qwen4-35b-a3b-stuns-a-small-fast-cheap-apache-2-0-open-weights-model-that-can-run-locally-on-standard-laptops",
+          "source": "VentureBeat",
+          "date": "2026-12-07"
+        }
+      ]
+    },
+    "오클라호마시티 대 la 레이커스": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "Los Angeles Lakers 45 - Oklahoma City Thunder 47: 2nd 4:35",
+          "url": "https://sports.yahoo.com/nba/los-angeles-lakers-oklahoma-city-thunder-2026120625/",
+          "source": "Yahoo Sports",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "JJ Redick has blunt response to Lakers’ chaotic OKC delay",
+          "url": "https://sports.yahoo.com/nba/articles/jj-redick-blunt-response-lakers-232813270.html",
+          "source": "Yahoo Sports",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Los Angeles Lakers' plane diverted to Kansas City due to severe weather",
+          "url": "https://www.kmbc.com/article/los-angeles-lakers-plane-diverted-kansas-city-tornado-warning/74624414",
+          "source": "KMBC",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "teams": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "Key for each team to win the CFP title and what could stop them",
+          "url": "https://www.espn.com/college-football/story/_/id/50694144/cfp-how-win-title",
+          "source": "ESPN",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Georgia, Utah, Notre Dame and Wake Forest top College Football Playoff bracket",
+          "url": "https://foxbaltimore.com/sports/sports-unlimited/georgia-utah-notre-dame-and-wake-forest-top-college-football-playoff-bracket",
+          "source": "WBFF",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "CFP highlights: Georgia, Utah, Notre Dame and Wake Forest top the playoff bracket",
+          "url": "https://apnews.com/live/top-25-poll-college-football-playoff-bracket-12-6-2026",
+          "source": "AP News",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "최저임금": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "최저임금도 못 받는 배움터지킴이…그마저 없는 학교 최소 278곳",
+          "url": "https://www.yna.co.kr/view/AKR20261204151600530",
+          "source": "연합뉴스",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "학교 피습 대책 '배움터지킴이'…최저임금도 못 받아",
+          "url": "https://www.nocutnews.co.kr/news/6617661",
+          "source": "노컷뉴스",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "학교 안전 인력 1900여곳 부족…최소 278곳은 아예 ‘미배치’",
+          "url": "https://www.seoul.co.kr/news/society/2026/12/06/20261206500095",
+          "source": "서울신문",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "경제학자": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "\"세무사처럼 외운 지식으로 승부하는 직업부터 AI로 대체될 것\"",
+          "url": "https://biz.chosun.com/stock/stock_general/2026/12/07/GNSDGMZXMMYGMOJVGFRDEM3BGE/",
+          "source": "Chosunbiz",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "중고생 자녀 둔 4060이라면, 학원비보다 먼저 봐야 할 입시의 변화",
+          "url": "https://v.daum.net/v/FEQrMU6bmR",
+          "source": "Daum",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "김현철 교수 '의대 쏠림 국가 발전에 한계'…AI 노동 충격 진단 : 경제일반",
+          "url": "https://news.jkn.co.kr/post/1148576",
+          "source": "재경일보",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "청룡영화상 남우주연상": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "송윤아, ♥설경구 청룡영화제 4번째 남우주연상 축하…남편 위한 케이크",
+          "url": "https://www.news1.kr/entertain/celebrity-topic/6377368",
+          "source": "뉴스1",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "송윤아, '♥설경구' 자랑…청룡 최초 남우주연상 4회 수상 \"감사함으로 가득\"",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/06/MJSDCNRXMZSTIZJZME2GINRXG4/",
+          "source": "Chosunbiz",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "백상 땐 ‘동지’, 4년 뒤 청룡에선 ‘영원한 동지’…송윤아, ♥설경구 수상 케이크 공개",
+          "url": "https://www.mk.co.kr/news/entertain/12226980",
+          "source": "매일경제",
+          "date": "2026-12-06"
+        }
+      ]
+    },
+    "피클ai": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-07T10:25:00+09:00",
+      "lastSeen": "2026-12-07T10:25:00+09:00",
+      "news": [
+        {
+          "title": "AI비서 전화 민원에 스트레스 호소하는 상담원들...\"자괴감 느껴\"",
+          "url": "https://www.ytn.co.kr/_ln/0103_202612070914437002",
+          "source": "YTN",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "한국소비자원, AI 비서 전화 가이드라인 마련…“사건 관련 응대 안 해”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8731567",
+          "source": "KBS 뉴스",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "한 달 새 설치 19배 증가…네이버·쿠팡은 왜 '피클' 막았나",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008879583",
+          "source": "SBS 뉴스",
+          "date": "2026-12-06"
+        }
+      ]
     }
   },
   "sections": {
@@ -793,6 +1053,66 @@
         "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE9zU3I5djctQXJvSU1Ieldjd0pDeUFfR0h1a1V1ZlZNWERQTjZ0d2x1VE9yVEZrOFl1akZfdWlNMFhpM0RTQWNBTUQ1Zw?oc=5",
         "source": "GeekNews",
         "date": "2026-12-05"
+      },
+      {
+        "title": "SK하이닉스·TSMC, 엔비디아 의존 줄이기…젠슨 황 사태 여파",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMElfdHN1WS0tSVB6TUhtNzFEMHp2V0h3dldLX0NiMDVlcVZ0MWVXUi14akdUU1NPV2JaOVVnRkFrbnhjT0UxYXFHV0ZxOTc4MVJkWlhDSWxEMXNEd2NmUlNrM0VVNmxsMVhwLWM0eUxORFl0eWVZVTVwb1NqT2NMaQ?oc=5",
+        "source": "이데일리",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "“비트코인 다 팔았다”…4만달러대로 폭락, ‘부자 아빠’도 손절했다는데",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1JOEFSTGI1dU9OZmp3bFJ2Z1BpTFlRcy0wX2M3Y1R6UlV0cWhOWHlEVTl1TnZTQzN1U2xXVGVNZU5GQWl3NjU4VnNfUTZKV2gwREE?oc=5",
+        "source": "매일경제",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "삼전닉스 개미들 '날벼락' 맞았는데…\"지금 사라\" 반전 전망",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1oeE1YYzM3Yi1QM0lmcmhHSGVzOF9Gd09keTBDb0p0QW1qRTU2Mng0Q1plNThZLTZ0b0N4VFF4Y3FORWo3ZlhiY3NfWW9xVzlsODNqaDQzZ3FNZw?oc=5",
+        "source": "한국경제",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "“AI에 암호 뚫릴수 있다” 소문이 사실로… 비트코인 한달새 반토막",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE03ejJUSVIxd0cyV2RINDNkMnVRbS1POHotZjNvZGxWclUzczNzVFAwYndUMWMycklsQlRqa01WM20yenRpbFZKeWU5LVV6VjQtek1mZTJyZ21adnBHdHJ2b2JHaVkta3JvTWpwb0hqOU53eUJXc0HSAWZBVV95cUxQVE5XalN5ZkhDWlhQTEJaNV9DYVViMnBucE9TLWR2REJINE5pRWxpNVVMNWJ5cXRvdGxoaTF2YVBPeDZBMXVGNmJEOXVRcUtuUktJcDFCelMxc1N5N2pGQzhTSU1YS0E?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "[단독] 재사용 발사체 기지 ‘제2우주센터’ 고흥으로 낙점",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQcXBQdWtYSGV6UUlhVzJIekNrYUNid1J4LUhJdHgxQzlDSzdKZWw2MjlTVDBNNjFBTnJmUkFwaEU1anlXdXN1bTlQOG50aXFTY0x4MVZYZVViVFBHS3luZDBtNFVaU1h2aV9KMy00M0JWQkxEc3RRSFNoYlZmclNWVlJ0Yw?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "\"양자 내성 비트코인 64일이면 전환 가능\"--에스프레소 CEO",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1hbWdOV25peXpWLUFnUXQ2SGdKWWpXS1lrb1J0TFkyd1A2ZzRVenhrLTJ6R0RudkJGTHIzYm9SdEpBdnBJQW5GRkpEQnRmQ3NmcExlUHhlRnE?oc=5",
+        "source": "블록미디어",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "에너지·탄소 줄이는 난방…삼성전자, 가정용 히트펌프 보일러 출시",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUGZkLXJ3a1kydUZOcUJIZHEtNFRMbzBqVzhUNHdBWU1tak9jdTJWeEFBQ19FN0RmNTkyeHFuWGFUYUhlOElCWDU5RDc4RGkwRUQ5TXpEVmowMklTS3dZbUZpT2hrOWR3MWxWb2lJMXktd2ZpNHdlcnFuUFMwWmtXRg?oc=5",
+        "source": "이데일리",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "\"AI에 비트코인 암호 뚫릴라\"… 세계 최대 거래소, 코인 새 지갑으로 옮긴다",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORGd2T0dIWTNYQndzaUlTbkRKVXotTkQ3ZDBXS0hVdnh0aEZyVnNlTGdwclBHbDB1R2FVNTZrb1dLR000RTZnaWVjUUg0SGlNZXpjaV83X2NzR2o1cEJFQnNvSjJxdFcxSVEyNXRQWm9iOEJpVWFvM2lPOW5WQXFQcmxaZw?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "[단독] 전구 갈아 끼우고, 손가락 춤도…삼성 휴머노이드의 ‘손기술’",
+        "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA4dkFfUm9kWklJSGxDVVhFOVBwX2dlQ19xcDNpV1YwR01WY3Z4S0ZFTldjNS1tTlRUWW04NUpETVdqU2hOX200VDFhdmYxMzF0VDJPVTF3?oc=5",
+        "source": "중앙일보",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "AI 강해도 약해도 문제…딜레마 빠진 시장, 산타는 올까 [빈난새의 빈틈없이마켓]",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE82bE96c25pUzFBbmxjdjk3MFdpeWpfRE1ZYWlyYlduTWhqSkh3WXJJVm9DYlVnSFJXeno5T3A5bEx0eDNPaUxZajN4UjdxZzNFcXpEUTNRNElCZw?oc=5",
+        "source": "한국경제",
+        "date": "2026-12-06"
       }
     ],
     "ENTERTAINMENT": [
@@ -1277,6 +1597,126 @@
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1QN2paNDF3REhLUkRQZ0x1c1lkQUNJMWxjUGJfd01EVmtNVGZpWVY1N2NaUFFsTW1jcHpjdTI3a0Nkc1g2NDFUWFpodkszeUtsMGQ3NGhfTmdfQzg?oc=5",
         "source": "일간스포츠",
         "date": "2026-12-06"
+      },
+      {
+        "title": "오현규, 후반전 교체 투입 후 ’2골 1도움’ 맹활약…베식타시 6-2 대승 견인",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9kOGE4NEhmeE5DY2Frd280TWxWQVRKN2p3dXNHN0hGb19JUzBOX1JxS04zMmlHOEc2TG9zNFVFRjlvdTRnS0o1U3paRjVqd2czVkFBVTdUZF9YQjg4M19CTFVRZjRvbW8?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "김진수 vs 이동경 vs 김대원…올해 K리그 최고의 별은 누구",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSRlFDSjhZTFhMandzbnNyMmYxUVpWWFRLWi01UUV1c21JUXZGckUxbGw3R2JaRzFXMUpkU1FYUkZNQW5YQTVqR1Z1bXBhOXNQX1hUSQ?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "(R)대전하나시티즌, 2년 연속 준우승으로 '유종의 미'",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBmM0NzWXMxOFhjSTFic0dORHB0ZEhfMW9GYVZzSGhCRWN0bTRHT3lzSFZWU0d0ZVFVc0NLWkZScEQ5a1NFZmNlZkV1UmFDcy1EZ0VFcXMwSTE3MUV5U3J1ajZR?oc=5",
+        "source": "티제이비",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "뉴스UP 12월 07일 07:50 ~ 09:18",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9DbmJDR2pzZGJ6MkVzQWlMR1ItSXN1dG90WU1vMEp3TnRFdTFHa0lZQkNDVlpja28tM1dUVkRXdWdVYlJJTlFmbGpPX29XVlRYTjZVWl8welZ4Ylg4YjdwLVc3SHU1QQ?oc=5",
+        "source": "YTN",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "'승격 약속' 지켜내고 대구 구한 '킹' 세징야, \"다음 목표는 K리그1 우승!\"",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNWo1N3pXNUxKQnAzMjJVc28xaWpHZEhPNGN3V3NsX0w0enYyX0s5LWY5Z3g4RDBGbTVCbk1UdEg4c2tQbEhiYjVfZkl6ZXZQSnpxQV9fY0dSbkNMWVNkN0JKZlBFcE9yRU81eHQwc1FIbno4Z1RIVVgxODRhVEdMV0VLNA?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "김시우, 히어로 월드 챌린지 공동 3위…세계 1위 셰플러 ’우승’",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9sQVZWUDlWUkxNaG1rMlMtX1hoUExBZ2FmaVpra0p3TUVmNmt2RnhuV0dFYUYwZGRiUThKdXlzMW14cUJ4NjRvaEdkQnIydzFxbURUa3RsZWpnMElUMzZ1SUNReGloekk?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "다시 원점 온 축구협회장 선거, 혁신위는 다섯달 동안 뭐했나[생생확대경]",
+        "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOMlhLRll1bjZwUlU1MWFKazR6Z1o0cnN5bDRNcHVCS1pyTm9MS3BRc2Rpd1dYT1dKQmVPa0JqakF0RW1IYkphcy1rQTVwd3dYaFQ4NWdLRGZUQTN3c3UwcWVfY0czWWJHT2RCT0U3cHVvcGZmcXdFUGhkamMzTHA1cw?oc=5",
+        "source": "이데일리",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "\"연봉 3000만 달러, 2년치 다 포기할 수 있나? 구단주들은 다르다\" ML 직장폐쇄, 선수들이 이길 수 없는 싸움인가",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5reHNfY1VfT09RejU1dC1YYVBfRm51V2JjNlFDSVdsaHdiRE9xQktkUnBWbW1GckJHUkp6d1E4Vm1LQzFVaG1BVksyUEp0WjlSX3VCNXM5ZWYyeUF4czhnTGFyZmt1eWU0TEHSAW9BVV95cUxNUkRmUExtc3lTZWNOZW1zaEtqaURsZzZXSVM5cThlUXNrSGZXRnd4YmRYTUFGR3RySUVDMFhyS1lpRE45Y003bjA0czh6V2I3OHlNWENWSDRoOVh3TlRoMDFmQ193eks1U21IUzkxQzQ?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "구자욱 ‘8308’과 원태인 ‘푸른 피’…갈린 삼성 팬심",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFaVNvN3RCd0l1UE14aTJGMjRPX204M3BMN19COTBxWk1DX2d0Njk0NEhoeXVxLUpKenlFR1dpODEyZjRlQ1pQVWR4WExtQk4tMU1odA?oc=5",
+        "source": "이투데이",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "프로배구 남자부 3강 싸움 치열…7연승 GS칼텍스 막을 자 누구",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UUGdNcnBzakN2eG9sWVlrV3ZBVjFMRmFpYUsxMEstSEp3akRVUUd2b2VUS19MY3l5ZTg2TG5CdGlSdkdqQ1lyakQtMGtSWVhkUVZBSUhBaWppUVU?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "대한상의, 제주서 첫 ‘찾아가는 사회적가치 페스타’ 개최",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBPbzFLTTZTSHZKeTFOZ2lHdDN2dmFzdThWNHprdmpYOXd3dXQ3QnJNUzZzcmJDeDgwdGFibGZWajQ0M1ZqQjJ1NkVIS0JyUUVHbG5FNUhpRFE2b202VzdhSE5Pdw?oc=5",
+        "source": "에너지경제신문",
+        "date": "2026-12-07"
+      },
+      {
+        "title": "이러니 롯데에 뺏겼지…우승팀과 결국 결별→벌써 기대 가득하다 \"커쇼 제친 MLB 1위 무기 건재\"",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNb2VkVzE2cUo2YkY5OHI5Q1poY0FhYzBNdlBhZDRnUkJpREw1UWRNVzVzNjRiejVaMnhrdFlBMVVqS05GTkpUTWRKWmlldlhfb0l1Nl96UFRLYlp0U1BlUUhZQk5DbFg2b211UHZHSW5aV3laRmF6aUFsc3pWbnpocXFKLTNZTW1wd213?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "‘국대 은퇴 예고’ 최민정, 5차 대회 혼성계주 우승…남자 계주 金",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FLWhkUTdKNmRfeHlIaHJrRzdzcDVDSFJaWmhhZVRWV1lPTFlOMFNwdWViXzZ1eHhaY1dMSmVPYnFDSkRFbXZ6empFaUlLT3NQaDJjQTlHd2dyY1dEZ3B4NEM4UWFZYXRMTFQzODJsamt4ZWhn0gFmQVVfeXFMT29WS1E0UTJjYlh3c2JoMk1tTWVuWUlsYUdzRWN4LTZ6RE9UNW1lR09tNFRzRXB1T1hFUndycTd0ZlJvX0F6Uk9HMFVRM3ljNllUc1k2YjQ0OTJqSHBBZEM3eVl4bHV3?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "프로농구 가스공사, 삼성 꺾고 2연승…신인 이주영, 데뷔전서 18득점",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9UcGx4eWhTZHdrVXZLSm5KZVY5NzROUXJVdUZZRnZlenJDUnFDcUt2eE1CZnJ1b1FKR2lVTkk3VXBDLUZOXzdjSUpRZ1F1a0gtZ1NreWJJalNXOHVRWC1JMWtIQ1M3RG13aHc?oc=5",
+        "source": "SBS 뉴스",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "피겨스케이팅 회장배 랭킹대회 2026: 남녀 싱글 결과 및 4대륙선수권 출전권 획득 선수 알아보기",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQTVNxUjlzbkczLVdFWjZJSl82cmtZUGc1MXJYcm5YZzlNdkdDUTI2eGdLSkhmb0NLSGhSeFlndEt4S2dGMkdQN2FpSDhlVTVXWXp5dXJrVV9PWTdKaW9nXzdBYVc2VXhaQ3dlLW9xaU9ETTg1ZllBQlg0d1BZWXR6WllTZTVpRHV3cVRoQXdLYTdhMmxXUFdXOTdn?oc=5",
+        "source": "Olympic Channel",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "울주군청 김무호, 이만기 이후 42년 만에 한라급 출신 천하장사",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9hcE9VaG9wSC14UnFMNDJlUVJyQ3BQWFpteVRsY0JIazJXQXdiSWdCMW1OSHl3S3I1LUFDb000XzI5bk1SRmhxWDJVZFF2b2lGSjIyZk1oYnptZ3PSAWBBVV95cUxPSW5kUHpCam1naTVmRUxxb0NuMVpGckJ6SXU2dXAwRXBxS0FOb09rWE1fTlNGbzQ4eE84aTJEaGV5N0t3dkxEQm1CeWRlbW82X1VNQ2lCUHNpbUZ5Z1RaMVc?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "장우진·신유빈 나란히 완승‥독일 꺾고 탁구 혼성 단체 월드컵 동메달",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8wYlA4Z0FseXlQTVNBc1Bubk9tbndtQkdDVHFmczRyTmkxTkdmQ2NTQTZhRUY5dE9CV0JFeEh5TG9abDA0RXRkTkZzVnBieXNLOGliZDRSRFBKdUxINGtROXVLQ3kzN2VkM2tUZWE1RzlQQ2JrT1HSAXZBVV95cUxPRHYxNE4zaDhSakpVcUttU2RvSEhuVWstNDFvZjBReGtVbUVqcVpHeVlraWZnQUJZQXp0bjk2UVduZzFPSW82MjRlUUgwZmszTjQ1ZWQ5aUEyQ2NYWUZLOUZWVEE5dWhBWERuaTFRLU8ydlpCOFJn?oc=5",
+        "source": "MBC 뉴스",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "엄지성, 유럽 무대 첫 멀티골 폭발…스완지 2연승 견인",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ONjRQbml2N010cEdyNUNHX0g3WGNqUnE4LUl2M05EMEdNMUluRGtlX1QtY3JoMlhnLUdiaFl5SW1YNkp1N0phZ2VRVGo5SFVEM1BFTm55d3VLenlYbk90a29INjd1Nk0?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-05"
+      },
+      {
+        "title": "이강인 리그 2호 도움...AT는 대혼전 끝에 5대6 충격적 역전패",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxORXhnRjNhN1BLallCOWd0ZXZLZ001Unp2Q19sbzg4NFRWSjRuZjdEeXNpejF3bUtZTmktSTJyLUVmYzJ4WGNYalRWR0F5enMySnIybXdYT0IySWRBd3lwUUw2eS1jbUVoR0FTMnRjdkNkVk1XYzJpZldrLU5YX2xyVG5HUzNfZUpsdVhV?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-06"
+      },
+      {
+        "title": "[속보] “1명 도착했다” 맨유, 버스 시위에 발 묶인 사이 부상으로 이탈했던 발레바, 경기장 입성",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB2R2N0djB5cVBsVDJ2QnJzUGJyZnlVYWhQb2x6NXRFSUo1dXBacGlwcmN6X0IyU21tdTVsanhDY294ZnpOOGlMbl9zbThOeTJua2FoTjJpMjh4bnBrZ3fSAWNBVV95cUxNbUdDTXVqV01RaGk5WkFiaTlyaDVjNlYxSUNwU2RSYnJzenRYVFpGZXM1OFUzWC1NUkhFZHplQ2hodWY4WHhKSkhXcndLRVBvdWRPcHZzZmQ2N1A1RnFTc0Zxd0U?oc=5",
+        "source": "스포츠경향",
+        "date": "2026-12-05"
       }
     ]
   }
