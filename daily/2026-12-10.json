@@ -260,6 +260,247 @@
           "date": "2026-12-09"
         }
       ]
+    },
+    "조희대": {
+      "count": 1,
+      "maxTraffic": 10000,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "[속보] 조희대 대법원장 \"탄핵 사유 부당\" 반박",
+          "url": "https://imnews.imbc.com/news/2026/society/article/6872478_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "[속보] 조희대 대법원장에 탄핵소추의결서 송달…직무 정지",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008887642&plink=TOPHEAD&cooper=SBSNEWSMAIN",
+          "source": "SBS 뉴스",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "[속보] 사상 초유의 ‘대법원장 탄핵소추안’ 국회 통과…조희대 대��원장 직무정지",
+          "url": "https://www.khan.co.kr/article/202612101804011",
+          "source": "경향신문",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "총선": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "【특집/경선(1)】民 여주·양평 지역위원장 박은미후보,당원주권 혁명 \"제23대 총선체재 대통합 ”",
+          "url": "http://www.ypnews.kr/news/articleView.html?idxno=58457",
+          "source": "양평백운신문",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "[단독] 민주당 경기도당, 2026년 지역위원장 경선 공고에 ‘2024년’ 오기 ‘망신’",
+          "url": "https://www.kyeonggi.com/article/20261207580477",
+          "source": "경기일보",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "김민석 “세대교체가 사명…국회에 ‘새로운 세대 참여��� 큰 숙제”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8735007",
+          "source": "KBS 뉴스",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "박진영 배우": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "유퀴즈 상금에 사비 5000만원 보태 ‘쾌척’···‘100일의 거짓말’ 박진영, 독립유공자 후손들에 5100만원 기부",
+          "url": "https://www.khan.co.kr/article/202612101010001",
+          "source": "경향신문",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "독립유공자 후손 위해…배우 박진영의 뭉클한 기부 [지금이뉴스]",
+          "url": "https://m.ytn.co.kr/news_view.php?key=202612101150014508&s_mcd=0545",
+          "source": "YTN",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "단국대병원, JYP 박진영 기부금 2억원… 취약계층 환아 치료 지��",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3455932",
+          "source": "천지일보",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "chatgpt": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "OpenAI ‘Power Users’ Are Driving Up Water and Energy Use",
+          "url": "https://www.wired.com/story/openai-power-users-water-and-energy-use/",
+          "source": "WIRED",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "OpenAI Says 30 Million Queries Equal a Shower’s Worth of Water",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-10/openai-says-30-million-queries-equal-a-shower-s-worth-of-water",
+          "source": "Bloomberg.com",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "How much water does ChatGPT really use?",
+          "url": "https://www.thetimes.com/us/news-today/article/chatgpt-openai-water-energy-report-consumption-8g22f05g3",
+          "source": "The Times",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "새마을금고": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": []
+    },
+    "icc cwc qualifiers playoff": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "Nepal Defeats UAE by 64 Runs in World Cup Qualifier",
+          "url": "https://cwibc.co.id/en/nepal-defeats-uae-world-cup-qualifier",
+          "source": "cwibc.co.id",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Gyanendra Malla Joins UAE Staff Ahead of Nepal Cricket Clash",
+          "url": "https://www.suaralandak.co.id/en/malla-uae-nepal-cricket-clash",
+          "source": "www.suaralandak.co.id",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "Nepal vs UAE Live Streaming: Where to Watch 11th Match of ICC CWC Qualifier Play Off?",
+          "url": "https://www.sportsdunia.com/cricket-news/nepal-vs-uae-icc-cwc-qualifier-playoff-11th-match-live-streaming-2026",
+          "source": "Sportsdunia",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "지수": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "AI 투자 사이클 동력 여전…월가 \"내년 S&P500 17% 오른다\"",
+          "url": "https://www.hankyung.com/article/202612090255i",
+          "source": "한국경제",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "[미국 특징주] 웰스파고 \"내년 美증시 승부처는 이익\"...우량 대형주 선호",
+          "url": "https://www.newspim.com/news/view/20261209000122",
+          "source": "뉴스핌",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "웰스파고 \"내년까지 S&P500 상승세 이어질 것…기업 실적이 중요\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4448499",
+          "source": "연합인포맥스",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "개인정보": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "롯데ON 개인정보 ‘714만명’ 유출... 롯데멤버스 ‘고객번호’ 포함",
+          "url": "https://www.boannews.com/news/articleView.html?idxno=147917",
+          "source": "보안뉴스",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "롯데온, 회원 714만명 개인정보 침해 사고…통관부호·공동현관 비밀번호 노출 우려",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=851131",
+          "source": "제민일보",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "롯데온마저…해킹에 회원 714만명 정보 털렸다 By EBN",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2205747",
+          "source": "Investing.com 한국어",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "거제경찰서": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "대전경찰청, 성비위 등 의혹받는 경남경찰청 간부 강제수사 착수",
+          "url": "https://www.yna.co.kr/view/AKR20261209182900063",
+          "source": "연합뉴스",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "‘부하 성추행·인사 개입’ 의혹 경찰 간부···경찰, 근무지 압수수색",
+          "url": "https://www.khan.co.kr/article/202612092239001",
+          "source": "경향신문",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "거제경찰서 압수수색…전직 간부 둘러싼 비��� 의혹 수사 속도",
+          "url": "https://www.geojenews.co.kr/news/articleView.html?idxno=98241",
+          "source": "거제신문",
+          "date": "2026-12-10"
+        }
+      ]
+    },
+    "스타 벅스 노동조합": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-10T19:40:00+09:00",
+      "lastSeen": "2026-12-10T19:40:00+09:00",
+      "news": [
+        {
+          "title": "‘308억 사나이’는 꿈도 크다···“8년 내내 우승하고 싶은 마음” 구자욱, SSG 입단식서 ‘화끈한 포부’",
+          "url": "https://www.khan.co.kr/article/202612101723001",
+          "source": "경향신문",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "‘308억’ 구자욱이 쏘아올린 공…역대 가장 뜨거운 스토브리그",
+          "url": "https://www.donga.com/news/Society/article/all/20261210/135178811/1",
+          "source": "동아일보",
+          "date": "2026-12-10"
+        },
+        {
+          "title": "'입단을 축하합니다'",
+          "url": "https://mobile.newsis.com/photo/NISI20261210_0021563247",
+          "source": "뉴시스",
+          "date": "2026-12-10"
+        }
+      ]
     }
   },
   "sections": {
@@ -1397,6 +1638,78 @@
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5mOGtWcVdnVHBUX0pudWhUN0JTajliNnpNa0JIY3lEOURxQ244eUk4cUxjMzhYVEV3eWVMS3NvYWdGMUg0RXJrVU12R2h6bkdqeFU5RnE5eEFMa0E?oc=5",
         "source": "KBS 뉴스",
         "date": "2026-12-07"
+      },
+      {
+        "title": "KIA 타이거즈, FA 홍창기 4년 최대 100억 원에 영입",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9rYzA2S2NDbzlma2dSWnlrTGxUaUo0bUNHZklXWTRDQ1JDRGFNNmNDSW5mVk9uQ3VEcEt6c2NVTzQxc1FxTm5ZWkJobXVZYk9JeXFJbm1VRnY5RTRxLVE?oc=5",
+        "source": "YTN",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "\"전광판 잘못 본 줄!\" 무려 21-3, 안세영 잔인하게 이겼다...중국도 감탄한 괴력 \"日 미야자키 고작 3점, 아마추어 경기 아냐\"",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9PZ2NFeDU3dGxuelhEdG1lRENLajNTd0l6R2xidXdVMVFyaUVUT0FBU1JjeTNGbmI1U2p6LUJkZk94bC1NWWFHSXlRa1hGdjk0TDBLRFZTUVc4ekRhbmJISGVDT0RwalItVnfSAW9BVV95cUxOa25kNkxac19BM0piVHlDUGZUWV9JV0xndlF6SWM5bThQZ1JqMTd2VVdHSDV4UkhXcE85VU9CNTJzSGIzNGpHSFhSODh4bXByYmNZTmdmanpoREVVd1ppUElIZDNnaktjMkdXc0ZxT3M?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "K리그1 전북, 새 사령탑으로 파울루 벤투 선임",
+        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5Mai1PRjJSc3RleDRnM19PemlCdkF3VHB1d0lxejNHTGlsSTA5d3NXQmY0alNhelhESTF3NGQ5SHlIWmY1YzYwMkc4bzdJcU5kc0NEckE3azJBS2NXbERpZENVT0tUM1EzUEtBUW01cWlPS00zaUHSAXZBVV95cUxQRjVJbFBEQnRrRVVJemZPOHF0RVVwNmVlQmdZbTFKN3kyNEhTcmNjenBoRmNlRGZNdzZBUGN4clkyTWhmLTBacE0wdEV6d0J5WDQyZXBXSlVFc2hLMFA4Nlg3cnU3OGtWanFDbXJzcXV4NHNuNWx3?oc=5",
+        "source": "MBC 뉴스",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "구자욱, SSG 공식 입단식…“유니폼만 바뀐 것뿐, 전 경기 출전 목표”",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBvaVRJSGVMdFE2MUEtcjZSTWlWZ2NkTmZONW01dWJjQUxRWWxRbVBsUHFnclpFaVZaTWROSWZ0R0tJdEh5NnBmamZMODFjSUJPQWxGcE1Rby1jckE?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "K리그 승강 PO 1차전서 광주·서울이랜드 1-1 무",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB2eGdfN3FuV3lKTDc4YmF2ckNJMW9ycGRDVE96ZHl5MmVGS1Y3RWMtdzVaMVRMaWsyMTI0bEpCRW9pbnlmSFFEYVUzN3NHVno3Zm1NN2d5dk82R1NwaTI2eGZnUWY?oc=5",
+        "source": "매일일보",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "\"기다려줘서 너무 고맙다\" 이종열 단장의 한마디, 원태인 마음을 움직였다 \"마지막 미팅 참석한게 내 최고의 선택\"",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZmpCdVF4WjV6MU12em5kQkVjZm1uY3ZWUk15UDI1TTJuX3VDTXNSUHd0VFlLanY5d2dVYnBOR25RZU1NelJ4OXRoWTZwZE1mN2FTcm1QT3FIZmtELTdoWlQtb1JrQWNXUkRSa2FFVzdwQ3BWNGNpZXVqVHlVamFPSnNoMA?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-09"
+      },
+      {
+        "title": "K리그2 안산, 구단 역대 최고 성적 기록했던 김완섭 감독 선임",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05YUxCay1YVWo0TXJzNGZpN2s5Zmp6bElrQWlfQnpTQk9la0hsUWtPVUVvS2MtVUdBX3BDOXUyeEZQZDl0d0xmejRydnptWTBtUFZZdDZTTzN4Y0k0UTBXSlZ6N0ZmeTA?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "[사진]신인감독 김연경 인쿠시, 농구장 시투하러 왔어요",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1tX0ZKUGN5dlU3ZFFmSmExSFZrb1B6dEVxTW1vcUpEekYxN0ZScHFXMXNuWjZCTkhpTXBwRklRMFVvUHB6UzNrbXpEaEtrN2dlbmwwWGNMNm9xdmxodjQycW1BdkdjNElCS0HSAW9BVV95cUxNM2JWZU5KRjc0MDlPbXNDdkR0QXQ4MDhHS0RCbzFhdU10NGIySFRCeU9FZHRoVzM5VGFJNDNZZjR6ejRCdlpSTjR5dEcwcjhBQnY2Ym5Hcnh6cWJrYVdobEVvbjFPX3JNbVhKc1JoSWc?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "추경호 대구시장, 대구FC 선수단 격려…1부 승격 축하",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1YMUo2LWxIYWkxdmI4Nmx0OWJiaU53WlI2emEwUk1QYVlpUjYwZWdBZGdoc2oxNnFaWTFmZy1vY01kTk0xSFZZa0Fxd2RwODRuejRKbElINWxYUQ?oc=5",
+        "source": "경북매일",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "LPBA 8강서 김가영-스롱 대진 성사…통산 15번째 맞대결",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9nX3pYQXFkaC1EVnRrbTdjcGFhVTh6X09IaDhvRlBsWGR5ajdJdUJpNi1ndTdBcWFGTTU5MnR6SHM1X0Q1ckQ1emxxN2FpMGhTclliYWVXU2ZpRlnSAWBBVV95cUxNWUp1Q3QxVHgzLXJhODFFZ0ZTclN1VHFkeDhTMS11UzRSNVQxaHF5TWUwVlB3SnZpZFdnd09JV09JMExFRFFyLW1zdVpuZlFpRnJLeGlteGNVbmt0LTl2Y0M?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "이현중, NBA 꿈 ‘성큼’…G리그 11경기 평균 14.2득점 ‘눈길’",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1iRVNQdHNqYlYtSGoyOGlJNWVnYU9LY0hJUHlUdHhuamdyNWV4TVhZZ29QZVhyV1UtaTFfWGl6OUxGSDNWc0gwSG5Nb1hraWpkcGNDUU43QS1odGtMLVZYMEZ4eVdWMlJFckE?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-10"
+      },
+      {
+        "title": "‘이강인 침묵’ AT 마드리드, UCL서 에인트호번에 1대1 무승부",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNQTZqeHZjTE51SmM1WlZ1UWNORXNwSE1IN1NGWlA0TGhFNWF2T0FjdkRVc3ZER08yQTMwYWpOUEJ5Tks3MUN4MmRhZ1g4QTkzc3JPODgybDlEaGdUQkx5V19HQkxrSG5BUUQ5NTFyNGcxUVZxb3lvbk1hdzZUS3ZWRl9hV01XSkVpRVpr?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-09"
       }
     ]
   }
