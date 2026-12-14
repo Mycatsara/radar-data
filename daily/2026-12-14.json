@@ -260,6 +260,266 @@
           "date": "2026-12-13"
         }
       ]
+    },
+    "김어준": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "강유정 청문보고서 여당 주도로 채택…국힘 반발해 퇴장",
+          "url": "https://news.jtbc.co.kr/article/NB12332833",
+          "source": "JTBC",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "[속보] 서울중앙지법 부장판사회의, 의결 정족수 미달로 폐회",
+          "url": "https://www.hankyung.com/article/2026121484167",
+          "source": "한국경제",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "與, 한준호·강유정 청문보고서 채택에 \"책임 있는 국정 성과로 신뢰 보답하길\"",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4449458",
+          "source": "연합인포맥스",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "성심당": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "[포토] 임은성 청주시의회 의장, 사랑의열매 나눔리더 가입",
+          "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/13/2026121350106.html",
+          "source": "뉴데일리 충청세종",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "대전 중구, ‘희망2027 나눔캠페인’ 순회모금 행사 성료",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1117450",
+          "source": "충청매일",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "[동정] 계룡시장",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1199304",
+          "source": "금강일보",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "배치표": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "“결과보다 중요한 건 스스로 떳떳한 과정”…수능 만점자가 전한 이야기",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8737057",
+          "source": "KBS 뉴스",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "정시, '상아탑'을 향한 또 하나의 도전",
+          "url": "https://www.yna.co.kr/view/PYH20261213070000013",
+          "source": "연합뉴스",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "\"'사탐런'하면 유리할 줄 알았는데\"…같은 만점도 과목 따라 12점 차 '혼란'",
+          "url": "https://www.newspim.com/news/view/20261214000522",
+          "source": "뉴스핌",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "무명전설": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "[방송소식] MBN 트로트 오디션 '무명전설2' 내년 1월 첫선",
+          "url": "https://www.yna.co.kr/view/AKR20261214033400005",
+          "source": "연합뉴스",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "[공식] 상금 1억+집 줬던 ‘무명전설2’ 27년 1월 26일 첫방",
+          "url": "https://sports.donga.com/ent/article/all/20261214/135194148/1",
+          "source": "스포츠동아",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "'무명전설2' 트로트 4대 천왕·더 강력한 우승 특전…내년 1월 첫 방송",
+          "url": "https://www.ytn.co.kr/_ln/0117_202612141000540302",
+          "source": "YTN",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "조영수": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "6년만에 돌아온 조영수 마스터 \"사연보다 무대가 중요...욕 먹을 각오로 지적했다\"",
+          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/14/CGKLXLJ6JRG5RM7BNLIBB6XSCM/",
+          "source": "조선일보",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "[Y현장] \"올하트 쉽게 못 받는다\"…문턱 높인 '미스터트롯4'의 자신감",
+          "url": "https://www.ytn.co.kr/_ln/0117_202612141253413217",
+          "source": "YTN",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "'미스터트롯4', 현역·비현역 정면승부…\"도파민 줄 것\"",
+          "url": "https://www.newsis.com/view/NISX20261214_0003907822",
+          "source": "뉴시스",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "석유": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "석유 최고가격 ℓ당 60원 인하…주유소 판매가격 신속 반영 점검",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148977924",
+          "source": "대한민국 정책브리핑",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "직영주유소 콕 집어 “인하분 신속 반영” 강조한 정부…“재고는 어쩌나” 정유사 고민",
+          "url": "https://www.khan.co.kr/article/202612141537001",
+          "source": "경향신문",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "[사설] 또 연장된 최고가격제, 출구전략 모색을",
+          "url": "https://www.mt.co.kr/opinion/2026/12/14/2026121314360596890",
+          "source": "머니투데이",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "현대엘리베이터": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "현대엘리베이터, 2026 임팩트 실천공동체(CoP) 성과 공개",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=376021",
+          "source": "전기신문",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "손글씨 검사기록 AI로 분석…현대엘리베이터, AI 혁신 성과공유회 개최",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01669526645678192",
+          "source": "마켓인",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "현장 불편, AI로 푼다…현대엘리베이터, 사내 AX 혁신 성과 공개",
+          "url": "https://www.mt.co.kr/industry/2026/12/13/2026121313431662795",
+          "source": "머니투데이",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "유성우": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "오늘 밤하늘에 ‘별빛이 내린다’···시간당 최대 150개 ‘별똥별 낙하쇼’ 쌍둥이자리 유성우 발생",
+          "url": "https://www.khan.co.kr/article/202612141255001",
+          "source": "경향신문",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "오늘 밤 9시부터 ‘별똥별’ 비처럼~…유튜브서 4시간 특별 생중계",
+          "url": "https://www.hani.co.kr/arti/science/science_general/1291924.html",
+          "source": "한겨레",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "오늘 밤 별똥별 쏟아진다...밤 11시 쌍둥이자리 유성우 절정",
+          "url": "https://www.chosun.com/economy/science/2026/12/14/5SLXK24BUVENROCQK3HG75VFXE/",
+          "source": "조선일보",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "이진우": {
+      "count": 1,
+      "maxTraffic": 10000,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "경찰, 리트 만점자 고려대 입학 수능시험지 확보…\"실물 남아있었다\"",
+          "url": "https://news.jtbc.co.kr/article/NB12332870",
+          "source": "JTBC",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "‘리트 만점자’ 고대 입학 때 수능 시험지 남아 있었다",
+          "url": "https://www.chosun.com/national/incident/2026/12/14/YN2HPZQRSZA5RCWYKBDVO6JCNQ/",
+          "source": "조선일보",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "리트 만점자 ‘고대 합격’ 수능 시험지 찾았다…경찰, 2024년도 문제지 확보 수사 중",
+          "url": "https://www.khan.co.kr/article/202612141200031",
+          "source": "경향신문",
+          "date": "2026-12-14"
+        }
+      ]
+    },
+    "포스코그룹": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-14T17:10:00+09:00",
+      "lastSeen": "2026-12-14T17:10:00+09:00",
+      "news": [
+        {
+          "title": "포스코 회장 레이스 시동…장인화, '우대 없는' 연임 시험대",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01679366645678192",
+          "source": "마켓인",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "포스코그룹, 지주사에 핵심 전략통 전진배치…장인화號 '트리플 코어' 힘 싣는다",
+          "url": "https://www.newsis.com/view/NISX20261214_0003907648",
+          "source": "뉴시스",
+          "date": "2026-12-14"
+        },
+        {
+          "title": "포스코노조, 장인화 회장 평가…차기 회장 인선에 의견 전달",
+          "url": "https://www.g-enews.com/article/Economy/2026/12/202612141536149993112616b072_1",
+          "source": "글로벌이코노믹",
+          "date": "2026-12-14"
+        }
+      ]
     }
   },
   "sections": {
@@ -1349,6 +1609,126 @@
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYVVlTldZeFhvUmxVOFdsWGxOQ0FzNVRQSGlSYnRFdlNDTENMWnpKVzJJLW03Q3lmeWlpeWJrTU9sT1RQMS1pcFJpU3Jvb0N1ZFdQY1pqMjZPcWVmNjZfeUJwQkktTjNYM3RCczh0U1B6Wk1iMHNSZWs2dzdvbUhqUWppOFhtalAyMGZJNmpCNWFpZHBZTVpCcnV6cUFIUQ?oc=5",
         "source": "조선일보",
         "date": "2026-12-12"
+      },
+      {
+        "title": "프로야구 키움, 자유계약선수 함덕주와 2년 총액 12억원 계약",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9DZEwwSkZycWV6MjdjZ0hUTkw1VkxqZUQxSGFRalIzWEU0U01HazduLXpFWGpfQi14Q0M0MVNHbzdFRGFqUWtWZXhiTmJOaDM1LWV2S2dXRkktOF82X2piU3JkR2JsMGlkaWN0OFFITmt0dkRtU2800gF3QVVfeXFMTXFRVFY1WFNJelNnZ2czSDNVQjVVZjNQU2hINzRrNF9FNW1BWFM1RzI4bmVnaDI5WkgzYzQyZ0dGU1pkbXYzbHZoWFVFQS1rN1FzZ0xBNlJyY0JhVjRfZEswOVRKY0ZvbVI5WHlDOHotNTBsWVNlS28?oc=5",
+        "source": "MBC 뉴스",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "광주FC 잔류 응원에 커피차까지…유튜버 '은채이모', 팬들과 함께한 뜨거운 하루",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5DemZ5MHY2U0dlV1BidkY1al9sMDBZcTRyZnZnTjE4NUtiUmVob3l1dU5lek54VVk1X1lIWkkyRVZTUHMwX0ZtRjdUU3lJbGZXYjk2MHVXN2w2ZzdadVNjUWJNVFJsYXI2LU5lYVd2QQ?oc=5",
+        "source": "전남일보|진일보",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "클라이막스로 치닫는 FA시장...사상 첫 1000억원 시대 눈 앞",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5Kdms2N1lrblVma25SaXVuVmxQZmhnQmZXazVBS2VuVmJDci10ZFR4a09IZlI1ZkZieERaMk1SV0ZUektjQjY5TVBBRFdBZTJhOEpQaG12REx5emNrOE1aTWY0c0h5cXNNRmVnbUlJbkhyZEtOSVFqTw?oc=5",
+        "source": "서울신문",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "'BWF 월드투어 파이널스 마치고'…셔틀콕 태극전사들의 귀환",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9JNnFnY1hhVUU0R083azg0c0dPLS1mRXctRjBOZ3RlQ1puOXdtUUE2T0JpdnBNMllTam9GUVpBVnFSMjU4U3hwVFdCME1WclMxeWp6OW1PSTUyNVBIREFvRFVuQVJxS0VGbktXcDBMeHBaeVJoYlc4eg?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "\"잘하는 것 위주로 경기 운영\" 남자복식 세계 1위 서승재·김원호가 밝힌 우승 비결",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5tR3hjZ1k3RTVLdWlVSFpnNTZUdnBMMUdPVTZ1V3Jjdl9zYmRYWU4tTUFiTUUxS3R1S1RxSUNrNXFYUWdmY0ZZbWlfSHNvR0tDdUVnag?oc=5",
+        "source": "JTBC",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "라건아, 14시즌 만에 필드골 역대 1위…기록 깨지는 ‘남녀농구’",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA4R1VUOWNSSkp4Y3NRRDh6ZWM3Nm9ONktIN3VhOWc2VGZpc3BneDc1SnB4OEVfY1FCeUlDNF9Xb0wyWXZCbzV2cHF1NUxsRzJzUVJPb0tfVWtkZkVpbExGR2lFaE5rRHVxWkE?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "레슬링 그레코로만·근대5종 운명 걸렸다…IOC 집행위 오늘 ���막",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9IVlpJRmQ0LUthX0tiMFhlTTkxeDRfbi1jRVpwTTVVdVctVkEzZW5yU01McmZYY2d6N1lpVm91dmZBZWloVzVJOWFQcEs1WXEzU2VGcXBCSGlYOHlwS2ZIQkE5VlJ1MW5tc0E?oc=5",
+        "source": "SBS 뉴스",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "‘8억 잭팟’ 김도영, 벌써 이정후 연봉 기록 2개 뺏었다…7년간 31억 대기록까지 넘어설까",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE54bUNmVFg0ZFllQlhBczhqbzRWWTVGbnZTUzB0RDV1RF9selRDT3B6YW9fcWN3NUJkZmlVVXZSSENBdlJFcGVTREFtT1hPZjMzRG9LdWlEajdFSllJaXZaT1Z2VnhWY0cyOXfSAW9BVV95cUxQSUxxTnNVWjJmSF9kMHJGRkh2VWhJamFZWXpiQkI2RDBlbHp0bWZmNzByM3V1d0swUGxNYkNnRVdldE0zVm1GN0JrYVB4N2lkNUVGTjJBQ1g1YzgzMDYwcVM1emRMTUIwc1l1Y043TTA?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "[단독]다음 시즌 우승 노리는 대전, '경험자' 제카-강투지 동반 영입 '공수 업그레이드'",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNcHBfc1lUZzJBWDFleUJYYU1nT0pvR1F5Ql9kdTlxX0NPa3FhNGZnSlEtTW12UWo4UDVEaDNuaFpJSVJvR3NGSGM3c3A0UEE0dVNDd19zbE52QVVwckN0blNSV2RQZHBFMkhfWkZhai1BZTlFbDd4NHo5UkxMNjluUnVoYw?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "수비가 도와주면…로드리게스·비슬리는 ‘제2 폰와 듀오’",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE54TFZUY29uZjh5RmVyUmNsTDJWSXk0STRTLUdzcWFUbGszWmcyRnItbEJ4V3FkRjJla25Ra3lDZVduaVpLYmlQVVlPdVlXdnV4a3h4ZUdRTERya0wtdkHSAWNBVV95cUxONFlUSWgydWYzcUJiWk5yNHVBeDJMdFl4R09CN0lrWk0xQ1NpRW5NZVJ3MldDUjA3ZndFV0E3MFpEMWNFRGZvWmt6bjhjWlVLbXBsV1V0RVdqZV9LbWI1eU5VODA?oc=5",
+        "source": "스포츠경향",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "태극마크 반납하는 이소희 “아시안게임 금메달 후 결단…후련한 마음”",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5EWkctNFVsV3V1SllJTEkxaWdhWFYxR0tfRXBZZUtZREpsVHV3QlpVNTExQlltRmJTZVNwbzRfZmVkMk11R25yc0VpeE9uWTF6V1dOaFdMRkphWEFROG5FOUNXcy02RXdXazROVkFvcmpndHI30gFmQVVfeXFMT0UzOEtxRC02NWFyekN1SUkwaUNDakhDcl9UMmVxWDZFWWFxT0g4bEYtWXMyZkQ2N0VsV25lalZ5eHNjRTRZWGxzRUVsckRxemZIODVCaUZZMXlyZGRLbFF1S2R6d3ln?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "엄지성·양현준·김민수, 유럽서 나란히 존재감…젊은 코리안리거의 성장",
+        "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTFAxWlNqTXdoUzZFYVFKRGNrZ2RDRENqd0hGRjNoQmtBVGpzZ3J0LVhmSFpTaHBQbGNnWkVLSVJLR2Vaa3Q1NlBJbTlvSURTYVZLUlFBT1N5NzVMMkppRE4xXw?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "김주형-유해란, 혼성 골프대회 공동 8위…한국 선수끼리 첫 출전",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9NdWJMM2VVWkQ5bkx0VFJid0lLSlUtWW1TR3g1WFB5dWkwdHlBYUROZDBGWDlFT1BLVzk0SXV3ZjkxVnp5bHdVeWktRUJfNVJRMXMyTU5lQ2RUSGVGS0RJd3lSYVFJSVU?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "'조규성 결승골' 미트윌란, 코펜하겐 3-0 꺾고 덴마크컵 4강행",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAxYmFiT2tqM291OVh4YmtwUGJodkg1ZlJxX3IxY2czU2k1aUV4RjFzZ0d4OFYteUFqZ2d3aGdhWXU2eVZjTUVQcG44dmNfd1pYbmQ5UDRSYmZGMlE?oc=5",
+        "source": "경기일보",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "신상훈, PGA 투어 Q스쿨 공동 70위…'한국 선수 전원 탈락'",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9fMDNEd1FwSHZ0enJvd0xsQmRPZnMzN29WR3FoLWJPSjdhUUFqMGlBcl9oUFh1WHdSSnM2Y0JrMEw2N1NFVEhOZHhlWHBROWVYQ29OelRGdVdDRFnSAWBBVV95cUxOWnZwTmpSSjFORmFyc1B6YkgzOU0zN09zWS1Wdzg1NWU1ODZ6T1k5R2sxQWtRbzMyLTJyenc3cVBfV0FaMFlNektpMlBwdWxVeUkyQnh0a2ZFU3RRd3ZRVS0?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "프로야구 kt, ‘베테랑’ 김상수와 잔류 계약…2+1년 최대 18억 ���",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE95YkJVNTRfcUk4VEFBZWhxRmhDZnhvODJzUEsxUEZRN0dFc0c1ck9TVENZOVR2YWN1eHpLbU5rSDV5emRKS1QyNHZZb0p6Ym12U0ZkTTJZN3lfNmM?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "빙속 임리원, 월드컵 4차 대회 여자 매스스타트 6위",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBkODMtR0toamoxbkFDdmI2cTl4bnQzZzctZ1dTbzRld3FVRER2RjdreU04bVo2YlBBXzAzdm1qdk9jalhlVTZLbmRFN3g1N1d0Q2JWVG40aE10T2vSAWBBVV95cUxPNGNMRG5MQkdzZFBKaEhZMlJTVFBrcEVHNkRYdUxXR3BVdmk4TlIzLXB1VHoxM0pZaGhkazN3N2tqS0xSVWljVktNZS1CZWhtMVh6RDRpV09tTzhwMVp2R2k?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-14"
+      },
+      {
+        "title": "김광현 “구자욱 영입, SSG의 투자 의지 느껴져”",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE1xYnJjQWktYktTek55SjVORS14eWhFQWpSR2RacGtuNXNYS00yY19FSlVYY1p2TVd3bzVxQUo5UG9XRnkwN0pybFRDYw?oc=5",
+        "source": "재경일보",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "낡은 경기장·떠나는 스타·사라진 재미…팬들은 왜 K리그를 외면하나",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9UeU9GSHVJaFFNOVRSTFZ2bnNISk5YNFI0SVNkdW4wcFdSZWZpWWdNd1VIRWpPeGpFSXE1OUtqVkY5dmk1b2pIM2FVVDVoTlBWME9lNw?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-13"
+      },
+      {
+        "title": "’포스트 손흥민’ 김민수 트로피 들었다…1골·1도움 ’원맨쇼’",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9hOW11aWRVenVRLXExYWp6Y1R1XzBWbTBxMVdLclladlVxbXBSTWFVcDFDTXM4VG8wRDF1YU9leVdqRFVUNnBnSGdxQl9ueDFDRGd4TjJTMHRpM2tHMXY2NnVwN0p2WGM?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-13"
       }
     ]
   }
