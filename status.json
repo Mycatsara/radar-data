@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-14T17:10:00+09:00",
-  "lastOk": "2026-12-14T17:10:00+09:00",
+  "lastRun": "2026-12-15T14:31:00+09:00",
+  "lastOk": "2026-12-15T14:31:00+09:00",
   "failStreak": 0,
-  "latestRaw": "raw/2026/12/14/1710.json",
-  "lastWarning": "TECHNOLOGY: HTTP 429 https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGRqTVhZU0FtdHZHZ0pMVWlnQVAB?hl=ko&gl=KR&ceid=KR:ko"
+  "latestRaw": "raw/2026/12/15/1431.json",
+  "lastWarning": "SPORTS: HTTP 503 https://news.google.com/rss/headlines/section/topic/SPORTS?hl=ko&gl=KR&ceid=KR:ko"
 }
