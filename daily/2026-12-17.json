@@ -501,6 +501,247 @@
           "date": "2026-12-17"
         }
       ]
+    },
+    "앤트로픽": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "AI 발 '조용한' 고용 충격...미국 기업들, 해고 대신 채용 억제",
+          "url": "https://m.science.ytn.co.kr/program/view_today.php?s_mcd=0082&key=202612171103098940",
+          "source": "YTN 사이언스",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "[기고]청년의 첫 일자리, AI 도입 지원 사업에서 만들자",
+          "url": "https://www.khan.co.kr/article/202612162024015",
+          "source": "경향신문",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "AI가 허무는 직무 경계…앤트로픽 “영업직도 클로드로 컴퓨팅 업무”",
+          "url": "https://www.etnews.com/20261217000482",
+          "source": "전자신문",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "주식시장": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "코스피, 반도체주 급등 힘입어 2% 상승 마감‥5,100선 회복",
+          "url": "https://imnews.imbc.com/news/2026/econo/article/10001330_36932.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "미국發 반도체 훈풍에, 모처럼 이틀연속 오른 코스피",
+          "url": "https://stock.mk.co.kr/news/view/1219478",
+          "source": "매일경제 마켓",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "상승 마감한 국내 증시",
+          "url": "https://www.newsis.com/view/NISI20261217_0021572053",
+          "source": "뉴시스",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "2030 년 fifa 월드컵": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "2030 월드컵 6개 개최국 모두 자동 출전…아시아는 8+1장 유지",
+          "url": "https://www.yna.co.kr/view/AKR20261217090100007",
+          "source": "연합뉴스",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "2030 월드컵 48개국 그대로…아시아 티켓 ’8+1장’ 유지",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217173105p03",
+          "source": "연합뉴스TV",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "2030년 월드컵 본선, 64개국 아닌 48개국으로 치른다…유럽이 확대 반대",
+          "url": "https://www.donga.com/news/Sports/article/all/20261217/135218264/1",
+          "source": "동아일보",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "김지민": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "'하정우 아내' 차정원, 결혼식 치르더니…\"공주님 놀이 끝\"",
+          "url": "https://www.newsis.com/view/NISX20261217_0003912778",
+          "source": "뉴시스",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "'차정원♥' 하정우, 다 뚫린 결혼식 나흘만 남긴 7글자..\"할많하않호호호\" 의미심장 [핫피플]",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/17/GIZWEZJZGFQWEZDFME2TKZRYGY/",
+          "source": "Chosunbiz",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "미스코리아 출신 배우 4인방 한자리에… 고현정·염정아·김성령·오현경 포착",
+          "url": "https://www.hankookilbo.com/news/article/A2026121410210001770",
+          "source": "한국일보",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "노원구": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "노원구 기원서 ‘지인 살해’ 60대 1심서 징역 17년",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8741557",
+          "source": "KBS 뉴스",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "기원서 음주 도박하다 시비 붙은 지인 살해한 60대 '무기징역'",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10001262_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "불법 도박 끝 칼부림…'노원구 기원 살인' 60대 1심서 징역 17년",
+          "url": "https://www.mt.co.kr/society/2026/12/17/2026121709500876962",
+          "source": "머니투데이",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "종정": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "[속보]조계종 제16대 종정 예하 학산 대원대종사...만장일치로 추대",
+          "url": "https://news.bbsi.co.kr/news/articleView.html?idxno=4125480",
+          "source": "BBS불교방송",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "조계종 제16대 종정에 대원스님 추대",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261217172947t5p",
+          "source": "연합뉴스TV",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "조계종 최고지도자 종정으로 해인사 대원스님‥대표적 선승",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10001291_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "우리 은행 해킹": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "우리은행마저…4대은행, 단 3개월만에 AI 해킹에 뚫렸다",
+          "url": "https://www.mk.co.kr/news/economy/12236638",
+          "source": "매일경제",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "우리은행장 \"AI 악용 해킹, 2차 인증까지 우회…원점서 재점검\"",
+          "url": "https://www.yna.co.kr/view/AKR20261217172100002",
+          "source": "연합뉴스",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "우리은행, 직원 등 1만4000건 정보 유출…SC제일은행도 해킹",
+          "url": "https://www.khan.co.kr/article/202612171416001",
+          "source": "경향신문",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "ngân hàng": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": []
+    },
+    "전 청조": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "'남현희 재혼' 얼굴공개 후 실체 드러나도...전청조, 사기 멈추지 않는 이유",
+          "url": "https://www.mt.co.kr/society/2026/12/17/2026121708190852210",
+          "source": "머니투데이",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "'재벌가 사칭' 전청조, 알고 보니 父도 30억 사기범...수법도 판박이",
+          "url": "https://www.chosun.com/entertainments/enter_general/2026/12/17/MYYWCYLDGAYGCY3DMRSWGZJWMI/",
+          "source": "조선일보",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "\"현, 한 번만\"·\"나 좀 사기꾼 같은데\"…전청조 발언 재조명",
+          "url": "https://www.hankyung.com/article/202612175382H",
+          "source": "한국경제",
+          "date": "2026-12-17"
+        }
+      ]
+    },
+    "김도영": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-17T18:24:00+09:00",
+      "lastSeen": "2026-12-17T18:24:00+09:00",
+      "news": [
+        {
+          "title": "시상식 시즌 OFF…도영이는 이제 잠수 탔어요",
+          "url": "https://sports.khan.co.kr/article/202612160905006",
+          "source": "스포츠경향",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "[영상] 김도영 연봉 8억 원이 싸다는 여론…따져보니 팩트?",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8737990",
+          "source": "KBS 뉴스",
+          "date": "2026-12-17"
+        },
+        {
+          "title": "연봉 3배 점프·역대 최고액…몸값에 담긴 가치",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261214201907Rpj",
+          "source": "연합뉴스TV",
+          "date": "2026-12-17"
+        }
+      ]
     }
   },
   "sections": {
