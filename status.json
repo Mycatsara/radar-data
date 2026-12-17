@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-18T05:27:00+09:00",
-  "lastOk": "2026-12-18T05:27:00+09:00",
+  "lastRun": "2026-12-18T08:48:00+09:00",
+  "lastOk": "2026-12-18T08:48:00+09:00",
   "failStreak": 0,
-  "latestRaw": "raw/2026/12/18/0527.json",
-  "lastWarning": "ENTERTAINMENT: HTTP 429 https://news.google.com/rss/headlines/section/topic/ENTERTAINMENT?hl=ko&gl=KR&ceid=KR:ko"
+  "latestRaw": "raw/2026/12/18/0848.json",
+  "lastWarning": "SPORTS: HTTP 503 https://news.google.com/rss/headlines/section/topic/SPORTS?hl=ko&gl=KR&ceid=KR:ko"
 }
