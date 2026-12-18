@@ -28,10 +28,10 @@
       ]
     },
     "아들": {
-      "count": 1,
-      "maxTraffic": 200,
+      "count": 2,
+      "maxTraffic": 500,
       "firstSeen": "2026-12-19T01:41:00+09:00",
-      "lastSeen": "2026-12-19T01:41:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
       "news": [
         {
           "title": "‘유동근♥전인화’ 아들, 택배 상하차까지…“부모에 손 벌리기 싫어”",
@@ -50,21 +50,52 @@
           "url": "https://www.newsis.com/view/NISX20261218_0003914581",
           "source": "뉴시스",
           "date": "2026-12-18"
+        },
+        {
+          "title": "94세 의사 남편·38세 아내, 둘째 계획에…“잔인하다” 발칵 왜",
+          "url": "https://www.koreadaily.com/article/20261216143536726",
+          "source": "미주중앙일보",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "’56세 나이 차’ 호주 부부 둘째 계획에…“아이에게 잔인“ 논쟁",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261217163046L0w",
+          "source": "연합뉴스TV",
+          "date": "2026-12-18"
         }
       ]
     },
     "김포시": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 200,
       "firstSeen": "2026-12-19T01:41:00+09:00",
-      "lastSeen": "2026-12-19T01:41:00+09:00",
-      "news": []
+      "lastSeen": "2026-12-19T05:58:00+09:00",
+      "news": [
+        {
+          "title": "6억대 김포 아파트가 41억원에 낙찰… ‘0’ 하나 실수한 대가는",
+          "url": "https://biz.chosun.com/real_estate/real_estate_general/2026/12/18/JCEHIEDBPFARDKFVPVFDST3RBQ/",
+          "source": "Chosunbiz",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "4억 쓰려다 41억?…김포 아파트 경매서 ‘0’ 하나에 3천만원 날릴 위기",
+          "url": "https://www.kyeonggi.com/article/20261218580339",
+          "source": "경기일보",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "[자막뉴스] '0' 하나 더 써서 6억짜릴 41억에 낙찰…\"수천만 원 보증금 날릴 판\" 황당 사연",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008899242",
+          "source": "SBS 뉴스",
+          "date": "2026-12-18"
+        }
+      ]
     },
     "gta": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 100,
       "firstSeen": "2026-12-19T01:41:00+09:00",
-      "lastSeen": "2026-12-19T01:41:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
       "news": [
         {
           "title": "New GTA 6 Money Glitch Is the Easiest One Yet",
@@ -83,14 +114,26 @@
           "url": "https://www.notebookcheck.net/GTA-6-Rockstar-patches-money-glitch-players-immediately-find-two-new-ones.1480578.0.html",
           "source": "Notebookcheck",
           "date": "2026-12-18"
+        },
+        {
+          "title": "'Grand Theft Auto VI' Made Video Game History. Now, the French National Library Will Preserve Its Development Materials 'Like a Writer's Drafts'",
+          "url": "https://www.smithsonianmag.com/smart-news/grand-theft-auto-gta-vi-made-video-game-history-now-the-french-national-library-will-preserve-its-development-materials-like-a-writers-drafts-180990083/",
+          "source": "Smithsonian Magazine",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "GTA VI Ad at France’s National Library and BnF Archive",
+          "url": "https://www.neoteo.com/en/gta-vi-ad-covers-four-towers-at-frances-national-library",
+          "source": "NeoTeo",
+          "date": "2026-12-18"
         }
       ]
     },
     "roblox replay": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 100,
       "firstSeen": "2026-12-19T01:41:00+09:00",
-      "lastSeen": "2026-12-19T01:41:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
       "news": [
         {
           "title": "Roblox sees rapid growth in adult users, making up one-third",
@@ -108,6 +151,18 @@
           "title": "‘Steal An Egg’ tops most-played Roblox games in PH in 2026",
           "url": "https://newsbytes.ph/2026/12/17/steal-an-egg-tops-most-played-roblox-games-in-ph-in-2026/",
           "source": "Newsbytes.PH",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "The 2026 Roblox Replay: What Players Searched, Wore, and Watched, and What Comes Next",
+          "url": "https://about.roblox.com/newsroom/2026/12/the-2026-roblox-replay-what-players-searched-wore-and-watched-and-what-comes-next",
+          "source": "Roblox",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Roblox plans a global Build AI tool and ad tests for 2027",
+          "url": "https://qz.com/roblox-plans-for-2027-as-the-company-laid-them-out-in-its-year-end",
+          "source": "qz.com",
           "date": "2026-12-18"
         }
       ]
@@ -232,6 +287,162 @@
           "title": "10년 뒤에도 멋있을 코트를 찾고 있다면",
           "url": "https://www.wkorea.com/2026/12/13/%EC%9C%A0%ED%96%89%ED%95%98%EB%8A%94-%EC%BD%94%ED%8A%B8%EB%8A%94-%EB%A7%8E%EC%A7%80%EB%A7%8C-%EA%B2%B0%EA%B5%AD-%EC%9D%B4-%EC%BD%94%ED%8A%B8%EB%A5%BC-%EC%B0%BE%EA%B2%8C-%EB%90%98%EB%8D%94%EA%B5%B0/",
           "source": "W Korea",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "트럼프": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-19T05:58:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
+      "news": [
+        {
+          "title": "백악관, 회담 직전 투자 유치 성과 부각… \"李대통령 만나 계속 성과 창출\"",
+          "url": "https://www.chosun.com/international/us/2026/12/19/YE7I2UUNUVBXBJA65HFZOJZIIY/",
+          "source": "조선일보",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "잠시 뒤 네 번째 한미 정상회담...안보·조선 협력 의제",
+          "url": "https://www.ytn.co.kr/_ln/0101_202612190501241301",
+          "source": "YTN",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "한미, ‘핵잠-마스가’ 구체화 주목… “트럼프 확실한 답변이 관건”",
+          "url": "https://www.donga.com/news/Politics/article/all/20261218/135228866/2",
+          "source": "동아일보",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "바이에른 대 베르더": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-19T05:58:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
+      "news": [
+        {
+          "title": "윈터 브레이크 앞둔 분데스리가, 선두 경쟁 '삼파전'…뮌헨은 1위 불발",
+          "url": "https://www.news1.kr/sports/overseas-soccer/6390741",
+          "source": "뉴스1",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "김민재와 뮌헨의 ‘둠스데이’가 될 것인가? 내일 새벽 이기지 못하면 ‘나락행 급행열차’",
+          "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218061",
+          "source": "풋볼리스트",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "'무패무승승패패, 파티가 웬 말' 김민재, 크리스마스 파티 68분 만에 ���가...獨 언론은 \"대형 실수부터 바로잡아라\"",
+          "url": "https://www.mt.co.kr/sports/2026/12/16/202612161448778111O",
+          "source": "머니투데이",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "프로시노네 대 라치오": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-19T05:58:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
+      "news": [
+        {
+          "title": "Serie A leaders Lazio hit six past Frosinone",
+          "url": "https://www.bbc.com/sport/football/live/ckx28z35nzg3t",
+          "source": "BBC",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "European football: Lazio tighten grip on top spot in Serie A after thrashing Frosinone",
+          "url": "https://www.theguardian.com/football/2026/dec/18/europe-lazio-serie-a-frosinone-bundesliga-bayern-munich-werder-bremen",
+          "source": "The Guardian",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "Preview: Frosinone vs Lazio - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/lazio/preview/frosinone-vs-lazio-prediction-team-news-lineups_611296.html",
+          "source": "Sports Mole",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "라치오": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-19T05:58:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
+      "news": [
+        {
+          "title": "라치오, 프로시노네 원정 6대2 승리…로벨라 후반 10분 사이 두 골",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=853086",
+          "source": "제민일보",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "프로시노네 vs 라치오 경기 예측: 원정팀이 우위를 유지할 수 있을까요?",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-frosinone-vs-lazio-doi-khach-tiep-tuc-duy-tri-uu-the",
+          "source": "Vietnam.vn",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "라치오, 프로시노네에 6-2 대승…리그 선두 질주",
+          "url": "https://news.jkn.co.kr/post/1177333",
+          "source": "재경일보",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "황인범": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-19T05:58:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
+      "news": [
+        {
+          "title": "[스포츠 영상] 머리로 한번, 오른발로 한번‥황인범 '폭풍 2도움'",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10001689_37004.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "황인범, 50일만에 선발출전 ‘풀타임 2도움’…포르투 8강행 견인",
+          "url": "https://www.donga.com/news/Sports/article/all/20261218/135223937/1",
+          "source": "동아일보",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "축구를 보는 시야가 다르다, 황인범 2도움 펄펄",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743013",
+          "source": "KBS 뉴스",
+          "date": "2026-12-18"
+        }
+      ]
+    },
+    "앤트로픽 주가": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-19T05:58:00+09:00",
+      "lastSeen": "2026-12-19T05:58:00+09:00",
+      "news": [
+        {
+          "title": "앤트로픽 주가 사상 최고치…나스닥100 편입 앞두고 시총 1조9천억 달러",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853075",
+          "source": "제민일보",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "나스닥100, 21일 개장 전 앤트로픽 넣고 코어위브 뺀다…5곳 교체",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=853085",
+          "source": "제민일보",
+          "date": "2026-12-18"
+        },
+        {
+          "title": "앤트로픽, '페이블 넥스트' 루머로 1.7% 상승",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4450064",
+          "source": "연합인포맥스",
           "date": "2026-12-18"
         }
       ]
@@ -1378,6 +1589,72 @@
         "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE03QUlZVEY5VnE0V1p2SjBnUFV4TzE5UElDbnZGX3lNZjkwdXRvZHI1RERMXy1EVnQ4SE51eHVHSGRDblUxOHRPdmV6aWJPaGpYeFBFMWMxeDRxd3U3SUI0SWZ1a2N5R25a0gFsQVVfeXFMUDZabzhZcl9LaFBZS1Jja05WSm9Nd3BIbWh1S2kxY05qTmZvZ0l2UjhXMEhWYjFOMUljb2VOOWF2ODJBNFctZkpxalNEbFI4U0pDQmZUZ20tWHk5ZjBEMzFhMUZLODhZcFI4d252?oc=5",
         "source": "더게이트",
         "date": "2026-12-17"
+      },
+      {
+        "title": "[스포츠 단신]정수빈, 두산과 4년 최대 44억 FA계약",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE85TkVidmx5Z3NhYnhnVnhWdDhIUDRtUC1FTkJhREVPM0NJSEV2UkJYSUpyOWRtUG42RUFqRGNUMmk3ejBjUHQ2ME5FX2pEeFhIYTdzS0lrNFRRNkpLREw4bTZMWVZVOUdIRzVVMFA1U0JldXJp0gFmQVVfeXFMTWVUd2drSl85MWl4Y05CQjMxUjFzUnlPY1VRRWlTVmtYYU5PNW5YVGRzbHgtMDFPZDMxOFloME53Y2Jqekthc0pzSjFOZmdNOGNlaFF4YUZGb1pRVy1YNXhZQjF0eENR?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[오피셜]아틀레티코 마드리드 충격 '공식발표'…이강인 '독박축구' 현실화! 알렉스 바에나→훌리안 알바레즈→모르텐 히울만 '부상 OUT'",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxNdTMzMGxEVG5jQzlHaXhwMFJZeks0NnlWSFR6ZGx5WUU0Zmxfc01GTE53cF9XMzh3YURwZm90LWY3YjRTOEdDZGVCQV83Z1Nlc2lnNE43dEJReGszekRuRHlBc2NPR3ZkLWoyZ3NxMmFWT194NnZzUjVGY0FwWnh5U05NMDZfRmYzRGM4?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "IBK 마나베 감독 “서영, 공격 범실 줄여줘… 소영, 몸 상태 이상 없어, 오늘은 공격도 기대해” [화성 현장 프리뷰]",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yOXpLRHBoWGc4YkxRQVJQTHI4U0pVUnJVTFhlUy0wYnF1RzZuVmV5NTJBX09DejVzc1VjeC1kZ1NmVXYzeWU1bXZxcklHVnV0NlRIalJNNTQ?oc=5",
+        "source": "세계일보",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "\"최소 한 번은 우승했어야 할 세대\" 손흥민 라스트 댄스 앞둔 '韓 황금세대'...모레노 감독과 '우승' 한 풀까[오!쎈 천안]",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5XRE9Sek5DSXgzNU12dVRydXlfTjY5YVRpV1ZnUE5BQlI5b3dLUy1BcHhCTzFJbmdCckNVZ2p3OUNGUmtsUG1nMGhQM3l3enZWOWFDQmhPZHhITEowVmZmWE91UWNvemVUT1HSAW9BVV95cUxNUHkwUXZnV1VaeEpnRlpTLU9UR0NzMFFKcW0wOGlqYXA2aTVtOTFwVTNfWFc0bjJlaUFwSUxya3ZVNi1ZUHp6aFpPbk9QcC1fUlh1LVhOdjJudjQ2RkNYZG5RTGtmOVEyVEFGS0hPZWM?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[AI그래픽] 18일 WKBL 삼성생명-하나은행 기록, 하나은행 3점슛 성공률 40%",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBiSnp1dkNkNU1Lc0FlYjFUU1c3QUNZWmdyaWoyaVhrNHFfdnRyUTdfVk5DdzJyUVFrVXZ5SXBhUHFMdGY5ZlhyS1ZWNk1zbHpnOHBTMnVTRjRtMWNV?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "\"페덱 떠난 자리는 160km 강속구 투수로\" 삼성라이온즈, 외국인 투수 브라이언 마타 영입",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5MSWtUb2lmYWMwdk5KSlp4anR1eUVyelFRelNxX3dmY0VMQ1F4RGctMkV5RHBhVUNZcXpZMF9XQjJPWGQ2X3M3QThQNC1hYUJ6RnJ5YTNlbDNWRG5EMG1pZjhGdVR0RjRmX2c?oc=5",
+        "source": "www.hidomin.com",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "박찬호 후계자→오지환 후계자, KIA가 호주 유학 보냈던 군필 25세 내야수, 보상선수로 LG에서 꽃 피울까",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQb24yQWpaZ0FtMzdraHRZZFBmV3lWTzJyS2ZUbVhZLWszejFsaUdDTVJDRWdnUDI3UzFVNUhIb2dkb0UwNjhMbmFIa0xYZkRtQWlZak9IMnhhd19IQjV0NVc2REN5XzQtRUYwdEtjNlhYWnZRdEtYMXNobVVRMXpxWGpmQdIBlwFBVV95cUxNMGxiWWw5amNQU1pvUHNRNnIyR1VETDB4SU5uaFFsZ1NWVHNmSHJ5YTBuMVp2WWZlTTFwMkNoMmY0c1BpQlBZbTVXLVpQN0ZRYzluTlEtVVltNURIQ2RWRUFhZVNfYXViOHFud1kwcEpwVGxXT0VXcEt2a2pVN2hPZHc2UVlnX2dHMFJ0R0VaLWZ2eTJiYlJR?oc=5",
+        "source": "Chosunbiz",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "'우스만·쇼 33점' 한국전력, 우리카드 완파하고 남자배구 1위로",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1KSndES1lRampfSUJPZTlZYi0wSkwzbXowb2g4ZThfdHdsSk9ibFpRRFdLVXo0cTlZNlRDMjZ5WHhiVTcwTHpzRmZ5NDFvTVlXUTJ2ZFdWTGROU1XSAWBBVV95cUxNdXhuZ1FpUHdISGcyRmdkaGthWUZyWnJfbWpQcmpqSExXbnUwMW9wMEhsdG1hRGFGcnNTQnJWVHBwMW5nbU9KaU1laTRESFJoMHNlYk9vVEFFT2JCeUI4aGc?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "\"최저 연봉 500만 달러로 높이면…\" 파격 구상! ML 레전드 포수 소신 발언, 젊은 선수들을 부자로 만들자",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9aVWVBSUwwbC1VUjFCVkY1Sk4xNXQtQ3BXdWxHV2xucndOUVROY085LTZSbnJJaUgyZW1vSTJ1NHF5aXIyNkR2N25FZXZsU253Uy0zZmhyTTBRSHhJa19YTlFn?oc=5",
+        "source": "미주중앙일보",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "NC, 외국인 투타 완성…MLB 7승 알렉산더·30홈런 줄리엔 영입",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1CSC1UTGtMcEEtRjQ3QmQyb2xlVE1XblhrWjM2eXhQVmFpSlRYOTRjVzlrbjhzWlUtTl9ac1FIeGpQN185Sy0tWHVYSjI1Z2dPeE5BMjdlSTd5a0RQT1kyOFJrNEgycHM?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "북 여자축구 '내고향' 내년 1월 방미 추진…미 국무부 \"개별 심사 원칙\"",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5lSFpvNEJCLXkzenNSbi1wMnNSRE9FV1Nqbl9ESXhSNlIxSk5VUV9JZUJFYTBYbjFBSDJfTDU2S3ZrMXZfa29rNmQ1R2xybW050gFTQVVfeXFMTU84bEZQS3F2SmRjVUM4eGxhUUxLSGdCX1lQMmtOUE1XVW44d3JyaVhmTXJuZ3ExanJoaC1NX0NUSDVJaUc3Zkl6MS1ZVHBiTVdrbTg?oc=5",
+        "source": "VOA 한국어 홈페이지",
+        "date": "2026-12-18"
       }
     ]
   }
