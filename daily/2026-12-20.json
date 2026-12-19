@@ -442,6 +442,266 @@
           "date": "2026-12-19"
         }
       ]
+    },
+    "엔비디아": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "엔비디아 이사회, 의회 서한서 \"젠슨황 복귀 어쩔 수 없었다\"",
+          "url": "https://www.yna.co.kr/view/AKR20261220002000091",
+          "source": "연합뉴스",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "엔비디아 이사회 “젠슨 황 복귀 어쩔 수 없었어”…美 행정부와 접촉 첫 인정",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8743439",
+          "source": "KBS 뉴스",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Nvidia 이사회 “젠슨 황 복귀 불가피”…후임 부재 우려, NYT 보도",
+          "url": "https://kr.investing.com/news/stock-market-news/article-2214723",
+          "source": "Investing.com 한국어",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "유럽 의회": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "EU 회원국, 한국산 車부품 'EU산' 인정 여부 결정 미뤄…협상 교착",
+          "url": "https://www.yna.co.kr/view/AKR20261218180200098",
+          "source": "연합뉴스",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "자율주행 격차-中 저가에 EU 규제까지… K자동차 덮친 삼중고",
+          "url": "https://www.donga.com/news/Economy/article/all/20261217/135221540/2",
+          "source": "동아일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "자동차 전문 견적, 가격비교 NO.1 플랫폼",
+          "url": "https://auto.danawa.com/news/all/6089635",
+          "source": "다나와 자동차",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "김혜윤": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "굿파트너2 : 박해진, 날 선 질문으로 ‘증인’ 이노아 압박하며 유리하게 끌고 가는 재판",
+          "url": "https://programs.sbs.co.kr/drama/goodpartner2/clip/88592/OC485125769?div=live_end",
+          "source": "programs.sbs.co.kr",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "'굿파트너2' 장나라, '결혼 무효' 인용 권해효와 악연 되풀이...시청률 하락 14.2%[종합]",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/19/2026121907437210459",
+          "source": "머니투데이",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "‘굿파트너2’ 장나라·김혜윤, 거대 로펌과 맞붙는다",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12238418",
+          "source": "매일경제",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "롯데 자이언츠": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "‘충격’ 한국서 10승 해내고도 방출 아픔→새 둥지 찾았다 “롯데서 선발투수 활약 경력, 마이애미와 마이너 계약”",
+          "url": "https://www.mt.co.kr/sports/2026/12/19/202612191256773574O",
+          "source": "머니투데이",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "'충격' 한국서 10승 해내고도 방출 아픔→새 둥지 찾았다 \"롯데서 선발투수 활약 경력, 마이애미와 마이너 계약\"",
+          "url": "https://www.chosun.com/sports/world-baseball/2026/12/19/GMYWIMRZHEYTKMJQMFRWKYRXHA/",
+          "source": "조선일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "10승 수확하고도 롯데서 방출, 데이비슨 새 행선지 구���다→마이애미 마이너 계약 \"부담 적은 영입\"",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025863",
+          "source": "SPOTV NEWS",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "왕즈이": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "'안세영 57연승 박살낸 바로 그 선수' 벌써 15점제 적응 중이다! 왕즈이, 44분 혈투 끝 2-1 대역전승...내년이 더 무섭다",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/19/HAYGEYTFGM2GKZLGGU3DSNZYMI/",
+          "source": "조선일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "‘여제와 함께 꿈을’ 안세영, 덴마크 WBL 개막 앞두고 현지 소녀 30명과 특별 훈련",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853052",
+          "source": "제민일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "역대 승률 1위도 안세영, 2위도 안세영이었다... 中서도 조명한 위대한 대기록 \"35년간 유지됐던 기록마저 깨뜨렸다\"",
+          "url": "https://www.mt.co.kr/sports/2026/12/18/2026121815161093587",
+          "source": "머니투데이",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "ผลบอล ลิเวอร์พูล 2-1 สเปอร์ส: คักโปฮีโร่เบิ้ล! หงส์แดงแซงขึ้นที่ 3 พรีเมียร์ลีก",
+          "url": "https://www.siamsport.co.th/football-international/premierleague/113513/",
+          "source": "Siamsport",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "\"เต้ยเป๋าตุง\" ฟันธง (19 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
+          "url": "https://siamrath.co.th/sports/342702",
+          "source": "สยามรัฐ",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "โปรแกรมพรีเมียร์ ลีก นัดที่ 16 \"แมนยู\" หนีตาย บุกเยือน \"อาร์เซน่อล\"",
+          "url": "https://www.pptvhd36.com/sport/news/288946",
+          "source": "pptvhd36",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "마인츠 05 대 1. fc 쾰른": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "Preview: Mainz 05 vs FC Koln - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/mainz-05/preview/mainz-vs-fc-koln-prediction-team-news-lineups_611408.html",
+          "source": "Sports Mole",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Licensable picture: Fußball Bundesliga: 1. FSV Mainz 05 – 1. FC Köln",
+          "url": "https://www.reutersconnect.com/item/fuball-bundesliga-1-fsv-mainz-05-1-fc-koln/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDBDMFJQWEs",
+          "source": "Reuters Connect",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Never a dull moment! Bundesliga club as wild as ever",
+          "url": "https://sports.yahoo.com/soccer/articles/never-dull-moment-bundesliga-club-150200385.html",
+          "source": "Yahoo Sports",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "1255회 로또 1등 당첨 번호와 자동·수동 당첨자 현황 및 1등 배출점 정보 알려줘": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "제1255회 로또 1등 14명…당첨금 각 20.4억(종합)",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02266486645680160&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "로또 1등 당첨번호 ��4, 14, 16, 23, 31, 45’···보너스 ‘27’",
+          "url": "https://www.khan.co.kr/article/202612192041001",
+          "source": "경향신문",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "20억3천866만원씩 ‘14명 대박’...이번 주 로또 명당은 어디?",
+          "url": "https://www.kyeonggi.com/article/20261219580153",
+          "source": "경기일보",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "부동산": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "서울보다 오른 경기남부, 집값 급등 후유증 없을까[손바닥부동산]",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01466166645680160&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "서울 집값 치솟자 경기 지역 경매 찾아나선 실수요자들",
+          "url": "https://www.donga.com/news/Economy/article/all/20261219/135229715/1",
+          "source": "동아일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "10·15 대책 후 1년, 서울 규제 묶이자 서울 사람들이 선택한 '서울 턱밑' 아파트는?",
+          "url": "https://story.pay.naver.com/content/4184",
+          "source": "네이버페이 머니스토리",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "라이언 와이스": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-20T08:19:00+09:00",
+      "lastSeen": "2026-12-20T08:19:00+09:00",
+      "news": [
+        {
+          "title": "'한화 복귀설 → 극적 생존' 비참한 평가 받았다 \"올해 가치는 -500만달러\"",
+          "url": "https://www.chosun.com/sports/world-baseball/2026/12/18/MUYTSYTCGEYGEZRWGZQTMZJSGY/",
+          "source": "조선일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "'한화 복귀 NO, MLB 또 도전' 와이스, 신의 한 수 될까…美 매체 샌��에이고서 반등 가능성 주목→\"자신을 완전히 바꿀 기회\"",
+          "url": "https://www.xportsnews.com/article/2230426",
+          "source": "엑스포츠뉴스",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "'대전 돌아갈걸 그랬나' 와이스, 휴스턴 악몽→샌디에이고에선?…美유력지 \"하락세는 맞아, 그래도 154㎞ 포심+스위퍼→5선발 경쟁 가능\"",
+          "url": "https://www.sportschosun.com/baseball/2026-12-14/202612150100085250006610",
+          "source": "스포츠조선",
+          "date": "2026-12-19"
+        }
+      ]
     }
   },
   "sections": {
