@@ -2,10 +2,10 @@
   "date": "2026-12-20",
   "keywords": {
     "레버쿠젠 대 아인트라흐트": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 200,
       "firstSeen": "2026-12-20T01:42:00+09:00",
-      "lastSeen": "2026-12-20T01:42:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
       "news": [
         {
           "title": "📸 He can't believe it! Bundesliga gem sent off for last-man foul",
@@ -24,14 +24,26 @@
           "url": "https://www.bbc.com/sport/football/live/cmwy8z8zqlgwt",
           "source": "BBC",
           "date": "2026-12-19"
+        },
+        {
+          "title": "European football: Afonso Moreira double sends Leverkusen top and puts pressure on Dortmund",
+          "url": "https://www.theguardian.com/football/2026/dec/19/european-football-borussia-dortmund-barcelona-milan-roma-psg",
+          "source": "The Guardian",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Preview: Bayer Leverkusen vs Eintracht Frankfurt - prediction, team news, lineups",
+          "url": "https://www.sportsmole.co.uk/football/eintracht-frankfurt/bundesliga-title-race/preview/b-leverkusen-vs-frankfurt-prediction-team-news-lineups_611373.html",
+          "source": "Sports Mole",
+          "date": "2026-12-19"
         }
       ]
     },
     "엄지성": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 200,
       "firstSeen": "2026-12-20T01:42:00+09:00",
-      "lastSeen": "2026-12-20T01:42:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
       "news": [
         {
           "title": "스완지시티 엄지성, 2경기 연속 득점포…시즌 6호골 신고",
@@ -54,10 +66,10 @@
       ]
     },
     "남현희": {
-      "count": 1,
-      "maxTraffic": 100,
+      "count": 2,
+      "maxTraffic": 200,
       "firstSeen": "2026-12-20T01:42:00+09:00",
-      "lastSeen": "2026-12-20T01:42:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
       "news": [
         {
           "title": "'징역 13년' 전청조, 남현희 향해 \"몰랐을까요?\"…체포 순간 재조명",
@@ -257,6 +269,176 @@
           "title": "`아옳이♥` 한의사 김형배, 수영장 복근+대흉근 사진 공개 후 근황",
           "url": "https://mydaily.co.kr/page/view/2026121515383373024",
           "source": "��이데일리",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "ลิเวอร์พูล พบ สเปอร์ส": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-20T05:05:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
+      "news": [
+        {
+          "title": "การทำนายผลการแข่งขันระหว่างลิเวอร์พูลกับท็อตแนม: คำสาป 15 ปีที่แอนฟิลด์",
+          "url": "https://www.vietnam.vn/th/nhan-dinh-liverpool-vs-tottenham-loi-nguyen-15-nam-o-anfield",
+          "source": "Vietnam.vn",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "ลิงก์ดูบอลสดฟรี ตารางถ่ายทอดสด ฟุตบอลพรีเมียร์ลีกวันนี้ 20 ธ.ค.69",
+          "url": "https://www.thansettakij.com/sport/676224",
+          "source": "thansettakij",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "\"เต้ยเป๋าตุง\" ฟันธง (19 ธ.ค.69) ชี้ 7 คู่เด่น ทีมลุ้นเข้าวิน เน้นๆ 3 บอลเต็ง",
+          "url": "https://siamrath.co.th/sports/342702",
+          "source": "สยามรัฐ",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "liverpool vs spurs": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-20T05:05:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
+      "news": [
+        {
+          "title": "Liverpool 2-1 Tottenham LIVE: Reaction as Cody Gakpo double helps Liverpool beat Tottenham",
+          "url": "https://www.bbc.com/sport/football/live/cqz0k1zdl9v7t",
+          "source": "BBC",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Andoni Iraola gets major Liverpool call right as Anfield record must come next - 5 talking points",
+          "url": "https://www.liverpool.com/liverpool-fc-news/features/talking-points-tottenham-iraola-anfield-35079327",
+          "source": "Liverpool.com",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Maddison snatches Spurs' equalizer v. Liverpool",
+          "url": "https://sports.yahoo.com/general/videos/maddison-snatches-spurs-equalizer-v-181458852.html",
+          "source": "Yahoo Sports",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "티비": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-20T05:05:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
+      "news": [
+        {
+          "title": "2026년형 가성비 TV 추천: 가격별 최적의 선택지 가이드",
+          "url": "https://news.jkn.co.kr/post/1179324",
+          "source": "재경일보",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "리버풀 대 토트넘": {
+      "count": 1,
+      "maxTraffic": 20000,
+      "firstSeen": "2026-12-20T05:05:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
+      "news": [
+        {
+          "title": "리버풀·토트넘 20일 오전 2시 30분…판데이크는 마지막 점검, 토날리 출전 가능",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853358",
+          "source": "제민일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "리버풀-토트넘, 20일 새벽 안필드 맞대결…반다이크 부상 변수·마르무쉬 반등 시험대",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853334",
+          "source": "제민일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "'이럴 수가' 토트넘 또 졌다! 솔랑키 처참한 골 결정력→매디슨 동점골에도 리버풀 원정서 1-2 패배...리그 4경기 연속 무승·12위 유지",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1742842",
+          "source": "MHN스포츠",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "밀란 대 코모": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-20T05:05:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
+      "news": [
+        {
+          "title": "AC밀란-코모&AS로마-유벤투스, 세리에A 16라운드 연속 생중계",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=790759",
+          "source": "싱글리스트",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "‘41세’ 호날두랑 동갑인데 아직도 빅리그 정상급 미드필더...자신보다 젊은 상대 감독도 인정! “모드리치 나이는 안 중요해, 반드시 막아야”",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102519",
+          "source": "포포투",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "AC밀란, 코모와 1-1 무승부…풀리식 선제골 지켜내지 못해",
+          "url": "https://news.jkn.co.kr/post/1179535",
+          "source": "재경일보",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "브렌트퍼드 fc 대 뉴캐슬": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-20T05:05:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
+      "news": [
+        {
+          "title": "[오피셜]국가대표 수비수 김지수, 시즌 첫 EPL 출격 정조준 뉴캐슬전 벤치 대기…박승수 완전 제외",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/19/GNQWMNJSGZSGMN3CMQ4GEZJRMU/",
+          "source": "조선일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "[오피셜] 2026년 프리미어리그 첫 한국인 출전 기대해도 좋을까 ‘국가대표 센터백’ 김지수, 뉴캐슬전 교체 명단 포함",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1025899",
+          "source": "SPOTV NEWS",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "[pl.review] 김지수 시즌 첫 PL 출전 다음 기회로…승승장구 브렌트포드, 풀럼에 2-0 완승→4위 도약",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102202",
+          "source": "포포투",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "리즈 유나이티드 대 풀럼": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-20T05:05:00+09:00",
+      "lastSeen": "2026-12-20T05:05:00+09:00",
+      "news": [
+        {
+          "title": "리즈 vs 풀럼 예측: 상위권 경쟁의 뜨거운 승부",
+          "url": "https://www.vietnam.vn/ko/nhan-dinh-leeds-vs-fulham-diem-nong-cuoc-dua-top-dau",
+          "source": "Vietnam.vn",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "레알 마드리드 망치더니…프리미어리그서도 맨유급 강등권, 부임 5개월 만에 ‘경질 직전’",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102501",
+          "source": "포포투",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "리즈 유나이티드, 풀럼 3-0 완파…홈 강세 이어가",
+          "url": "https://news.jkn.co.kr/post/1179496",
+          "source": "재경일보",
           "date": "2026-12-19"
         }
       ]
@@ -1372,6 +1554,102 @@
         "title": "남편이 축구선수 기성용인데…결혼 14년 차 한혜진 “아직도 축구 몰라”",
         "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFByQTV6RFhoTHNXOGZldldxTlVUWWlIZFhJQ1dRYUstWEdhaThLNXpMQ3NNU1BZb0JfSWRTa2d6MTV6MjZvQkQtbWl1QUdZblB2dmVaQ3pn?oc=5",
         "source": "헤럴드경제",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[AI그래픽] 19일 KOVO 천안 현대캐피탈-KB손해보험전 기록, 현대캐피탈 서브 득점 9-2",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE43ZUdWMG4zbWlONk1CWjJlcnAyS3J0NDFnRzRMT25lQUFpVHRiRFltN2JzX0RVbWhMOXZRcWRBMTdRdTF0TW9oaHlnS3VVVGkzeHppQzd6WUhRZi1L?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "'최악의 수비수가 황제로 돌아왔다!' 김민재, 11골 폭격기 완벽 삭제→공중볼 100%·돌파 허용 0회...獨 언론 \"승리의 보증수표\"",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBjaDd4a1NnSlZ6eVlpR0JQelFuazdyRnNiQTUxR0pRejE4MzlpQnNQaXpERG1iZmIzMkhrVmxxZHZ3NVdHbU5faUJjcmt0YXROTmRudjd0U1Y2d2ljMHhkdUNHSVZTWV94TFHSAW9BVV95cUxPUHJrWHVkQ2JEbmNFQzhNdWpTUEV5ZnF6amxqOGNtWVJUbXNkcDJDMkZEcXRobnNrUUhNNDZURnk4TVcxVWY0T1ByUzdKcXo0YWlPaURvd1pTUEVoWG9NWDI0amxBQ3Bid3ZNakxMb2c?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "\"내 노트북이 곧 사무실\"이라던 클린스만과 차원이 다르다...모레노, 한국서 집 구한다! K리그 관전 동선까지 꼼꼼히 따진다",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9UN2pIaHVFT2RvMDhCeFNKQjNLS3o5eFdkUkpRazI2UzhXR1pNdVd1TVJmbWJvZUhmdDVBWDlEUVoyM3JfVHkzclFKS0RCdE5aYkhyTFlpYjkxUEtrMC1iem1B?oc=5",
+        "source": "미주중앙일보",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "여자농구 하나은행, 연장전서 삼성생명 제압…시즌 첫 2연승",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAyUlRBMkJndnZKekktNlMxb3FiVGRJelpHMEUwV1haV0ktNW0xTW9vTHpvNU51YmJkY21ORW9ZRmNITlNsTWV1VlJMMHlMNW1USVJXYWpTZE1zUnfSAWBBVV95cUxPbXFERmpCZ2VfaGE1VEVUeEprMTcwMVY5b1c0MmJIQVluY1lQRTBQd1k3ck9EWDJ3YXNqdHN2OGNINW9Dc09aREEwT1p3TkRyeXJIQU82WEhyRnF6ekFac2E?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "[야구] 두산, 프랜차이즈 스타 정수빈과 4년 최대 44억원 계약",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBRMDBtckhFVWRNUEtIa2pHRElpMkdUMEhIaWY3YndrbnI4NzhzSkt3NVhMbWI0YUJJYk13V3VMQ2hzR1JNaU5keUZSOHJlaWpBNnEtTlBqdHpRQ3p4Q3B3cmthT3FSSkpWSmc?oc=5",
+        "source": "천지일보",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "바둑 신진서, 세계기선전 16강 진출… 한국 기사 8명 생존",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5yNjUwdWRFcE5QcXJRNENfUnJDWVhTaWFBelEwQXI1eF9LeElJT1ZFUEJKVDZ6Wk5VLUJWRks2ZzBVX2JvWnZac0FkMzk0Y3BQNHhacmVTNlRnME1s?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "KIA 단독입찰 아니다? 키움이 태풍의 눈인가…김호령 C등급 대박 아직 기회 남아있나",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOeFdqZXdHWVBCa0lMU0p4TUYwTGYzV2xoVFRqVmpVaHA2MjZCY3JTeGJQMHV4cVppVXhrZWpuMjM3am1IOWQ4MDFwQWQtNVJGTy1YUFlRTUtnUk50cmhKeDZnU3VYY01hT1NacVN2SUtGR1pNdVVVZEVyYXBfeDFQMUZhUQ?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "’퇴장 악재’ U-18 축구, 코스타리카 승부차기 제압…SBS컵 선두",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5oYTBOOFU4eUNLSWk0SEt2bUlrRVBXQ3BUZmZfNlhDV2M1YTBlS2tyZXRZTUNwRlI3VFJwWGpma3U0XzZDa2NwRXBhVE1kTkM1VXNlV1AwWGw5VG5pOHlrQzhzelJBQ0U?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "부상서 복귀한 현대모비스 베즐리…승리 원천은 ‘소통의 힘’",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE8zZHo2ZTlzM25DamR3MHI0OHJJTHh0cHBLRHB1WGVZUGZ4bld3TVVqV3kwd0x3QmVkWlI0Ml9uVkNmeDltN0tENXp4Qmh5NXBfTXlkMjZqVE5QeXpnQkFmQ1hieGptaGZvdXc?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "서울 안데르손, 11월 K리그 이달의 골…광주 김경민 세이브상",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1sc0d6YXZ5VlowWk85WUwyYzVCM0lvMEhPZkd3QW9qZ1QwSHhYZVFONjgyd3J2NC1tc0tIX1lZSUFUek1xNTVUb0Jrd0h4ZjV4amQyUA?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "프로야구 삼성, NPB 출신 마타 영입…외인 구성 완료",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IaW5Uc01JN3VXTW5XcHB5eDlHLTN6QTQzaFF5TmNrZmcwSUdJZ05xYWJVcjc3Qld5UnpuMDBvX1B1S1JHVk1yZUtvWnBJY1RiVXNJOXozSFlZMlhfelNZVDU5YnVWMW8?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "2027 KBO리그 3월 20일 개막, 삼성라이온즈 NC 상대 개막전",
+        "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE5qMVVqT1FRZlJocTJfSTQ4TXJBRzRaTEloUWg4Q3F5VHRTVUkxdmFMbXo1eWttMmRiOTV3UXAtOE1CTFhTb1NLUXNfa3Y?oc=5",
+        "source": "대구MBC",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "''생물학적 여성'만 여성 경기 출전 가능…IOC, 2028 LA 올림픽부터 유전자 검사 도입",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9waml4bGZVeFRjTzZJU3gxOGRZUXdxdG1mZ01kdEQ3U000WnFEV0lBLUQ3QzV2Y3hWRHFHSmpJT3F6ZnJDSDJ2VWZzRUt5SUtsbDV4SnNKbXJsT0U?oc=5",
+        "source": "일간스포츠",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "야구선수·치어리더 커플 탄생…SSG 정동윤, 강지은과 열애",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1HaFRLb2kzOUlNYUkydUE0WDdzTWdSbjJDYnQtN1BkM0Q1TkRhbTJhbTItZXJ5TXJsbVdLLUNoT1laYmI1Yy1rUHU3SzZLQUJIR1htdl9tQnpHcElLZ0dzX1k1SURmbkdkM0lLcEZUazA4QlNpWU9z?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "[전문] ‘손나은 동생’ 손새은, ♥임찬규와 오늘 부부 된다…“안 올 것 같던 날”",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9HOFVxWkhuQWxVSjlYU1lMZ2h6REhqbHZxbXNPYmdENk1ydjdzeWhzbFBSb2szRVp0YUxkSk1OQzUzelk4ZUdjbFNudksxSDJlMkhtbW5RN2k?oc=5",
+        "source": "스포츠서울",
+        "date": "2026-12-18"
+      },
+      {
+        "title": "호날두 \"작고 뚱뚱해\"… 경기장 안내요원 외모 비하 논란",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5XdVYwM2tWX1hXc1doZHkxbXVYcGVTQXhoZlc5SUJ1ZmY1bloxMENDdjhXYnRoVDBxTEdNa2lidzVFbXJFMUNIYk9USWYtVmt2SFhmTVdzUG16QlFuYW4weElnRHJHX0NtSUQ1QmE2OWtpZFhTTnRj?oc=5",
+        "source": "조선일보",
         "date": "2026-12-18"
       }
     ]
