@@ -947,6 +947,266 @@
           "date": "2026-12-19"
         }
       ]
+    },
+    "김민석": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "광주 시장서 호떡 건네받은 김민석···호남권 ‘집토끼 잡기’ 행보 이틀째",
+          "url": "https://www.khan.co.kr/article/202612191756001",
+          "source": "경향신문",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "주말도 '탄핵 여론전'...민주는 호남·국힘은 서울 도심 문화제",
+          "url": "https://www.ytn.co.kr/_ln/0101_202612191807265344",
+          "source": "YTN",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "박지원 “고대생들 감동적 토론…당에서는 정신 나간 소리”",
+          "url": "https://www.kmib.co.kr/article/20261218500262",
+          "source": "국민일보",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "이선민": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "김영희, 공황장애 극복 돕고 용기 준 시장 할머니 향한 감사 인사",
+          "url": "https://www.famtimes.co.kr/news/articleView.html?idxno=707063",
+          "source": "팸타임스 FAM Times",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "육중완·이선민·윤경호…노안으로 ‘웃픈’ 일화 공개한 ★들 [종합]",
+          "url": "https://mhnse.com/news/articleView.html?idxno=1737658",
+          "source": "MHN스포츠",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "숏폼 10억 뷰부터 사연 1000개까지…'말자쇼'의 특별한 1주년",
+          "url": "https://www.etnews.com/20261215000025",
+          "source": "전자신문",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "장재인": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "장재인, '사랑이 온다' OST 가창..오늘(19일) '눈빛' 발매",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GNQWIYLGG4YWKYLDGE4TQM3DMQ/",
+          "source": "조선일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "장재인, 오늘(19일) ‘사랑이 온다’ OST 발매…녹음실 비하인드 눈길",
+          "url": "https://enews.imbc.com/News/RetrieveNewsInfo/528646",
+          "source": "iMBC 연예",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "김정현 아나운서": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "\"당연한 얘기를 MBC는 못하나\"…소신 발언한 김정현 MBC 아나운서",
+          "url": "https://www.chosun.com/culture-life/culture_general/2026/12/19/SBUVPGK635EVTI4JOI5JH6KPF4/",
+          "source": "조선일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "고려대 학생들 질문 전한 SBS…김정현 MBC 아나운서 \"우린 왜 못하나\" 작심 발언",
+          "url": "https://news.nate.com/view/20261219n02423",
+          "source": "네이트",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "고려대 ‘탄핵 규탄’ 보도에 MBC 아나운서 “이 당연한 얘기를 MBC는 못하나요?”",
+          "url": "https://www.kyeonggi.com/article/20261219580146",
+          "source": "경기일보",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "구성환": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "구성환, '13살 차' 노재원과 친구 됐다…남다른 친화력 눈길 (나혼산)",
+          "url": "https://m.imbc.com/enews/view/528611",
+          "source": "MBC",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "'나 혼자 산다' 46세 구성환, 아침부터 혈압약·식도염약 한 움큼…\"약 조절해요\" 고흥 출장기",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=853100",
+          "source": "제민일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "구성환, 식단·피부 관리 동시에 하다 깜짝..마스크팩까지 먹을 뻔 \"헤비하지 않게\"",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/19/GFSTKNRSMQZGMNBWHBQTIZRWGI/",
+          "source": "조선일보",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "민혜연": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "주진모, 자신 곁 지켜준 ♥민혜연에 “여보랑 함께할 수 있어 행복해” 고백",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/18/MYZTENBRGIZWEMJXGA4TSZBWMY/",
+          "source": "Chosunbiz",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "주진모♥민혜연, 결혼 7년 만 자연 임신…삿포로 여행 중 찾아온 2세",
+          "url": "https://isplus.com/article/view/isp202612180093",
+          "source": "일간스포츠",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "'예비 아빠' 주진모, 2세 성별 확인 후 함박웃음⋯\"아들이길 원했다\"",
+          "url": "https://www.etoday.co.kr/news/view/2659997",
+          "source": "이투데이",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "sri lanka national cricket team vs india national cricket team match scorecard": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "Rohit Sharma, unshackled",
+          "url": "https://www.cricinfo.com/story/ind-vs-sl-2nd-odi-the-six-hitting-powerplay-controlling-rohit-sharma-was-on-show-at-the-chinnaswamy-1567402",
+          "source": "Cricinfo",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Rohit’s blistering 179 is a testament to years of mastery: Manoj Tiwary",
+          "url": "https://www.cricbuzz.com/cricket-videos/224413/rohit%E2%80%99s-blistering-179-is-a-testament-to-years-of-mastery-manoj-tiwary",
+          "source": "Cricbuzz",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "Men's Cricket: India beat Sri Lanka by 96 runs in second ODI in Bengaluru",
+          "url": "https://firstdespatch.com/fdn/mens-cricket-india-beat-sri-lanka-by-96-runs-in-second-odi-in-bengaluru-31149.html",
+          "source": "First Despatch",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "sri lanka vs india": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "Ball by Ball Commentary & Live Score - IND vs SL, 3rd ODI",
+          "url": "https://www.cricinfo.com/series/sri-lanka-in-india-2026-27-1529220/india-vs-sri-lanka-3rd-odi-1529237/ball-by-ball-commentary",
+          "source": "Cricinfo",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "India Bowl First as Sri Lanka Make Strong Start in Ahmedabad",
+          "url": "https://cwibc.co.id/en/india-sri-lanka-third-odi",
+          "source": "cwibc.co.id",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "India Sri Lanka Cricket",
+          "url": "https://www.dailyrecordnews.com/ap_news/sports/india-sri-lanka-cricket/image_491e23e5-850c-5e3c-8b70-f26756c95aea.html",
+          "source": "dailyrecordnews.com",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "리센느": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "리센느 원이, 감기-발열에 스케줄 불참…미나미 “매일 1시간 잔다”",
+          "url": "https://www.donga.com/news/Culture/article/all/20261219/135230284/2",
+          "source": "동아일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "리센느 원이, 건강 이상으로 팬사인회 불참",
+          "url": "https://www.newsis.com/view/NISX20261219_0003915973",
+          "source": "뉴시스",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "리센느 원이, 팬사인회 불참 \"감기 및 발열 증세…휴식 필요 소견 받아\"",
+          "url": "https://www.news1.kr/entertain/music/6392393",
+          "source": "뉴스1",
+          "date": "2026-12-19"
+        }
+      ]
+    },
+    "수원 kt 대 창원 lg": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-19T20:39:00+09:00",
+      "lastSeen": "2026-12-19T20:39:00+09:00",
+      "news": [
+        {
+          "title": "‘배스 46점 감각 vs 마레이 골밑’…KT·LG, 19일 수원서 3라운드 맞대결",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853217",
+          "source": "제민일보",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "17점 23리바운드 10도움 5스틸' 마레이, 공수 완벽 지배! LG, 배스 37점 폭격에도 KT에 101-90 역전승",
+          "url": "https://www.mt.co.kr/sports/2026/12/19/202612191818772133O",
+          "source": "머니투데이",
+          "date": "2026-12-19"
+        },
+        {
+          "title": "[AI프리뷰] 19일 KBL KT-LG전, '절정의 슛 감각' 베스 '4연승 도전' LG 막을까",
+          "url": "https://www.newspim.com/news/view/20261218001097",
+          "source": "뉴스핌",
+          "date": "2026-12-19"
+        }
+      ]
     }
   },
   "sections": {
