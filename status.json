@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-21T00:06:00+09:00",
-  "lastOk": "2026-12-21T00:06:00+09:00",
+  "lastRun": "2026-12-21T04:28:00+09:00",
+  "lastOk": "2026-12-21T04:28:00+09:00",
   "failStreak": 0,
-  "latestRaw": "raw/2026/12/21/0006.json",
+  "latestRaw": "raw/2026/12/21/0428.json",
   "lastWarning": "BUSINESS: HTTP 429 https://news.google.com/rss/headlines/section/topic/BUSINESS?hl=ko&gl=KR&ceid=KR:ko"
 }
