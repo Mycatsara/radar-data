@@ -508,6 +508,209 @@
           "date": "2026-12-20"
         }
       ]
+    },
+    "삼성e&a": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": [
+        {
+          "title": "건설사 다 죽는다는데…'반도체 24조 잭팟' 터질 회사 정체 [분석+]",
+          "url": "https://www.hankyung.com/article/2026122010427",
+          "source": "한국경제",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "\"삼성E&A, 그룹사 발주에 내년 매출 13조 추정\" 유안타證",
+          "url": "https://www.fnnews.com/news/202612201435109724",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "삼성E&A, 삼성전자서 24조원 추가 수주 전망…코스맥스 목표가 올리고 오리온 내려",
+          "url": "https://www.mt.co.kr/stock/2026/12/20/2026122010015021413",
+          "source": "머니투데이",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "배당": {
+      "count": 1,
+      "maxTraffic": 10000,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": [
+        {
+          "title": "증권주 배당수익률 8%시대…역대급 실적에 '잔칫상' 예고",
+          "url": "https://www.mk.co.kr/news/stock/12238646",
+          "source": "매일경제",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "늘어난 실적에 배당도 커진다...연말 배당투자 기대감 '솔솔'",
+          "url": "https://www.mt.co.kr/stock/2026/12/20/2026122011381416603",
+          "source": "머니투데이",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "연말엔 배당주?…이젠 배당액 보고 나중에 사도 됩니다",
+          "url": "https://www.hankyung.com/article/2026122011931",
+          "source": "한국경제",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "klasemen arsenal vs manchester united f.c.": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": []
+    },
+    "사랑이 온다": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": [
+        {
+          "title": "장재인, '사랑이 온다' OST 신곡 '눈빛' 발매…작사에도 참여",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853383",
+          "source": "제민일보",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "장재인, 하석진·안희연 주연 드라마 '사랑이 온다' OST 가창",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02128726645680160&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "장재인, ‘사랑이 온다’ OST ‘눈빛’ 녹음실 비하인드 공개",
+          "url": "https://sports.khan.co.kr/article/202612201159003",
+          "source": "스포츠경향",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "자산": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": [
+        {
+          "title": "미 OCC 지니어스법 첫 스테이블코인 인가 대기열 열렸다…카르다노(ADA) USDA 발행사 등 접수",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=853503",
+          "source": "제민일보",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "[디지털애셋]미 디지털자산 정책, 1월 분수령",
+          "url": "https://www.newstomato.com/ReadNews.aspx?no=1324701",
+          "source": "뉴스토마토",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "암호화폐 ���금 라이선스 주별 안내: 4~18개월 대기",
+          "url": "https://financefeeds.com/ko/token-money-transmitter-state-licensing/",
+          "source": "FinanceFeeds",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "해운대구": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": []
+    },
+    "환희": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": [
+        {
+          "title": "환희, 곧 아빠 되나…무속인 \"딸의 기운이 있다\"",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916319",
+          "source": "뉴시스",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "‘살림남’ 환희, 母 홀로 건강검진 소식에 서운함 토로…“청력 많이 망가져”",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261219/135230217/1",
+          "source": "동아일보",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "45세 환희, 드디어 내년 결혼하나 “자식 운 있어”(‘살림남2’)",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/20/GUYDONRWGA3DGM3CGE2WKYLCMY/",
+          "source": "조선일보",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "한남더힐아파트": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": []
+    },
+    "로베르트 레반도프스키": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": [
+        {
+          "title": "레반도프스키, 깜짝 바이에른 뮌헨 복귀?···드레센 CEO “이 비즈니스에서 절대 안 된다는 법 없어”",
+          "url": "https://sports.khan.co.kr/article/202612191141003",
+          "source": "스포츠경향",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "손흥민과 달라도 너�� 다른 행보...MLS 입성 반년 만에 이적설, '월드클래스' 레반돕 멕시코행도 불발되나",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102485",
+          "source": "포포투",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "'민재야 내가 갈게'…'폴란드 레전드 ST' 뮌헨 복귀 가능성 시사! 'SON 절친' 부상 공백 메울까, \"나를 필요로 하면 기꺼이 도울 것\"",
+          "url": "https://m.news.nate.com/view/20261218n23624",
+          "source": "네이트",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "레알마드리드": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-21T07:43:00+09:00",
+      "lastSeen": "2026-12-21T07:43:00+09:00",
+      "news": [
+        {
+          "title": "마지막 퍼즐은 박동원… FA 사상 첫 1000억 보인다",
+          "url": "https://www.segye.com/newsView/20261220508161",
+          "source": "세계일보",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "황희찬 선제골에 샬케 홈 첫 승, 검색어 상승",
+          "url": "https://www.sisamagazine.co.kr/hot/602fc837-43d0-421f-8416-5b6f271c4bcb",
+          "source": "시사매거진",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "“최재훈을 놓친다면 이 선수는 어떨까?” 한화 박상언, 통산 213경기를 경험한 군필 포수",
+          "url": "https://v.daum.net/v/4sHek1FYyn",
+          "source": "Daum",
+          "date": "2026-12-20"
+        }
+      ]
     }
   },
   "sections": {
@@ -1669,6 +1872,54 @@
         "url": "https://news.google.com/rss/articles/CBMirAtBVV95cUxPeWJ0MlI1ZS1IbWJzNjNNYXpkeEFreTcwODFyR0RKcVQ4dHZfMmpzZEk3Z19Bck9kT1VWOUtCOEY4Q1ZVRVhuNHQzNE9tbFdUUUpZWXpPMGdLQ3R5eFg1WUZRUXJMcXdOdHlFVEJ5TXhUNnFVWGZtREJvNTlvUXFyY1JXU0xRd1ppeTVTRGw4Q3JFZE1yVGpwY2pCakxwM3FJNnNhcnJvZUE1cmthZEFZNEV4VUlYbFJOaHZXMk5MRkZ6YUsxWE5mamFTV1JidnVTdWdGZWs2MjFIbE4xOThXelIzMVhhNDMyQWFEbkMwdF9MU3VXNmNzWGV1YkVzOWp5cUQ1ZnkxZGtpMGU1UFVoZVRTVm9PRXJkNjBkbEJScHR2amhTNnp3ZDN4bEsxNTl0eDFyMG1nOXlzbW12VS1vbTVTRTQ0a2p3c0s3a0d5bGF1TDJtQlRVejZTd0ItWFE3b1JNVGFmbzlNdXh3VFh2bmd5ZlViU1JQQ0lyblJKNzZwUDFWMHlDd2VibVlxaURILS01elV2c3Y5Z1I0cmtPb3Y3a1hkZHBuSUhGNDRYZmxHZGx2WVhWa1N5Yzd2dlloejN1MDVGSl9Uc0ZxUFZ5dzU2RXVXNW9sVTdsYk1MLTRyOGNRMnlwZnBkdDAyTjhTRWdteHlMaUVBaWx4YnpqTHdnNV9ndENQZ3lMYTVSTjhhbXRzbGFZaVg4RWYwYXV6XzRPYzRJUVljc20tQXJxUnY0RkxtRXpuYVJXWVA1c0J5YUhJcFcxRVJiMlhtRExoby1BaHVzNU5Oa1pvNkYwQUlVVnB3MDVYUzZOR1RxZkl3cUVMUVJkbGU3WXNrT0ItSV8wa2x1Vm9JdmMyeU5MaEtaa3g5cTQ4X3JxNFI3eHR4b3dRWUFUWU45LThqTGgzdFl1ZFZUMVV5SDJ2am5rS1JtbHdEVVdrbkhVeWg4a1hhamY3aGxlVUVQZmJyWVVYSGhzNmN1LVRFSlJEUXFfN21iMlVTMS1vYUFhdzREalRFUV81MVpBNmF5WjNTS1RHQVEyTTBoSDNCeFFBcG4tOGU2QW8tMHhGOEFIb0lhU195M0lSZnZVNm1oS1RxUkVKYXZVVERRdW56YkM3eTNkek5nQUI1clpGcmpUN0M0eGx2cGpsMFYxSzNVRDgwT3hGWWx5ODdVQkpwWW1UVmQ4eXE3dlhrcDVOT1pCRkhfYW5uVm5FaXpZMGZ4azhLeTVmOE5vSkhGNVhJMnlXRV9GVkFaXzk5SVQ0akxNcm1LcUxqQmFiUThuTnEyUmlDbTQ1QTJST0pKRXB4UnV2U1NPUzB5Z1B4Z3c2b1dxLVlUUDJ2RVN2dFNRYnJSRmxUZk4ybDZnQTlMVXZLWU5RUTFzTFpteVAxLUllYnlhTXBfRmhHUGRyY2tyd3EyX293T05lM2RzYm5XOFBDVEpKSTA1TU4xb2xtZWZiaHJDd0RLOXdGU0xXTWI0NnE4VkJ2eVJpcGRmYnAtS2kwUlREb2tYXzVvS2ZIZkxmS3F5RXRnRGJKRndVRU8xNDlBdTF3ZUpsTHJ5dE1kVF84MHBrdm1hV1ljbTlBbjkwOVFKdHVCWmpscV9oQnNfVDBPSlhweHdPRWN1aWRtcXRybXNrMDVmMjBoRy1tMlZIc1BINnRIMTZ6eG93amhsVE1UVmtGNjg1SFI4VTNEZGJBNFp4ellERGRpQ3VWVlgtRHFTSFMwaGpuSzQ2MjRNbWpCMzRRUDRicnhBaG1MeFBvc1ptSVJhMERFRmJHalNVSUN3ZlJCX2RSNTF1c3pROXNEYWxJc0pLbjVzc1hWeEFCRnl0UUVPZVNqd2RjZVlwSFlKcUQtNG5kR2ZDYUJmNm5Gek94UHROLWJ3a1dUM0RoMTBVS1ZTa1NsNlJ3QmdJQ0ZHOWg2TlppeVVsS2xmdFRPZ2Q?oc=5",
         "source": "Goal.com",
         "date": "2026-12-19"
+      },
+      {
+        "title": "롯데, 4년째 FA 남일 보듯… 오랜만에 지갑 연 키움 틈새 공략 [박현진의 클리닝타임]",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPUk5Uc0FBVVBJNWo0RDUzRXpxZDJHMkNwcjVRbm9Kd0JJU1V6YUFxNHRySTNpVThQZHBfelA4UmlPT3RPOElzNWhTRTRFQzlsbTNGUDdRMkwyaFhZb3NCV3YzYzFmYTdXMGtENjR2T1ZtcU44c2toZFVjVXpReHRwdEVrTQ?oc=5",
+        "source": "서울신문",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "스완지시티 엄지성, 리그 6호골",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1ueEs1a2lDU0Y4OWhiVTZ2Rks3WHktYzRnTWJiUHVUN2o0d0s0d0Z3UFp5YXFwSjRpY1ZwQ2hETHJIUENWT1hMRDRWWEhGYTFFc1ByVFR5TDNHamc?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "“MLS 선수들 느슨”… 우승 날, 쓴소리 날린 뮐러",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4zRWRMM3JlZmY1eHU1bk1XbUpicTc3UmFPejkya005RVVmYllZOFl6a2h2Q1hZVFVoRkJIZG9YWjdGc2tYTlVSMUlOMjhwdE1RdTRZUWVFdHo2TDQyam9YYktOcW9ZMkFlSzNQd18zQTdnRWEx0gFmQVVfeXFMTldRczBObXkzQmExam1SS3lNVjZPM1BFUkk1Zkx4UnBZTUwtRVlfclIzSnBULVljM0MxMWQyMXBNcUpMMEpUQzNTcW55NzhhTWJvWnpTT1BVQ3Q3eGZ5aXNXRnBDanF3?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "손흥민 주장 체제 계속…모레노호, 세대교체보다 '안정과 경쟁'",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5yWUpSR2NTdmFISld3NVBHS0N5T25YbHV4TmN1T3V4X1dpZm5fdV9Va3Rqc2VlUmUzZWl1U2FZc2pqSEttRUFPa29VU2ktSGNqQmJPbw?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "'레오 21점·모마 38점' 현대캐피탈·한국도로공사, 나란히 남녀부 선두 탈환",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hZDBMZlZXNE5WQkZOWXhVUi1XT2JFWXpZTmJtY21GVGdxT3FPOVhGTzVodzdPRlE3b1hPSmhsR0JlVUd1R2l2di1PejF2WFhkcG91SlBYUHhjbzRZQVp1eWdtNVROQW1RM1VfNEdkNA?oc=5",
+        "source": "톱뉴스",
+        "date": "2026-12-19"
+      },
+      {
+        "title": "[핌in아산] 우리은행 꺾고 3연패 탈출, 삼성 하상윤 감독 \"모모나 똑똑하게 잘해줘\"",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5FbmY2Ti1HOWNTWmgxOFh5LTZmWVNPM1VXNHY3TjVXc0FVVTgzRUVOLWFBVzdKWGp4ZWJfQ3ZWbXREZ2dhQ0o4R2pUV3hKNV8yQW9UV1lSc1Jxdw?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "강동윤, 중국 랭킹 1위 쉬자양 꺾고 세계기선전 8강 진출",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1meTJDOC05MUo1OC1iM2FrcTA4WHFUQ0t4LW1RcHJBOHJtRE5HY1Z0ZXN5TklkQlc1dW91WjhtV0hqcG5TSXNDSVhzTnZiam13MVV3TXVORHgzb0lwRktOTjVESTdTcnpYV1E?oc=5",
+        "source": "SBS 뉴스",
+        "date": "2026-12-20"
+      },
+      {
+        "title": "홀란의 발끝, ‘자비’는 없다… EPL서 맞붙은 26개 팀 모두에 골",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE44VEtwTmh5RWJCX1NrdUNnLVJNel9uUXhDMmJMZW1iYVZEVmZpRnhoQnBTYW1oWU83M0VhR3VoRG4ydGl1T3l1YlI5QjZ3bG5vNl9ESXk3N1FidXBBcmRyZFNSRUkxWnl3blNCbnExSUhoUmZh0gFmQVVfeXFMUFdYNXNudmZIWVNNaHd6M01xYnVDdzBxMUtWNXYtSEVOb1ZPeG5GQlJ0X18yeWhlMExQMl9qcTdnZkxrbkdwSlJVOFhtQlRPdWszWmFwMkZqOTQ0OHdNQVJtUFYxdm5R?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-20"
       }
     ]
   }
