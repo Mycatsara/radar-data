@@ -962,6 +962,266 @@
           "date": "2026-12-19"
         }
       ]
+    },
+    "고양 소노 대 서울 sk": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "[포토] '속공시도하다 파울당하는' 안영준",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122016475785316",
+          "source": "머니투데이",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "[포토] SK 김낙현 ′아직 시간 남아있네′",
+          "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065601933844571",
+          "source": "점프볼",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "\"돈 많이 벌어 올게!\"…혼자 46점 몰아친 '생태계 교란종' 배스의 반전 매력(?)",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008895610",
+          "source": "SBS 뉴스",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "비트코인": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "‘폭락’ 비트코인 어쩌나…미실현 손실 538조원",
+          "url": "https://www.munhwa.com/article/11639873",
+          "source": "문화일보",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "“믿고 버틴 사람이 더 잃었네” 무려 535조 물린 비트코인 투자자들…월가마저 돌아섰다",
+          "url": "https://www.sedaily.com/article/20128852",
+          "source": "서울경제",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "기대 낮춘 산타랠리…이더만 반짝 강세",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01387446645680488",
+          "source": "마켓인",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "추방": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "美, 영주권 미취득 소말리아 난민 추방 추진",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10001890_36925.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "미, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261220161632APb",
+          "source": "연합뉴스TV",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "美, 영주권 미취득 소말리아 난민 4천여명 추방 추진",
+          "url": "https://www.yna.co.kr/view/AKR20261220035800009",
+          "source": "연합뉴스",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "kbo 리그": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "2027 프로야구 역대 가장 빠른 3월20일 개막…KT·SSG 안방서 ‘플레이볼’",
+          "url": "https://www.kyeonggi.com/article/20261220580120",
+          "source": "경기일보",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "2027 KBO 정규시즌, 역대 가장 이른 3월 20일 개막…잠실 주경기장 첫 경기는 한화-LG전",
+          "url": "https://sports.donga.com/sports/article/all/20261220/135232744/1",
+          "source": "스포츠동아",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "[오피셜] 308억 구자욱, 삼성과 4월 16일에 처음 만난다! KBO 2027시즌 3월 20일 개막 확정... 올스타전은 7월 3일",
+          "url": "https://www.mt.co.kr/sports/2026/12/18/2026121813043690433",
+          "source": "머니투데이",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "실업": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "실업급여 수급자 3명 중 1명이 60세 이상…17년 새 7배 육박",
+          "url": "https://www.yna.co.kr/view/AKR20261219052600002",
+          "source": "연합뉴스",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "실업급여 받는 60세 이상 고령자 17년간 3만명→19만5000명",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0200&key=20261220.99099006389",
+          "source": "국제신문",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "실업급여 3명 중 1명이 60세 이상… 정년 연장 논의 변수로",
+          "url": "https://www.kyeonggi.com/article/20261220580159",
+          "source": "경기일보",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "포항시": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "구미시, 경북도 투자유치대상 6년 연속 수상",
+          "url": "https://www.newsis.com/view/NISX20261220_0003916296",
+          "source": "뉴시스",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "경북, 올해 투자유치 12조9656억원…대형 투자사업 착공·준공 본격화",
+          "url": "https://www.ajunews.com/view/20261220005059569",
+          "source": "아주경제",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "포항시, 경북도 투자유치대상 3개 부문 석권…미래 신산업 중심지 부상",
+          "url": "https://www.etoday.co.kr/news/view/2663064",
+          "source": "이투데이",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "강원 fc": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "K리그1 강원, 2027시즌 코칭스태프 선임 완료…최효진 수석 코치",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008901520",
+          "source": "SBS 뉴스",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "[공식발표] '정경호호 3년 차' 강원FC, 코칭스태프 구성 완료...최효진 수석코치 승격→오범석·김경중 친정팀 복귀",
+          "url": "https://www.chosun.com/sports/football/2026/12/20/G4YGEZBYGRRWMNZSGIYTCMDBHE/",
+          "source": "조선일보",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "최효진 수석코치 승격, '월드컵 국대' 오범석에 김경중까지 돌아왔다... 강원FC 정경호호 3년차 코치진 구성 완료",
+          "url": "https://www.mt.co.kr/sports/2026/12/20/2026122015012820950",
+          "source": "머니투데이",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "황우여": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "황우여 “우리 당이 사법부 지켜야”…김무성 “대의 위해 화해-대통합”",
+          "url": "https://www.donga.com/news/Politics/article/all/20261220/135231671/2",
+          "source": "동아일보",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "정점식 \"초유의 상황에 이재명 대통령은 비겁한 침묵\" [현장영상+]",
+          "url": "https://www.ytn.co.kr/_ln/0101_202612201229416304",
+          "source": "YTN",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "국힘 전직 당대표들 \"분열로는 李정권 폭주 못막아\"...사당화 종식·대통합 강조",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/20/ZG44E4LSEFDUDOWJFUKA3BTVQM/",
+          "source": "조선일보",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "규제 완화": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "장기렌터카 규제 완화…금융사, 시장 판 흔든다",
+          "url": "https://stock.mk.co.kr/news/view/1220715",
+          "source": "매일경제 마켓",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "[CAR 브리프] 롯데렌탈ㆍ오토노머스에이투지ㆍ유모스원ㆍ벤츠ㆍBMWㆍ아우디ㆍ캐딜락ㆍ혼다ㆍ한국자동차연구원ㆍ타타대우모빌리티ㆍ타이어뱅크ㆍ빈센",
+          "url": "https://www.dnews.co.kr/uhtml/view.jsp?idxno=202612171929197930881",
+          "source": "대한경제",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "롯데렌터카, 신차 장기렌터카 계약기간 확대… 월 부담 낮춰",
+          "url": "https://www.s-journal.co.kr/news/articleView.html?idxno=46478",
+          "source": "S저널",
+          "date": "2026-12-20"
+        }
+      ]
+    },
+    "jersey vs italy": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-20T17:37:00+09:00",
+      "lastSeen": "2026-12-20T17:37:00+09:00",
+      "news": [
+        {
+          "title": "JSY:0/0 (0.0) | Live Cricket Score | ITA vs JSY | icc cwc qualifiers playoff 2026 | Cricket Scoreboard",
+          "url": "https://sports.ndtv.com/cricket/ita-vs-jsy-scorecard-live-cricket-score-icc-cricket-world-cup-qualifiers-playoff-2026-match-26-itje12202026276114",
+          "source": "NDTV Sports",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "ICC Cricket World Cup Qualifier Play-off - 2026-27",
+          "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011522/icc-cricket-world-cup-qualifier-play-off-1",
+          "source": "Cricketnmore",
+          "date": "2026-12-20"
+        },
+        {
+          "title": "Latest News, Breaking News Today - Entertainment, Cricket, Business, Politics",
+          "url": "https://www.indiatoday.in/live-score/cricket/italy-jersey-live-cricket-scorecard-276114",
+          "source": "India Today",
+          "date": "2026-12-20"
+        }
+      ]
     }
   },
   "sections": {
