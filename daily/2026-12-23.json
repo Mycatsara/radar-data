@@ -260,6 +260,266 @@
           "date": "2026-12-22"
         }
       ]
+    },
+    "중앙일보": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "공정위, 다우-CJ 컨소시엄의 중앙일보 인수 승인",
+          "url": "https://www.donga.com/news/Economy/article/all/20261223/135251008/2",
+          "source": "동아일보",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "[M&A 캘린더][12월 21~25일] 중앙일보, 23일 5200억원 투자금 납입 예정 : 네이버 블로그",
+          "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224526246491&redirect=Dlog",
+          "source": "Naver Blog",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "공정위, 다우키움·CJ의 중앙일보 인수 승인…\"경쟁제한�� 없어\"",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919712",
+          "source": "뉴시스",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "인테르 대 라치오": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "세리에A 구단 가치 변동: 라치오 9440만 유로 급증, 유벤투스·인테르나치오날레 하락",
+          "url": "https://m.dongqiudi.com/ko/article/100101447",
+          "source": "懂球帝",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "인터 밀란과 라치오, 22일 산시로서 수페르코파 이탈리아나 격돌",
+          "url": "https://news.jkn.co.kr/post/1184958",
+          "source": "재경일보",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "세리에A: 라우타로 마르티네스, 라치오전서 수페르코파 이탈리아나 단독 최다 득점 기록 노린다",
+          "url": "https://m.dongqiudi.com/ko/article/100101555",
+          "source": "懂球帝",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "황성빈": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "윤동희? 황성빈? 롯데 외야수 치열한 경쟁 예고",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0600&key=20261222.22013006822",
+          "source": "국제신문",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "[IS 포커스] 키움 광폭 행보에 머쓱한 롯데, '내부 경쟁' 시너지 믿는다",
+          "url": "https://isplus.com/article/view/isp202612220057",
+          "source": "일간스포츠",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "롯데·한화가 뒤늦게 깨달은 진리…‘FA’보다 ‘내실’이 우선 [김대호의 야구생각]",
+          "url": "https://news.tf.co.kr/read/baseball/2403352.htm",
+          "source": "더팩트",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "x": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "X Is Down for Everyone",
+          "url": "https://lifehacker.com/tech/x-is-down-for-everyone",
+          "source": "Lifehacker",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "X is down for thousands of users",
+          "url": "https://www.sfgate.com/tech/article/x-down-22593787.php",
+          "source": "SFGATE",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "Is X Down? Outage Reports Briefly Surge Tuesday",
+          "url": "https://www.forbes.com/sites/antoniopequenoiv/2026/12/22/x-outage-reports-surge-heres-what-we-know/",
+          "source": "Forbes",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "정청래": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "최민희와 예불하고 온 정청래 “함께 마음 다잡아”…崔 “액땜하는 날”",
+          "url": "https://www.donga.com/news/Politics/article/all/20261222/135247803/1",
+          "source": "동아일보",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "[돌발영상] 한준호 걱정했던 최민희 몇 시간 뒤 '당원권 정지' 확정",
+          "url": "https://www.ytn.co.kr/replay/view.php?idx=16&key=202612221612575082",
+          "source": "YTN",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "‘원칙론’ 고수하는 김민석… 뭉치는 친청 ‘계파전쟁’ 채비",
+          "url": "https://www.segye.com/newsView/20261222516329",
+          "source": "세계일보",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "서영교": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "[단독] 조희대 측 \"직무정지 자체로 위헌…헌재에 ‘위헌 제거’ 책무 있어\"",
+          "url": "https://news.jtbc.co.kr/article/NB12334289",
+          "source": "JTBC",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "국회측, 대법관 증인 신청… 曺측 “헌법-법률 정면 위반”",
+          "url": "https://www.donga.com/news/Society/article/all/20261223/135251243/2",
+          "source": "동아일보",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "조희대측, 답변서에 고서 인용... \"당 태종은 분노 참고 법 따랐다\"",
+          "url": "https://www.chosun.com/national/court_law/2026/12/22/6WVSFHGAFJBSRJK3KRW4BRIVGE/",
+          "source": "조선일보",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "푸바오": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "中 돌아간 '푸바오' 동생들 영상 공개…경계심 줄고 식욕 늘어",
+          "url": "https://www.yna.co.kr/view/AKR20261222185500083",
+          "source": "연합뉴스",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "중국 돌아간 ‘푸바오’ 동생들 영상 공개…“식욕 늘고 경계심 줄어”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8745885",
+          "source": "KBS 뉴스",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "중국 돌아간 '푸바오' 동생 판다들 영상 공개…\"새로운 환경 적응\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008905576",
+          "source": "SBS 뉴스",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "국내총생산": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "日 1인당 GDP, 3년 만에 한국 추월…불과 6달러 차이",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=06179526645681144&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "일본 “1인당 GDP 한국보다 6달러 많아···3년 만에 재역전”",
+          "url": "https://www.khan.co.kr/article/202612222243001",
+          "source": "경향신문",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "일본, 명목 GDP 세계 4위 유지…세계 GDP 비중은 축소",
+          "url": "https://www.newsis.com/view/NISX20261222_0003919910",
+          "source": "뉴시스",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "일본 지진": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "“80년 전 난카이 대지진보다 큰 지진 에너지 이미 축적 가능성”···NHK “8.5 규모 대비 필요” 보도",
+          "url": "https://www.khan.co.kr/article/202612211501011",
+          "source": "경향신문",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "겨울에 지진나면 이것부터 챙겨야…日 주민들 사재기 나선 휴대용 물품",
+          "url": "https://www.mk.co.kr/news/world/12240835",
+          "source": "매일경제",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "규모 7.4 지진 후 '주의' 발령 홋카이도…휴대용 난로 판매 5배↑(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261221080551009",
+          "source": "연합뉴스",
+          "date": "2026-12-22"
+        }
+      ]
+    },
+    "청주": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-23T06:16:00+09:00",
+      "lastSeen": "2026-12-23T06:16:00+09:00",
+      "news": [
+        {
+          "title": "청주공항, 구마모토 하늘길 열렸다…日 노선 확대",
+          "url": "https://www.yna.co.kr/view/RPR20261222004000353",
+          "source": "연합뉴스",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "청주공항 하늘길 더 넓어진다…일본 각지로 운항 확대",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8745524",
+          "source": "KBS 뉴스",
+          "date": "2026-12-22"
+        },
+        {
+          "title": "청주∼일본 구마모토 정기노선 취항…주 3회 운항",
+          "url": "https://stock.mk.co.kr/news/view/1221933",
+          "source": "매일경제 마켓",
+          "date": "2026-12-22"
+        }
+      ]
     }
   },
   "sections": {
@@ -1367,6 +1627,78 @@
         "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5BR0VueVN4MTlpTzhoc01EeGlNMkpSSjlpTy1lemZLWU1HbnJoOHFsWjd5RTdURng2UTJqQi01bTdualBPNjRwNWRlWDUwdFJVYldHQnRxUnZyeDh2SVJNbkJrSkNpbEdLU0JwVW1LZ1g?oc=5",
         "source": "SPOTV NEWS",
         "date": "2026-12-20"
+      },
+      {
+        "title": "'2년 아닌 3년' 연 평균 금액은 LG가 더 많았다...왜 박동원은 '잠실 라이벌' 두산과 계약했을까",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE13UmxDcDk5STRXYmp6Z2RlVHNWNk5lRFhkQ3V0eVZuMTRwRDB3aTNGcnc5eUpxXzZqMVVKUEc1eDhTejZURU5IUVpQRGl3M3M5OGE4UmM1SmRYVlRFS01HeU14SjlaTjAydnfSAW9BVV95cUxPblM1al81RVBDZk5wSm5oUmZjM25yS29WbDYybWhZNWx2T3lNbVQwTGlsWGxLQ0xrY25qMm02anRXUXFfU3QzUEZXUHZQZVRSMmlKOUZmWThWUVMxS1FIVlhmT0tLV2VMdDFUY1prelU?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "여자배구 도로공사, GS칼텍스에 시즌 첫 승 거두고 선두 질주(종합)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9MWGMybVROMHUtN0N5dDZjNXplcDNqWUtIRl90OUpFU0tTcXBVWk1uRmxiN092WTBBRUZac0F1MDhyY09mOU40blU0NVVSLUJIb293bnl4V0h3RknSAWBBVV95cUxNT25CSWlzV2lFNGZ3ZTBwZHJoVjBiZzRJQWFLREUwamhVdDdETmZGWFpaVlpMRF9YNGdZdmxFMW1PZEVZS3NZXzNfVkFJQ0FwVTZiZTAxaXN3aUluMzNnUUE?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "K리그1 포항, 네덜란드 출신 불 감독 선임‥17년 만에 외국인 사령탑",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBuMkRnMXliYVlzWFprRE40SWg2Uk90WFhMTkVlR2pITzBhLTdHVkI1NzhOV09lOXRXenhpdXA5SGU5UHRGeWFlN3haS3lBMEp0NWNjUkczcFV0UjhaQk9jTjJYYTFEc19VUkhxVU1GLWNoTC0zMVRZ0gF3QVVfeXFMT0tZNzlJd1V6ZHZPZjhfV1hkeHpiWkcyODFJYTRURU91d19RNk9MVFEzekRramVXVUVwRmlGYVBxMGJMSldZRVVTVm1oWjE1TDhjbDhncWprNTdlaHhZYWFkWXpTLTdmcjQwclU4Z1F4NGxPTmw0TVk?oc=5",
+        "source": "MBC 뉴스",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "손흥민→김민재 다 제쳤다…韓 축구 '자타공인' 에이스 이강인, 2년 연속 KFA '올해의 선수' 영광 \"노력하고 발전하는 모습 보이겠다\" 다짐",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOUnpGWXZidzJpQ0JMckRNWFBSNExNUEhiVGJrSW1XeEU3di03ZG9KYl9ITUZXNVptVXJXbVhBSmVKRFBfX3NsWWpFWHZNQnJ2QlVPSFlSd2ZkMTdPOGs5d2FVYWVYLXV3bkFrX081ZXVRb0RrcW9xQkd3U3dOcXBSaGNrdw?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "가스공사 연승 주역 이주영, 4경기 만에 출전수당 200만원 확보",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFA3UWdVbDI2Tk92bWt4QXdPeTZZRGZNVDB4Yktwb1hNNW9WV1p6cElGUmpVTk9YeTlDaFFGNXpLaE4zQnFFbmJmRjV1aHVwamRjWFVMWlUwYWFCTnhvRlR4emRNSlV6aDdKYTBLdFNsekM1cVFQWDg4?oc=5",
+        "source": "점프볼",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "[프로배구] OK저축 페이즈·IBK 최정민, V리그 올스타전 투표 남녀 1위",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBrOVo3cV8yTHExV2xVdEQ5bzNJc3lnaFNZdV9JWHprZWpOa0FGb0sxUExaUnB5YmMzcHNtR3puTGg5NXpkVTJXVVhYdHVrVll0akRweE1nT3BSQk5M?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "“NBA 무조건 갈 거야!”…이현중을 향한 최준용의 진심",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9hVERWYXM3S29IZjZNWVJJM3VISDljM3dwamJ6VVlSLXRqOG81NWlqQlN1VUFmQWZzNEdmYkYxekpDU096VEpldXRKUFc5VTRjcEZCMWdOOTd0NW5pM0RiMC1UREc4UQ?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "韓 축구 대표팀 감독 '깜짝' 전쟁기념관 방��... 모레노 소신발언 \"국대 지휘하려면 나라부터 이해해야\"",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSLXlMQVFSZ2lxV1BCVFZaUEVLM2R4ZVFaWWZISGZjNUJDczJnVkc4WFdHckVzODJwdnA1d3JqcG9qLUtudXRxeUwyVk9EblN6c2R5OEVya2huMkItczdpTTJ3MTBTN3pDTVHSAW9BVV95cUxOS0NDcEZtcVI2cVVLVGJJNk5lS0hRWjg1VXRUU09BUlF6U242SFFLWlN0Q3Jva3FhSF91ejN1UWlMZ1E5XzJtZkpMRmRVekFEakh0Z0hYMnBXMFZ2SkhpWVE3Zk1Da0tBZy1kZWlTdms?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "프로농구 LG, KCC 꺾고 5연승 질주…마레이 2경기 연속 ’트리플 더블’",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1VSU9mMGZrY3lpbzVKbHRWYmNnQ2xXZ2pwT3FwWXJOUFM0NW82RGdiS2pCaDN0ekRwRFBQM2FJdk1JeXJTM05MSGFRM0V6RTVXcGNvbnB6VE1qeUJVRUNxX1B6cG1Kbjg?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "'도움 해트트릭' 강원 모재현, K리그 이달의 선수상",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE0zNF9FSlFFM1VIS1d4NTVuUnVXS21YYmRORDlUQ0VoX3RuOEQxQXpLNGpLaHBCSEV3YnFVV1NFUkcyU2IxTlV1eGFHX2JJdWZxeS1FaUgxX0N5VVUzTFE?oc=5",
+        "source": "YTN",
+        "date": "2026-12-21"
+      },
+      {
+        "title": "[영상] 사쿠라도 강력한데…신한은행 델라로사 강렬한 데뷔",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB0c1dwRnhqZ3VkYmlPeVZwSzZNVW52YVllTnRqQXVRc1NDbTFOblM5QkJqaTRaTHUxVnZHYktiajNCb3pxRWZmLVdzYUY0emxta3hoRG16dWhCbDA?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-22"
+      },
+      {
+        "title": "[오피셜] 전격 퇴출 '공식발표'…20대 女 가슴 만진 GK 코치, 계약해지 확정→日 구단 공식사과 \"깊이 사죄드린다\"",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5IOVhmZk5iWHhYaWt5Q2tzY1doRGxTN2Jvc0JEaWVJSjMySkdRb2RvME43RnBFUmVXcDBTaHhXR0ZiVDhCZ19DUzIzbllMeHV0Wk5keA?oc=5",
+        "source": "엑스포츠뉴스",
+        "date": "2026-12-21"
       }
     ]
   }
