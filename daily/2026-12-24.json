@@ -2,10 +2,10 @@
   "date": "2026-12-24",
   "keywords": {
     "김희애": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 200,
       "firstSeen": "2026-12-24T00:57:00+09:00",
-      "lastSeen": "2026-12-24T00:57:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
       "news": [
         {
           "title": "김희애, ♥노상현과 끈적 눈빛…다 줄 기세 (골드디거)",
@@ -23,6 +23,12 @@
           "title": "김희애, 23세 연하와 아슬아슬 로맨스 끝 \"스태프들 고마워\"",
           "url": "https://www.newsis.com/view/NISX20261222_0003919818",
           "source": "뉴시스",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "“AI 아니었어?” 김희애, 너무 예쁜 ‘20대 사진’ 드라마에 그대로 썼다",
+          "url": "https://sports.khan.co.kr/article/202612231723003",
+          "source": "스포츠경향",
           "date": "2026-12-23"
         }
       ]
@@ -257,6 +263,240 @@
           "title": "이보다 힘겨운 완승은 없다…도공, GS에 역대 최소 점수 차 3-0 승[발리볼 비키니]",
           "url": "https://www.donga.com/news/Sports/article/all/20261223/135251466/1",
           "source": "동아일보",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "김민석": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "김현정 “대학생 목소리 겸허히 수용해야, 탄핵 사유 공론화 필요” [김은지의 뉴스IN]",
+          "url": "https://www.sisain.co.kr/news/articleView.html?idxno=59018",
+          "source": "시사IN",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "與지도부 “탄핵 재론 여지없다”… 진보 정치권서도 “철회” 첫 요구",
+          "url": "https://www.donga.com/news/Politics/article/all/20261224/135259154/2",
+          "source": "동아일보",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "'대학생 국회 행진'에 잔뜩 몸 낮춘 與…집회 불참·입단속 당부(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261223078651001",
+          "source": "연합뉴스",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "al-ahli vs al-nassr": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "Al-Nassr Beat Al-Ahli 3-1 to Win Saudi Super Cup Title",
+          "url": "https://www.dawan.africa/news/al-nassr-beat-al-ahli-3-1-to-win-saudi-super-cup-title",
+          "source": "Dawan Africa",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Video: Eight goals from a historic 1,000, as Cristiano scores against Al-Ahli in Super Cup final | Goal.com South Africa",
+          "url": "https://www.goal.com/en-za/news/video-eight-goals-from-a-historic-1-000-as-cristiano-achieves-unique-feat-with-goal-against-al-ahli/blt056208ab440ea357",
+          "source": "Goal.com",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Saudi Arabian Super Cup: Ronaldo and Mané level on goals scored",
+          "url": "https://foot-africa.com/en/news/saudi-arabian-super-cup-ronaldo-and-mane-level-on-goals-scored-1457867/",
+          "source": "Foot-Africa.com",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "al nassr": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "Licensable picture: Logo of fashion house Dior in Paris",
+          "url": "https://www.reutersconnect.com/item/logo-of-fashion-house-dior-in-paris/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlJEUEFUWTk0Tg",
+          "source": "Reuters Connect",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Licensable picture: Saudi Super Cup - Final - Al Ahli v Al Nassr",
+          "url": "https://www.reutersconnect.com/item/saudi-super-cup-final-al-ahli-v-al-nassr/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1VQMUVNQ04xRzE2NUk",
+          "source": "Reuters Connect",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Licensable picture: The Cold Moon, which is December's full moon and this year's closest supermoon, rises near the Makkah Royal Clock Tower in the holy city of Mecca",
+          "url": "https://www.reutersconnect.com/item/the-cold-moon-which-is-decembers-full-moon-and-this-years-closest-supermoon-rises-near-the-makkah-royal-clock-tower-in-the-holy-city-of-mecca/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMlVEUEE1WVdDVg",
+          "source": "Reuters Connect",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "국가보안법 폐지": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "국가보안법 제정 78년, 경남에서 울려퍼빈 '아듀! 국가보안법'",
+          "url": "https://www.tongilnews.com/news/articleView.html?idxno=218640",
+          "source": "통일뉴스",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "[이슈] 안보공백 우려에도 국보법 폐지 추진하는 범여권",
+          "url": "https://www.sisafocus.co.kr/news/articleView.html?idxno=369429",
+          "source": "시사포커스",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "[국민청원] \"국가보안법 전면 폐지 반대\"",
+          "url": "https://www.jeonmae.co.kr/news/articleView.html?idxno=1325315",
+          "source": "전국매일신문",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "알아흘리 사우디 대 알나스르": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "'호날두 통산 992골' 알나스르, 알아흘리 3-1 꺾고 사우디 슈퍼컵 우승…1000골까지 8골",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854694",
+          "source": "제민일보",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "[오피셜] ‘드디어 우승!’ 호날두 ‘두 번 결승 패배’ 설욕···개인 통산 ‘992호 골’ 작렬→알 나스르, ...",
+          "url": "https://sports.khan.co.kr/article/202612240557003",
+          "source": "스포츠경향",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "호날두 향한 충격 폭언! \"누가 42세 선수를 원해\"…알나스르 레전드 소신 발언 \"우리 팀 아니면 1000골 불가능\"",
+          "url": "https://www.sportschosun.com/football/2026-12-22/202612220100127990009612",
+          "source": "스포츠조선",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "고려대": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "고려대 학생총회 관람기",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003296696",
+          "source": "OhmyNews",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "기말고사 기간인데도…“부끄럽지 않고 싶었다”",
+          "url": "https://ichannela.com/news/detail/000000565198.do",
+          "source": "채널A",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "고대생들은 왜 시험공부를 광장에서 했나요? (125)",
+          "url": "https://brunch.co.kr/@8c6605cc7cfc42e/177",
+          "source": "브런치",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "연세대": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "[단독] 연세대 원주캠 학생들, ‘학력 누락’ 한준호에 사과 요구…학생총회 안건 상정",
+          "url": "https://www.segye.com/newsView/20261223516523",
+          "source": "세계일보",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "연세대 미래캠 학생들, ‘학력 논란’ 한준호에 공식 사과 요구 추진",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=05316886645681472&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "`연세대 출신` 우상호, 한준호 논란에 `다 같은 연세대…마음 아팠다`",
+          "url": "https://www.busan.com/view/busan/view.php?code=2026122209305955205",
+          "source": "부산일보",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "심형탁": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "심형탁, ♥사야 쌍둥이 임신 발표 “5명 가족 완성”",
+          "url": "https://www.donga.com/news/Culture/article/all/20261224/135259692/1",
+          "source": "동아일보",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "'심형탁♥' 사야, 쌍둥이 임신 직접 고백",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3791651",
+          "source": "국제뉴스",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "'최초 공개' 심형탁♥사야 \"쌍둥이 임신\"···하루 동생 생겼다('슈돌')",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/23/GJQTOZBRMEZGGOBRMYYDGNBZGQ/",
+          "source": "조선일보",
+          "date": "2026-12-23"
+        }
+      ]
+    },
+    "신유빈": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-24T06:13:00+09:00",
+      "lastSeen": "2026-12-24T06:13:00+09:00",
+      "news": [
+        {
+          "title": "신유빈·임종훈, 종합탁구선수권 출격…혼합복식 2연패 도전",
+          "url": "https://www.etoday.co.kr/news/view/2664449",
+          "source": "이투데이",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "전국남녀종합탁구선수권대회 제천서 23일 개막",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1119158",
+          "source": "충청매일",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "탁구 종합선수권 23일 제천서 개막… 오준성·신유빈-임종훈 2연패 도전",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3459140",
+          "source": "천지일보",
           "date": "2026-12-23"
         }
       ]
@@ -1367,6 +1607,108 @@
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9oOFg1UlJMampLQWkteEktYXVMQUd5TXhkS0lBVUFnVnY0WW45WEJYZmpkS0JzWWRmRjV1MGQ2Qm9XREZkVWhkeXVkRk8wR2ZtbjRfdQ?oc=5",
         "source": "엑스포츠뉴스",
         "date": "2026-12-22"
+      },
+      {
+        "title": "[핌in청주] KB 박지수에 막힌 BNK 박정은 감독 \"박지수 워낙 영리해\"",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1wN3cySHNmNTNxNEZwTW5tUmloQW5vblk3MzBWbkEzN2N0ellQbVpOM0NRTVQ4bElfR3lWemNPWE15M3JLOG1uRkRMZG8wRDZ2LVlJUG1uZ3p6eFJ2?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "'축구천재 야말과 어깨를 나란히' 스노보드 최가온, 세계적인 스포츠 천재 17인으로 뽑혔다",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UaEh4QkxFcmgxS1dmQTJPaVUxTWFZYmdUZ2VwTHdnM25wVzd1N2NSLTFtZkNwNm1saTJ2Z2dNbU5MbFBSeDZXT2dJNTlZeFlnQjFVQzh0TmpVcDVmXzA2NWdqLVhiR2toUkHSAW9BVV95cUxOc0VHVXFvMlRQMFZmbnpzMmUzQUFMYm5aekJtaFpKcVk5QWdSdmNFb0tJSmZERkRJUVh1N2tMMjZYajhNTHVmWG1SVk8tejV0dkxvTGxueEhzSmsxVHhxUnhkT2ZaUExQWlNCVHFCWlE?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "이번엔 310억… NC 김주원, 프로야구 역대 최고액 계약",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5KMUxoaHdkeDBVNEJoaDNjVEZrQTZ3NHE5aHVDaXAzSXlLTTNVU3pnR1luYmNKcERQc3U2T3EyQTQxdUVINW1zRnluU3d0MnFPUGJ1R3c3bFU4QkdnNWF0Tnh1SEZETTRyVGVuSlFxVk5vWEhf0gFmQVVfeXFMTUhkYzlHczhCeEJwekQtN3NRNVVzR0VxcWF3RlFmdHVINjZwekpvTko2cExkNXNXMk1OMGNveHFZU1lxMzhDMjJjSDJ1LWNaM2ppMkV0RlI1ekM5aWxaT3poYXo0d2d3?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "프로농구 소노, 가스공사 제압…’이정현 27점’ 맹활약",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE55YUdOcTdpMW4xeWxrcng1UHo0STlJcXdXZl9IUm1WQ1htRFlXTzVRcFZJenFUdW9Dc01qX01YMGZPOUZ6d0VyamsweS1iNnNub3c1TUlLY2xUb1Z6SEQwcXRRTkZOZUE?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "남자배구 한국전력, 우리카드 5세트 접전서 꺾고 1위 도약",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9tel9JZmR5bjF1NWVyMHRwVHhtX0d2Nmdlb1htLU0wcDRxX0xVUXdoYlg3V2xCX18tN3lrTUJTUGRuVWN4ZXF3RDkzQmZBbXpJRl9tMVFuZGFJbnM0aGpKTGk3UlhkMnpVSlE?oc=5",
+        "source": "SBS 뉴스",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "[사진]산타걸 안혜지 치어리더, 기분 좋아지는 미소",
+        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQZllHMzlxTVhNa0hmRWp6RDc1a2p0ckRPQXZTejctY3gySlA2VGVsdTB1dmNHSzZaNlU1SFZEblpFVm5YUnhpRDFOZERLR2NaYThGYS1tcDZwRzBrN3BHX2F3M2UtU3lCdWNIQ2s0Z3RxbEFqRDZNYkFwVElGWWs3dmxPYTkxbFRE?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "“안 울 줄 알았는데…” 진짜 마지막 작별인사 홍창기, 잠실구장 외야에서 눈물 펑펑 쏟다 “응원가는 두고 갈게요”",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1jMW9wdldhUDVUUkpaU1UzcUJteUE1eHhxb0wyUXlhODcteXdFZkZSRk9BSlVuSUhaZVEzdnpWUlpjeWlaNVlsZGluQWEtcTNHWDJLb3o2Q0EtNFdLSGlPSWpfTElZTzRJOEHSAW9BVV95cUxQT08xWU9PX0M4UVJHTG91TVp4dnBZMnVKRGZDTlRjcEx3VVFfTlgwTVg3WEVnYlJFVU5FbWZuN213a0ZHdzZaWjRIZFkxalFnSjhDeUx6aTlBQm1kSXRvQWlBUzJWMnpqTW1TZ21UMnM?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "FC서울, ‘10년 만의 우승’ 김기동 감독과 재계약…“조건 비공개”",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFB4S2hNWmRCaWh1emNSdDdsY1MxVVdtcGR4ZXlCejFFeFplOUJxRnFiTXh4NzZLRXZadzR2TkFXNUI1Qk9NMVBXaTVRODRRZ1ZjMjdrR2NRbXo1NUIzRE1yQnBfVXM?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "[AI그래픽] 23일 KBL 소노-가스공사전, 소노 3점슛 18개·성공률 52.9%",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5BQ3VtSzg5VV9XakN1Q3BFcG9NOHRtbE9QQTBuZlNwNDcxV3Jna3EteEt1V09zVjJZWlZzd2x4Rm5fQ29vZVdWWU42M0tySGc5M2FkMTdxQnFrdw?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "최준용 12점 활약한 나가사키, EASL ���레이오프 진출 확정",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE8wY25hT2M2SnVTUzEyVVplRjkwUnQzTzNxaW9iZGwtcEpoLTIxUjFlWXc0ZHNJc25ZQ3oyallEZUE3LUFvdUEwVmFDUnFodjE3Tm1DU1o2aTJ4N2PSAWBBVV95cUxQcmVFZnVtT0hmNjFBU1BhaDJOZ2pJa0JBTlhnX3VzNjkybUtJeEJsSGJpX0Y2MjlselY4WW9mXzkxaFFoOHRWQzExUzk5bzJmX2tMa1g5Z3BPS3B4OG5qang?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "프로야구 FA 단일시즌 1천억 눈앞…300억대 계약 경신 행진",
+        "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8wQS1xb2tteVBVdWI3dEljNDd1OV9LYjZIUUwxVjdKTXotRnphN1RJcVB0ZFZCa0k2dnlWUWhObS1lNFZjMDFMZFEwUjFWa2dFZUxPcS03cDRBM2JGcG5pb1VqNlo2ZFJIRzI1RA?oc=5",
+        "source": "티제이비",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "대구FC, 선수 재계약에 해외서 센터백 영입 추진…1부리그 ‘전력 다지기’ 총력",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBWXzRLQ3dPNnZMa2tvUlM3UXE0V0xQWjNhbk02bTF3ZllNUVJORkJSX2J6TG9oMERUeWdKVFhJV1hTTzlfTDRTQm81YWxIVG5vc2I2dkNIVEdQeFZ2ek5tNXlfSmNpX3hWdG5n?oc=5",
+        "source": "영남일보",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "매번 축하 ���네다 이번엔 축하 받다",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9RQkhsNlktS0huZmZURW1OMmdsRmM3ZU5sOXdqUTFqYThhMjVreXFPZm0zNEpUVU1aNTdYSjV4SXB6aHBSdnIxWHJBQnhSaUVvbEdnbW10NTJNMjhWUlFfRmZlRWNiQWJaWVlnTkkxODB1ZVAz0gFmQVVfeXFMT3JaVE5MZklmZWhRdW10dHY3NW5zcFNUampqdU1zeGlZZDFtck5vVVBXQllQRzRWbXgwS0ZicThGZVdKRk5lenhXRkstVHp6T1ZsZUZjQzVzZnlPRkFiNXdTcDlzUm5B?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "KIA가 100억이나 쓴 이유...출루왕의 특급 임무 [자막뉴스]",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1ZUldlWVp1WVVpckxVTVJSWTQwaTVEaTlSeGxtV0l5RHpLdmV0Tm1KZWFjR3dCd3Fic3BiTHM2SG1WZnNrVzhUSzF1N2ZTNDZkQ19ub1hiY1kzUTlIOWc?oc=5",
+        "source": "YTN",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "FIFA 참여 ‘축협회장 선거 TF’ 가동",
+        "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPRG9vbUdPQUVKOUJtVDVkemNfT3daMWZhVEFBMEJHVldhc1E5Mlo5TjNmLXQtQTVvRHRpUU9tSHZRaEprZXNwM0ZRTmxoQXFRMjU3Zzg3b2IwTmdQZ3VuOFc0UW15UkFGcWZaUmkzdlpiME01VjJrYU9lTHFncTVBM1pfMXlVWUxUbEo1OA?oc=5",
+        "source": "국제신문",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "‘바둑 세계 챔피언’ 부부 탄생... 강동윤·오유진 결혼",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5QemZsMkRLdXdTYWYtSFhNRUxua3hrbmJvNTJlMWtOdFZyUzFROHozcWVMdU94WGVNSGNObG1Cd0pYU3FLMDViWEM0WTRWZjQzTlHSAVNBVV95cUxQM1VlV09xb3dOWWhlakdmaTRPeFItX21yMnp5aktZZUR4NjBGVzZaMmFCMTk4MlVjOVlrbUZPNjVLVGE4bk15bjNDbU83ai0xcXQ3VQ?oc=5",
+        "source": "서울경제",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "WBC 대만 대표 출신 외야수 페어차일드, 한화 유니폼 입는다",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBZTFJoUFdmVXZ6am4wWGJFWF85QmVxQjZGNy1uQmEyWmE3cHY2bDAtVkVmYV9tSzhBUy0tMGMyeW1JbWs0Q2JOeERpZzBHdDlNY3JoM2k5N01peFhheDVXS2thVDk5cDJJSVpfd3BySi1YYWowWVg1Nw?oc=5",
+        "source": "서울신문",
+        "date": "2026-12-23"
       }
     ]
   }
