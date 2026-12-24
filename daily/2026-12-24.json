@@ -760,6 +760,266 @@
           "date": "2026-12-24"
         }
       ]
+    },
+    "울진군": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "울진군 청소년방과후아카데미, 겨울캠프 운영… 88명에 특별한 추억 선사",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318516",
+          "source": "스트레이트뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "황이주 울진군수 \"청소년 건강한 성장 지원\"…겨울캠프 운영",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3792341",
+          "source": "국제뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "울진군, 청소년 88명과 겨울 체험캠프 운영",
+          "url": "http://www.inews24.com/view/9991754",
+          "source": "아이뉴스24",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "전국노래자랑": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "영탁·이찬원·박서진 한자리에…‘전국노래자랑’ 연말결선 특집",
+          "url": "https://sports.donga.com/ent/article/all/20261224/135260483/1",
+          "source": "스포츠동아",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "‘전국노래자랑’ 2026 연말결선, 이찬원·박서진·영탁 등 9팀 총출동",
+          "url": "https://www.newscj.com/news/articleView.html?idxno=3460194",
+          "source": "천지일보",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "이찬원·영탁·박서진 출격...‘전국노래자랑’ 연말결선 130분 특별 편성",
+          "url": "https://www.slist.kr/news/articleView.html?idxno=792113",
+          "source": "싱글리스트",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "권고": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "\"1억8500만원 받고 나가실래요?\"…돈 잘 버는 이마트의 속내 [분석+]",
+          "url": "https://www.hankyung.com/article/202612240194g",
+          "source": "한국경제",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "이마트, 사원·대리급 대상 권고사직…노조 \"사원에는 인색\" 반발",
+          "url": "https://www.yna.co.kr/view/AKR20261222148100030",
+          "source": "연합뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "이마트, SSG랜더스 FA엔 401억원··· 사원·대리에겐 권고사직 논란",
+          "url": "https://www.incheontoday.com/news/articleView.html?idxno=328173",
+          "source": "인천투데이",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "여수시": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "유족과 시민이 지켜온 여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
+          "url": "https://www.fnnews.com/news/202612241525159007",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "6·25 전몰군경 잠든 여수 순국장병 공동묘지, 국가가 관리한다",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02906086645681800&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "여수 순국장병 묘역, 전남·광주 첫 국가관리묘역 됐다",
+          "url": "https://www.newspim.com/news/view/20261224000304",
+          "source": "뉴스핌",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "스파이더맨": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "일반관 1개·특별관 2개 ‘쿠키 차별’ 원성…어벤져스도 백기",
+          "url": "https://www.khan.co.kr/article/202612232019025",
+          "source": "경향신문",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "'어벤져스: 둠스데이' 쿠키 차별? 일반관도 본다..\"팬 의견 경청\" 논란 일단락 [공식입장]",
+          "url": "https://biz.chosun.com/entertainment/movie/2026/12/24/MQZWCYRQMZQTKOBUMVTGCMLEGM/",
+          "source": "Chosunbiz",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "성탄절까지 집어삼킨 닥터 둠…‘어벤져스’ 500만 넘본다",
+          "url": "https://www.donga.com/news/Culture/article/all/20261224/135260507/1",
+          "source": "동아일보",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "sbs": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "SBS Launches New Economy Program 'Money Wide' on Jan. 4: 'All Money-Making Info, Easy and Deep'",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908983",
+          "source": "news.sbs.co.kr",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "SBS Launches New Current Affairs Talk Show \"IGE NEWS YA!\"",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908663",
+          "source": "SBS 뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Money Wide Brings You All the World's Wealth-Building Information, Broadly and Easily!",
+          "url": "https://news.sbs.co.kr/english/article.do?news_id=N1008908657",
+          "source": "SBS 뉴스",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "김연아": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "‘평창 금’ 자기토바, 7년 만에 현역 은퇴 공식 선언…“문은 닫지 않는다”",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854747",
+          "source": "제민일보",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "김연아 새삼 위대하네!…평창 金 따고 17세에 빙판 떠났다→7년 뒤 현역 은퇴 공식 발표 \"배우로 활동하고 싶어\" [오피셜]",
+          "url": "https://www.xportsnews.com/article/2231652",
+          "source": "엑스포츠뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "15세에 평창 제패→김연아 이후 첫 그랜드슬램→17세에 돌연 활동 중단…러시아 피겨 천재, 결국 24세에 은퇴 \"심리적으로 어려웠어요\"",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1026496",
+          "source": "SPOTV NEWS",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "패션": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "현대백화점, 해외패션 FW 시즌오프 행사…\"최대 50% 할인\"",
+          "url": "https://www.yna.co.kr/view/AKR20261224032800030",
+          "source": "연합뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "현대백화점, 해외패션 50여 개 브랜드…최대 50% 할인행사",
+          "url": "https://www.donga.com/news/Economy/article/all/20261224/135260979/1",
+          "source": "동아일보",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "르메르·아미도 할인…현대백화점, 해외패션 최대 반값",
+          "url": "https://www.newspim.com/news/view/20261224000139",
+          "source": "뉴스핌",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "스테픈 커리": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "덜 뛰고도 더 위력적… 거꾸로 가는 38세 커리의 ‘농구 시계’",
+          "url": "https://www.donga.com/news/Sports/article/all/20261223/135250867/2",
+          "source": "동아일보",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "[골든스테이트 밀워키] 관중석으로 넘어지는 조지 니앙",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3788402",
+          "source": "국제뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "솔직 고백! NBA가 이렇게 힘들다→\"완전 방전됐어\" 커리 뒤이을 GSW 슈퍼루키의 하소연 \"더는 못 버티겠어!\"",
+          "url": "http://www.rookie.co.kr/news/articleView.html?idxno=132924",
+          "source": "루키",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "조석래": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-24T17:27:00+09:00",
+      "lastSeen": "2026-12-24T17:27:00+09:00",
+      "news": [
+        {
+          "title": "경찰, 故조석래 회장 사망 연관 서울대병원 의사 살인 혐의 수사",
+          "url": "https://www.yna.co.kr/view/AKR20261224098000004",
+          "source": "연합뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "서울대병원 의료진, 효성그룹 조석래 명예회장 살인 혐의 입건",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10002969_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "조석래 명예회장 살해됐나…서울대병원 의료진 입건-압수수색",
+          "url": "https://www.donga.com/news/Society/article/all/20261224/135262333/1",
+          "source": "동아일보",
+          "date": "2026-12-24"
+        }
+      ]
     }
   },
   "sections": {
