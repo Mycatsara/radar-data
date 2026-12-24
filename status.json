@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-24T06:13:00+09:00",
-  "lastOk": "2026-12-24T06:13:00+09:00",
+  "lastRun": "2026-12-24T10:43:00+09:00",
+  "lastOk": "2026-12-24T10:43:00+09:00",
   "failStreak": 0,
-  "latestRaw": "raw/2026/12/24/0613.json",
+  "latestRaw": "raw/2026/12/24/1043.json",
   "lastWarning": "BUSINESS: HTTP 429 https://news.google.com/rss/topics/CAAqJggKIiBDQkFTRWdvSUwyMHZNRGx6TVdZU0FtdHZHZ0pMVWlnQVAB?hl=ko&gl=KR&ceid=KR:ko"
 }
