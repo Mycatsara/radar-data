@@ -2,10 +2,10 @@
   "date": "2026-12-25",
   "keywords": {
     "성시경 사랑이 눈에 보이는 것보다 가까이 있음": {
-      "count": 1,
-      "maxTraffic": 200,
+      "count": 2,
+      "maxTraffic": 500,
       "firstSeen": "2026-12-25T00:52:00+09:00",
-      "lastSeen": "2026-12-25T00:52:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
       "news": [
         {
           "title": "[잇슈 컬처] 성시경, 오늘 발라드 신곡 발표…팬들 “크리스마스 선물”",
@@ -28,10 +28,10 @@
       ]
     },
     "소방": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 100,
       "firstSeen": "2026-12-25T00:52:00+09:00",
-      "lastSeen": "2026-12-25T00:52:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
       "news": [
         {
           "title": "\"국민 생명·재산 지킨다\"…전남광주시 새내기 소방관 155명 졸업식 - 보도자료 | 기사",
@@ -54,10 +54,10 @@
       ]
     },
     "서장훈": {
-      "count": 1,
-      "maxTraffic": 1000,
+      "count": 2,
+      "maxTraffic": 2000,
       "firstSeen": "2026-12-25T00:52:00+09:00",
-      "lastSeen": "2026-12-25T00:52:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
       "news": [
         {
           "title": "출산 당일에도 외도 상대 찾은 남편…서장훈 분노 (이숙캠)",
@@ -76,14 +76,26 @@
           "url": "https://www.koreadaily.com/article/20261223160629022",
           "source": "미주중앙일보",
           "date": "2026-12-24"
+        },
+        {
+          "title": "이동건 \"수치심 느낄 것\"…경차 무시에 '충격' [RE:TV]",
+          "url": "https://www.news1.kr/entertain/broadcast-tv/6398449",
+          "source": "뉴스1",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "‘이혼숙려캠프’ 규칙 부부 외도 인정·출산일 만취 장�� 예고",
+          "url": "https://www.jejutwn.com/news/article.html?no=465897",
+          "source": "제주교통복지신문",
+          "date": "2026-12-24"
         }
       ]
     },
     "유럽 중앙은행": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 500,
       "firstSeen": "2026-12-25T00:52:00+09:00",
-      "lastSeen": "2026-12-25T00:52:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
       "news": [
         {
           "title": "“현금 챙겨두세요” 잇단 권고…AI 개발자들은 땅속으로? [핫클립]",
@@ -102,14 +114,20 @@
           "url": "https://www.chosun.com/international/international_general/2026/12/23/NJN64DUKLFGURONGSEOKQOEPLI/",
           "source": "조선일보",
           "date": "2026-12-24"
+        },
+        {
+          "title": "사이버 공격 대비 캐나다 권고... 내가 비상식량 대신 산 것",
+          "url": "https://www.ohmynews.com/NWS_Web/View/at_pg.aspx?CNTN_CD=A0003297009",
+          "source": "OhmyNews",
+          "date": "2026-12-24"
         }
       ]
     },
     "중소벤처기업진흥공단": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 100,
       "firstSeen": "2026-12-25T00:52:00+09:00",
-      "lastSeen": "2026-12-25T00:52:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
       "news": []
     },
     "이상민": {
@@ -219,6 +237,136 @@
           "title": "Cricbuzz Live: SL opt to bowl first | India unchanged",
           "url": "https://www.cricbuzz.com/cricket-videos/226008/cricbuzz-live-sl-opt-to-bowl-first-india-unchanged",
           "source": "Cricbuzz",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "roblox": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-25T06:07:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
+      "news": [
+        {
+          "title": "FTC sues Roblox, alleging it misled parents on child safety",
+          "url": "https://abcnews.com/GMA/News/FTC-sues-roblox-parents-child-safety/story?id=139120121",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Attorney General seeks to route millions in new settlement money to scrutinized nonprofit",
+          "url": "https://montanafreepress.org/2026/12/22/montana-attorney-general-seeks-to-route-millions-in-settlement-money-to-scrutinized-nonprofit/",
+          "source": "Montana Free Press",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "Federal government joins states for first time in lawsuit against Roblox",
+          "url": "https://www.theguardian.com/games/2026/dec/22/roblox-utah-pennsylvania-federal-government-lawsuit",
+          "source": "The Guardian",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "피파온라인4": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-25T06:07:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
+      "news": [
+        {
+          "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
+          "source": "금강일보",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "넥슨, 대한축구협회와 공식 파트너십 2030년까지 연장… 국가대표팀 라이선스 확보",
+          "url": "https://www.osen.co.kr/article/G1112927098",
+          "source": "OSEN",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "넥슨���대한축구협회 동행 이어간다⋯국가대표팀 IP 2030년까지 활용",
+          "url": "https://www.etoday.co.kr/news/view/2663961",
+          "source": "이투데이",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "엘레나 리바키나": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-25T06:07:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
+      "news": [
+        {
+          "title": "질문에 답하는 엘레나 리바키나",
+          "url": "https://www.yna.co.kr/view/PYH20261224144400061",
+          "source": "연합뉴스",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "사발렌카-오사카… 세계 최정상 6명 인천서 격돌",
+          "url": "https://www.donga.com/news/Sports/article/all/20261225/135264723/2",
+          "source": "동아일보",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "성탄절 뜨거운 여자 테니스 축제 펼칠 별들이 떴다!",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747930",
+          "source": "KBS 뉴스",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "천천히 강렬하게 파트3": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-25T06:07:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
+      "news": [
+        {
+          "title": "‘천천히 강렬하게’, 이 시대는 강한 이야기가 필요한 시대인가",
+          "url": "https://www.mediatoday.co.kr/news/articleView.html?idxno=339307",
+          "source": "미디어오늘",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "송혜교♥공유, 첫 키스신 비하인드 직접 보니..박력 포옹 일사천리(넷플릭스 코리아)",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GA2DOYZXMQ4GCYLDGIZWEMBQME/",
+          "source": "Chosunbiz",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "\"민자-동구-재관-민희, 그리고 석길여\"... '천천히 강렬하게' 파트3 예고",
+          "url": "https://kstar.kbs.co.kr/list_view.html?idx=417501",
+          "source": "KBS연예",
+          "date": "2026-12-24"
+        }
+      ]
+    },
+    "에어버스 a321neo": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-25T06:07:00+09:00",
+      "lastSeen": "2026-12-25T06:07:00+09:00",
+      "news": [
+        {
+          "title": "“디저트도 아닌데 유행인가”…항공업계가 꽂혔다는 비행기 뭐길래",
+          "url": "https://www.mk.co.kr/news/business/12242392",
+          "source": "매일경제",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "국내 항공사, 좌석당 비용 낮추려 A321neo 도입 확대",
+          "url": "https://tradersunion.com/ko/news/companies/show/4853473-korean-airlines-a321neo-seat-costs/",
+          "source": "Traders Union",
+          "date": "2026-12-24"
+        },
+        {
+          "title": "대한항공 “인천공항↔히로시마 직항 띄웠다”",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340061",
+          "source": "인천일보",
           "date": "2026-12-24"
         }
       ]
@@ -1329,6 +1477,108 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJeXJKZk5oX1ZLTWgtVTRDcUxxMDk4dXVTQUl3aVhrSGdOX0lLejlnMGZacVlDTjNaMF9qYkNiYlhMbWItUlpEWTlCUG9tSmFXeXU0SFRoWXU?oc=5",
         "source": "세계일보",
         "date": "2026-12-23"
+      },
+      {
+        "title": "빙속 간판 이나현, 스프린트 선수권 이변 없는 3연패!",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BS2NoeXpxVXRrNkp0RE9FbUx4UDBHZXJRWXR3ZGsxaFd3eC1BQWFsMUFJa3lrYllBTGdleFVwN0k5djZPTlBsWXY0M0RhdjQzemJFcERCU1gxZ2hpczEyNlF4ZlZBdw?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "[AI그래픽] 24일 KOVO KB손해보험-삼성화재전 기록, KB손보 블로킹 11-9 우위",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9aNFNBZ3J5eGRRQk9xb0E4UEl6dkVwYXNhUkZPSk5HR3RqZmFmV2oxRGViNUM5SUNlWUkzcW5EVnZzWE4wRzNaMmpVZkJvbEJ0RU5Za0R4a2NPWHAz?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "국대 1선발 맡더니 두산 역대 기록까지 썼다…곽빈, 10억원에 연봉 계약",
+        "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE0wX1NzbEc1dTNmMTdWelVhQ1duT1dLbHdqYUp1ZnljY1hBcjZ3RE13ZVhGamJCTVJpd3pUYURVSmlxazR1VkR4RXNWeVY0T0VUSGFueFBhYV9HcEhqelpTeW92bVgxZkpZaFBtQWR0UHBub0lDUGxvRQ?oc=5",
+        "source": "서울신문",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "'310억 유격수' NC 김주원, 내년 'MVP' 김도영과 뜨거운 경쟁",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9GZEpMM2hhd2RPYVVzT3Y0RUdXbm1xYTNuMy1uVmxwYzlWNURLb2hmUWp2TGxDYXhjSU92SXJfS2k3U3ZkRmZSNzhsQk9ST1JNU1hXYm5MSQ?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "사발렌카·리바키나 등 테니스 여왕 후보 6명, 크리스마스 韓서 격돌",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFB2LUpjZnJWcFhYTXBZQjJHX29fSG54XzJwNkc0eXk5aUhZQzRsaWJYVVNtbnJlRmtfLXNzTkNkRktpQ0o0XzZmYk1YeGhMdUo5VzRsZ0hrSTlEa01FdTZMRnE1ZGJzOWlZN2poWE1MeG5sdDlx0gFmQVVfeXFMTXRjdmxKSjJXQnE3SzcwUWt2cE5GT2VHUFQwUlRaOTA0eUxnVUpNRU0xd2hPVHgwWGtMU2FIbC1rMW9ucHdYem9rZ202UW54UFVpOFhOVmpvdEZGWUJ2cjBHMlpRdzBR?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "남자배구 한국전력, 우리카드 5세트 접전서 꺾고 1위 도약",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1IT0p1dDlVM1dIaFBFNjVrbWNWakJGNEllZHgzRmplajN0UFVVZ21VNndRVG5tU3cyaUYyeWx2WkExVWRucXh6X3pJTVJXcnNwaDd2cHRQSEg3WTDSAWBBVV95cUxPMkVUMHdjVHRXTTVSSkFYSE1md1FPU2NONHNETzRtVjZWVThmdkdwU3ZpUl9QRGFMWTBZeHdGcWptOF9Pc3BLb3p0ZDBycjEtRGhHRng1ZXp3TFN5YkE3VW0?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "최준용 뛰는 나가사키, EASL 플레이오프 진출",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1fVjM1LV9KY29tQTFEWXdoRUNKNjZCU05SWExtdEtEa0pyclJXMzAzZjU2OURYVVVkTmVwM2V5ZE5vai1ZU0d1eHVoaWdJOVgxNmlzMkZ4Q1Q3TWRVLThCeDNiNzdYVFFSanc?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "트레이드는 없다…LG 안방 대격변, 23세 군필 포수 어깨가 무겁다, 두산으로 떠난 50억 FA 공백을 어느 정도 메울까",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQbGFlR3BuUVdmdXNKc2w5d3Uyc1JJcXdHcFJMc2hTczFWR3FyZl9JRnRaN3NKbVdhX0VrN21XRG9jQjNiUWpXb1RBRDF0NV9jRURvdjMwMUpmUUtBQnJxT2ZTMG81WHByVnBNRUpXYm1jUHhBc2xFS3MxV21tdGFnSnpQOA?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "[프로야구] \"안 울 줄 알았는데\"…홍창기, 잠실서 LG 팬들에게 눈물의 작별 인사",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9fbXpyOHVjaU10ZUJNb0kyVEpBOC1oUE9Hd2RiTUZsdU9pNHZJRlRIMk1kTWFEZExaMXJhdGE2WkxqSGp0cUdrQlFLQTNpUnVUTHZOY1g2NEhnRVhy?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "K리그1 대전, 구단 최다 득점 선수 마사와 재계약",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE56ZUl6VmxDZ3dTMDdoNjd3dmxlaDJENFpZNUUxVmxvOTBlQzg2eU40UVRpMGZiTVMzSGt3QzQtQ29NMjlVeXExUUcwRFgyTWstWWFlU2dFOU11ME3SAWBBVV95cUxQdkdWQU9JMVh1TE9wTE0xcms3Y3k5QU9LOHN3bmZjLW5XaEtWS1cyYlhJTUFLcnhHQndieVdaSFdUclgtVTMxUExfZ056aEREa29HcHdUeFZFSmF5RzQ1ZUY?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "프로농구 정관장, KT 꺾고 3연패 탈출…단독 선두 탈환",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA1aWg3dkFteVMyM1Nub0E0bFdJX29ZcTZ1b1dzQ3p1UUFnM2RTUGRReXdDdXFzYTJCb2Jxd19leHBPeFFDVW5KMUYwRUxreno1anV0aEt4MTBOT01nZ3pTTF90OGJXMlE?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "WKBL, 부산교육청·부산은행과 학교스포츠클럽 활성화 업무협약",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1PM0R3T3NxM200bG96OFgtakRRM0k2SUZETm5lTl9kNlNaMlZyMFlmb3hYTHc3ajNaOGRYQkEzUy14Nk5PU0tNc3RkQldyMjIwXy1Ja2tSdGV5VVHSAWBBVV95cUxQSTFXeVRHOVhvUlBYc0pkdDRnZ2lzVU40aEtsR0NzR3gxSWdwbV9yMkZmbXF2ZnZVNTNrdzFBNDMwbVlxbHAwc1hBUkh2QzZKZ3VwbEsyTnczenRSZ3Y4Y2Q?oc=5",
+        "source": "연���뉴스",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "\"'딸 폭행해 퇴진' 아베 전 요미우리 감독, 구단 프런트로 복귀\"",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5xMnh4VlJ0RGpjc0Y2Z1I1dWRRR3Q0NS1oYkhnc2N2RUZ2bmNoYTJfMlVLeDNVZ2lHVjd2M2RhcEVDLUNqTVhIUGxIeV9aMk1xRUV0UGVEN0Jkcmw0UzNBWXIxOFhJRldzRXc?oc=5",
+        "source": "SBS 뉴스",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "인터뷰ㅣ한 달 동안 거리두겠다는 '단짝 양신'",
+        "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE91UnJGanEwakY3emVtN05QTXlTQ1RmY1lIUXJpeklHdE16djVfMEl4RzVWM0EyNk03NU9CUGxoMmpNMkJyUXVYU29pYmpPdWl1Z1ExLTQtV3c3VGU2RkdPRTFtNWVQS08y?oc=5",
+        "source": "타이젬바둑",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "역대 최대 매출 17조 원인데…MLB “7년 연속 적자” 주장에 선수노조 반발",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE81cWplS29RWnJXTFBsdWk4Nl9ITV83NDBMY3VvYzRlRGg5c1JQYWZ0N2hJZmZWbUJ1anV2MEM0WUVZYWdvano4bFE0aDdhTjhpamJDeF9wNGJWTEk?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "오랜 중견수 고민에 오재원 성장까지…한화가 페어차일드를 택한 이유",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9WVmNmbTN2ekZFTVlfQm9TWl9kWG51WDJFd19PMjIwN1N2YXpIS2pITFoyOHdhOFB2RmpLZXZ0SXBDbC0zN3hMQk51dXRBZTIzRHJOUzVGZ2YxdzQ?oc=5",
+        "source": "일간스포츠",
+        "date": "2026-12-23"
+      },
+      {
+        "title": "\"가슴 큰 여성 그 이상으로 봐달라\"…팔로워 400만 골프 여신의 고백",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE13R1VlTTkybkFRaTVKMmlwOEJyeENxM1BwZXhIeTJqb183c3ZLTmpyQ0lVWXM0cWlIM1FjcDIyYzF4dnlyTGh4NVltQkJxRUlkN0RWRGhnZUFRQQ?oc=5",
+        "source": "파이낸셜뉴스",
+        "date": "2026-12-21"
       }
     ]
   }
