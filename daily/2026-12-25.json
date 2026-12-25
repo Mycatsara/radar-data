@@ -630,6 +630,266 @@
           "date": "2026-12-25"
         }
       ]
+    },
+    "닛케이 평균주가": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "일본 닛케이 6만355선 밀려…미국발 반도체 규제에 기술주 직격탄",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855159",
+          "source": "제민일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "日증시, AI·반도체주 약세에 하락 마감…닛케이지수 0.61%↓",
+          "url": "https://www.newsis.com/view/NISX20261225_0003924049",
+          "source": "뉴시스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "뉴욕에 온 산타, 도쿄 반도체주는 비켜갔다 [12/25 G프터눈]｜Global Money Club",
+          "url": "https://www.joongang.co.kr/gmc/article/25490837",
+          "source": "중앙일보",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "관세청": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "[속보] 관세청 \"여행자 세관신고 웹 AI해킹…86만명 정보 유출 추정\"",
+          "url": "https://www.yna.co.kr/view/AKR20261225038000002",
+          "source": "연합뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "여행자 세관신고 웹 뚫렸다…86만명 이름·여권번호 유출 추정(종합)",
+          "url": "https://stock.mk.co.kr/news/view/1223679",
+          "source": "매일경제 마켓",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "[자막뉴스] 세관신고 웹 해킹…86만 명 개인정보 유출 추정",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008909808",
+          "source": "SBS 뉴스",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "세종역": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "[간추린 단신] 청주 오송 주민 “고속철도 세종 연결선 철회해야” 외",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8744527",
+          "source": "KBS 뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "“세종연결선 평택~오송 2복선화 공사 개통 전 시공해야”",
+          "url": "https://cc.newdaily.co.kr/site/data/html/2026/12/24/2026122450096.html",
+          "source": "뉴데일리 충청세종",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "안동지역 경제·시민사회단체, `세종~안동 고속철도 국가계획 반영 강력 촉구`",
+          "url": "https://www.imaeil.com/page/view/2026122409580064578",
+          "source": "매일신문",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "노화": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "저속 노화를 가능하게 해주는 NAD 스킨케어 아이템 7",
+          "url": "https://www.vogue.co.kr/2026/12/25/%EC%A0%80%EC%86%8D-%EB%85%B8%ED%99%94%EB%A5%BC-%EA%B0%80%EB%8A%A5%ED%95%98%EA%B2%8C-%ED%95%B4%EC%A3%BC%EB%8A%94-nad-%EC%8A%A4%ED%82%A8%EC%BC%80%EC%96%B4-%EC%95%84%EC%9D%B4%ED%85%9C-7/",
+          "source": "보그 코리아 (Vogue Korea)",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "수십만 원짜리 '역노화 영양제', 알고 보니 1만원대 화장품 성분과 같은 성분 [똑똑한 웰니스]",
+          "url": "https://www.fnnews.com/news/202612221434478320",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "성분으론 부족해…2027년 뷰티 시장 ‘효능 경쟁’ 본격화",
+          "url": "https://www.kukinews.com/article/view/kuk202612230031",
+          "source": "쿠키뉴스",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "석유": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "석유 최고가, 2주 더 동결…국제유가 보며 단계적 종료 수순",
+          "url": "https://www.yna.co.kr/view/AKR20261224116100003",
+          "source": "연합뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "기름값 다시 ‘동결’…최고가격제 해제시 물가 괜찮나?",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8748031",
+          "source": "KBS 뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "14차 석유 최고가격 동결…정유사 3분기 손실보전 1조78억",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=376638",
+          "source": "전기신문",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "조희대 대법원장 탄핵소추": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "'범여' 曺탄핵소추단, 헌재에 '주 2~3회 집중심리' 요청키로(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261225026051001",
+          "source": "연합뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "[사설]헌재는 대법원장 탄핵 심판 집중심리로 신속·충실하게 결론내야",
+          "url": "https://www.khan.co.kr/article/202612251609001",
+          "source": "경향신문",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "'재판관 기피' 카드 보류‥복잡해지는 셈법",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003111_37012.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "외야수": {
+      "count": 1,
+      "maxTraffic": 10000,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "[영상] 프로야구 ‘쩐의 시대’…최근 5년 ‘혜자 계약’은?",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747490",
+          "source": "KBS 뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "첫 FA 때는 미아 신세였는데…36세 외야수, 2번째 FA도 쉽지 않네, 팀 후배는 310억 초대박",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/25/ME2GKZTEGI4TAMZWMUZTIOJVG4/",
+          "source": "조선일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "'국대 유격수' NC 김주원, 10년 310억 '역대 최고액' 계약",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008907716",
+          "source": "SBS 뉴스",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "당구": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "조명우, 허정한에 막판 뒤집기 랭킹1위로 올해 마감…女3쿠션 박세정 1위 지켜",
+          "url": "https://mkbn.mk.co.kr/news/sports/12242065",
+          "source": "mkbn.mk.co.kr",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "“당구치는 스타일 바꾸며 시행착오도” ‘제천 청풍호배’로 돌아온 당구천재 김행직",
+          "url": "https://mkbn.mk.co.kr/news/sports/12241367",
+          "source": "mkbn.mk.co.kr",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "제2회 청풍호배 3쿠션 16일 개막…조명우 부자 복식·박세정 2연패 도전",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301301",
+          "source": "톱스��뉴스",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "xrp 레저": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
+          "url": "https://www.coinreaders.com/280983",
+          "source": "코인리더스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "리플·XRPL 재단, 내년 양자 내성 체계로 전환 추진",
+          "url": "https://bloomingbit.io/feed/news/127224",
+          "source": "블루밍비트",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "“양자컴퓨터 해킹 막아라”… 리플·XRP 레저 재단, 양자내성암호 도입 2027년으로 1년 앞당겨",
+          "url": "https://blockchaintoday.co.kr/news/articleView.html?idxno=67451",
+          "source": "블록체인투데이",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "이자": {
+      "count": 1,
+      "maxTraffic": 10000,
+      "firstSeen": "2026-12-25T17:43:00+09:00",
+      "lastSeen": "2026-12-25T17:43:00+09:00",
+      "news": [
+        {
+          "title": "고정형보다 비싸진 변동형 주담대, 갈아타려면 ‘재산정일·수수료’ 따져야",
+          "url": "https://biz.chosun.com/stock/finance/2026/12/25/XGAAJX7W7NCM7CSG6RMLM4QKMI/",
+          "source": "Chosunbiz",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "주담대 금리, 14년 8개월 만에 5%대 진입할까",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=01321846645682128",
+          "source": "마켓인",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "월급은 그대로인데…직장인 ‘급전창구’ 마통 금리는 8% 턱밑",
+          "url": "https://www.segye.com/newsView/20261223503585",
+          "source": "세계일보",
+          "date": "2026-12-25"
+        }
+      ]
     }
   },
   "sections": {
