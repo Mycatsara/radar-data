@@ -2,10 +2,10 @@
   "date": "2026-12-26",
   "keywords": {
     "이선민": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 100,
       "firstSeen": "2026-12-26T01:19:00+09:00",
-      "lastSeen": "2026-12-26T01:19:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
       "news": [
         {
           "title": "\"모발 이식 5일차\" 이선민, 모자 탈출→구성환도 타투 고백",
@@ -24,21 +24,33 @@
           "url": "https://www.jemin.com/news/articleView.html?idxno=855076",
           "source": "제민일보",
           "date": "2026-12-25"
+        },
+        {
+          "title": "‘나 혼자 산다’ 구성환·김신영·이선민 재회…성탄절에 펼쳐진 역대급 먹방",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=855076",
+          "source": "제민일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "\"그만 무시해, 기분 안 좋다\" 기안84, 코드쿤스트에 경고",
+          "url": "https://www.koreadaily.com/article/20261225074241729",
+          "source": "미주중앙일보",
+          "date": "2026-12-25"
         }
       ]
     },
     "대한민국": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 200,
       "firstSeen": "2026-12-26T01:19:00+09:00",
-      "lastSeen": "2026-12-26T01:19:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
       "news": []
     },
     "임혜인": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 200,
       "firstSeen": "2026-12-26T01:19:00+09:00",
-      "lastSeen": "2026-12-26T01:19:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
       "news": [
         {
           "title": "임혁필 딸 임혜인, 서울예대 수시 합격..\"재수하며 맘 고생 많았는데\"",
@@ -61,10 +73,10 @@
       ]
     },
     "천천히 강렬 하게": {
-      "count": 1,
+      "count": 2,
       "maxTraffic": 200,
       "firstSeen": "2026-12-26T01:19:00+09:00",
-      "lastSeen": "2026-12-26T01:19:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
       "news": [
         {
           "title": "시대극 싫어해도 빠지게 된다 ‘천천히 강렬하게’, “제목다운 작품”",
@@ -83,14 +95,26 @@
           "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/23/GE4TGY3DMIZWMYRUGNSTKMTEGA/",
           "source": "Chosunbiz",
           "date": "2026-12-25"
+        },
+        {
+          "title": "김국희, '천천히 강렬하게'서 제인킴→'크로스 2' 비서실장…성탄절 나란히 공개",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855226",
+          "source": "제민일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "크리스마스에만 신작 두 편... 넷플릭스 틀면 나온다는 대세 배우 김국희",
+          "url": "https://v.daum.net/v/6PFUMlvmhz",
+          "source": "Daum",
+          "date": "2026-12-25"
         }
       ]
     },
     "배준호": {
-      "count": 1,
-      "maxTraffic": 100,
+      "count": 2,
+      "maxTraffic": 200,
       "firstSeen": "2026-12-26T01:19:00+09:00",
-      "lastSeen": "2026-12-26T01:19:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
       "news": [
         {
           "title": "EPL, 5대 축구 리그 중 유일하게 크리스마스에도 쉬지 않는다?",
@@ -238,6 +262,136 @@
           "title": "국가대표 축구선수 이영재, 예비 신부 최예나 씨와 화촉 “좋은 사람과 평생 함께 할게요”",
           "url": "https://www.footballist.co.kr/news/articleView.html?idxno=218253",
           "source": "풋볼리스트",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "재난지원금": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-26T06:28:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
+      "news": [
+        {
+          "title": "일조량 부족…시설 재배 작물도 직격탄",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8747698",
+          "source": "KBS 뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "농협중앙회, 겨울철 재해 복구에 6천435억원 추가 투입(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261224108251030",
+          "source": "연합뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "이상기후 피해 경남 시금치·사과 농가, 재난지원금 받는다",
+          "url": "https://www.busan.com/view/busan/view.php?code=2026122510340179762",
+          "source": "부산일보",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "nba": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-26T06:28:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
+      "news": [
+        {
+          "title": "Victor Wembanyama plays Grinch as Spurs send Knicks below .500 in NBA Finals rematch on Christmas",
+          "url": "https://nypost.com/2026/12/25/sports/victor-wembanyama-plays-grinch-as-spurs-send-knicks-below-500/",
+          "source": "New York Post",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "The San Antonio Spurs held off New York's fourth-quarter surge",
+          "url": "https://www.nba.com/inside-the-game/blueprint/0022600010/postgame",
+          "source": "NBA.com",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Wemby Joins Exclusive NBA Club with 40-Point Game in Spurs' Christmas Win vs. Knicks",
+          "url": "https://bleacherreport.com/articles/25548937-wemby-joins-exclusive-nba-club-40-point-game-spurs-christmas-win-vs-knicks",
+          "source": "Bleacher Report",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "뉴욕 대 샌안토니오": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-26T06:28:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
+      "news": [
+        {
+          "title": "‘웸반야마 41점·4점 플레이’ 스퍼스, 닉스 93-91 제압…파이널 리매치 설욕",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855222",
+          "source": "제민일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "NBA 소셜미디어 영상 조회수 1위 ‘외계인’ 웸바냐마",
+          "url": "https://www.chosun.com/sports/sports_general/2026/12/26/B4AYDMK3FFGFTJZCGTBNNMACLU/",
+          "source": "조선일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "‘웸반야마 25점·16리바운드’ 샌안토니오, 브루클린에 94-90 역전승",
+          "url": "https://www.etoday.co.kr/news/view/2665115",
+          "source": "이투데이",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "삼성전기": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-26T06:28:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
+      "news": [
+        {
+          "title": "브로드컴, 삼성전기 반도체 유리기판에 첫 합격점 '신뢰성 인정'",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=67378",
+          "source": "디일렉",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "반도체 유리기판 기업 글라시온, ‘구멍 안 뚫는 유리기판’ 신기술 개발",
+          "url": "https://weekly.donga.com/economy/article/all/11/6512119/1",
+          "source": "주간동아",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "\"TGV 대신 TSG\"…신공정으로 유리기판 시장 노리는 스타트업",
+          "url": "https://zdnet.co.kr/view/?no=20261222121054",
+          "source": "지디넷코리아",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "리사": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-26T06:28:00+09:00",
+      "lastSeen": "2026-12-26T06:28:00+09:00",
+      "news": [
+        {
+          "title": "[선공개] “카푸치노~ 커피! 못하겠어?” 김광규, 자신감 넘치는 영어로 주문한 ‘my스타’ 리사의 커피 수발!",
+          "url": "https://programs.sbs.co.kr/enter/mygeniesecretary/clip/90105/OC485210660",
+          "source": "programs.sbs.co.kr",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "블랙핑크 리사, '집 3채' 공개…'비서진'서 밝힌 한국·미국·태국 오가는 일상",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855211",
+          "source": "제민일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "��랙핑크 리사母, 김광규 보고 환호…“이서진 눌렀다”",
+          "url": "https://www.donga.com/news/Entertainment/article/all/20261226/135268648/1",
+          "source": "동아일보",
           "date": "2026-12-25"
         }
       ]
@@ -1342,6 +1496,96 @@
         "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJeXJKZk5oX1ZLTWgtVTRDcUxxMDk4dXVTQUl3aVhrSGdOX0lLejlnMGZacVlDTjNaMF9qYkNiYlhMbWItUlpEWTlCUG9tSmFXeXU0SFRoWXU?oc=5",
         "source": "세계일보",
         "date": "2026-12-23"
+      },
+      {
+        "title": "‘정지석 트리플크라운’ 대한항공, OK저축은행 꺾고 5연승…선두 도약",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5uY295d09yNWV4S2JkYkR1dHBxYWJIYTBWQTVMQjNtak1VXzNQRGJuajdlR2dPMk44dndXMmVKVFNya0w2OTdkY2F4NUF4SXJndXQzWURzamd2VXZ3ZjFUVThEeVc1OWJlYVFGc21NRlVWOEps0gFmQVVfeXFMTzgzSElUc2NrTlVycHpsaTRCeHRsX09SY2lGNFZXT3EwbGw5WDU5SFA5TG5jLVdwVXYwdWRMdU1xc2hZbDFEMzRzcUU1dXZCYnJoNWJYcDU4OXJlOEN6YVMtV1Fsb2J3?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "22년 묵은 대기록 깨졌다! 'KBL 8년차' 워니, 통산 최다 11호 트리플더블...'S-더비' 1점 차 패배 속 새 역사 만들다",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE9NbDM1c3J1cUU4cVhYdE94d2wwNFd1Qm1QZmw5TndMb1hGbVBWZUpsRUtLUk14RnlZYjI3OVJqeUo5VFJqYnJtMkFvSGMyV3Z4Z3FUTUwwc2c1SlE2Xy1ZZnNR?oc=5",
+        "source": "미주중앙일보",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "‘50억’ 박동원 데려간 두산, ‘5년 연속 LG전 열세’ 뒤집을 수 있을까, 홍창기까지 잃은 LG 어쩌나",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxONnNva3ZNNFRTN0FhLW90RUxhYWk0c3ZFSTY4VzgwWFd2UXBvV1ZRZDFlb2Y4eXllMFJ0WU83WDVvel85LTZkWVFOUzIzaEFSTFlpQ2tCZEZqWUtVbmNIRmZNV1BBN2x2MWxnWlVidWpoX2M4Y1dJNVJmZnMxalM3VDlQTdIBlwFBVV95cUxNUWlkQUw2cDN2WFpycGFkaFBsZUh6UmdBVjVOdHRuWUNsUU1HTExjZFdNaUpOQ005bFAtb1J2U28zWWtfNHpIOFJxZnFSUmxnMjlwXzlpSmlqZWJObW5JbHE4ZzNLWnI1S3BWMnNxUDRPb19xVGw0X1VWYWdkcURHYTNWLWtzZkN4T1ZVODR0VDdiY0lYQnk4?oc=5",
+        "source": "Chosunbiz",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "[핌 포커스] 기다림 끝에 찾아온 기회…이유빈·서채현, 백업 세터의 반란",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1UWF9EQkpXWEI5cFF2RE4zckFUVUxra0ZmdXdZV2xPbU43R3ViN2puaDlGemFrY21sNDFSQS1VSmdOaTIyM0NTZ181amJMWm9KSUhhTEFrOC1RclJ0?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "◇오늘의 경기(26일)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1DNWJlUEpQa2RlaTRucmM1UFJDRThFbHo3eG85TjFMUXkzaTJIMTBIM1YtQ3BIeVhuZXd1WmozeFIyRko3amRsdUlCcWU1OXp6WFZyLW52OEIyV2vSAWBBVV95cUxNV21vRDdXRmZ0SXQyRzdWSmloWnRsUHFiaTN4dVN0Rm0ycFIwanVWcURPNS1GVDFaeXhEVnNzTjE4dVQtVUpPcXdmLVh6U21wdXhpTEZGNDc5OWx6eUdua1g?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "[포토] 호날두 통산 992호 골⋯ 알나스르 슈퍼컵 우승 견인",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE10Tlhaei0xU1Q3X1dqeHVyS0FQRFhycFRrMmR6RU1aUjZqM1RPbXJMX08xaW9wa1ltbk9sT0daVlVhU05XOEd5Q2pYYldXZzNnTmpaZDFxS3U?oc=5",
+        "source": "국민일보",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "‘승승승’ 중위권 도약 기회였는데, 범실 23개 자멸…정관장 79분 만에 셧아웃 완패, 실바 앞에 꺾인 삼각편대",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSFFZM3lZczRGX1F3VUVyRGxINm9Ld0JQRkw2LUpGSDA0MUVBek51ZDdwOG1BX0JlQkV0SlNreV9OQXN0QlNzZWN3Wm8tQTdnY0FIbUZtVENMdFZlUE5JcDRGQmtuRVlXSWNvS2Fzdnp3anAtYlJxbDY5eDMyeExTaklvUU5SVHNZOVFZ0gGfAUFVX3lxTFBMOVFUNmdWSXlsTXpXc2l3X3hMUGRxRkVGdWZSWTctbEJNdVFLODdnVzlCS0V2amxYbWpYZDhXMUZoN21PVEowTHpEOVJTckhRLWFuWHdWeWVwZElBVmpDOUxKbUVqSEFmSW8zYXZOMGNZeEpPdlpranRYSTJoY0ZPM1hiTkE2eGFWa2Y4QnZsekFLY3QwM3VlUkVKOXVWRQ?oc=5",
+        "source": "Chosunbiz",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "여자농구 삼성생명, 신한은행 잡고 공동 2위로…김아름 역전 외곽포",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1rUGxoV0J6a1lzZVRjNmtwcmNIWFhpb3IyNks0Z3hrcVZuSHkzaVJNaGtKbnFyTU1CNFBXcmRkQWlBYlhDcDY3Mk5rSXpWbUdrM1hFRXcxWVZDZw?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "'데뷔전부터 21점 10R' 에르난데스가 돌아왔다! 정관장, KT 꺾고 3연패 탈출...단독 선두 탈환",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFB6c0pRZExnVGZ5cUQ4THhpLXNacURRX3IzODNRRXpkaFkyaUFGaHE3WkhwMUxIY0xHMzFBdUkxcTdPcVVBYjlKaWhtUEtkTk5IVmZPYW1PZkhpUkZsZC1BMkFtenRPYzBlWGfSAW9BVV95cUxOLWU5ODgzR2hlem5KenItQ2dLVGVxU0JEa29kY3F4eUZXWHp6RnUxOTJpWHNuSV9WdC1DOUZGSFd4XzJqSkJXS3k1NmNwLW1ra2Z5a2p5T1dXaFhROFZqd0xwamM0YWdEWXdVTDE5NUk?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "[김기자의 V토크] 강민호를 응원한 한국전력 서재덕",
+        "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE02OG51WElJRFp2YVZkNmFxTlJLOW1wakZFR3RRNG1DeWUzSE1tVUxYMU9hdFZZQTdmaWtNZ3RtMHd6UTJDMk1OaUlxUGU3TjRmQno5U1ZaYnplWGRuOHFQRHFB?oc=5",
+        "source": "미주중앙일보",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "[게임리뷰] '칸·너구리 맞붙는다' 2026 SLL 결승전 27일 개최(12월4주차)",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QNXBIYVZqQ2FQY1ZnMkhqY1NPeG1zd3N6dkZaWjlucXJVM0ZsejVVYVo1MWJrZ3VNa2FVaUcxSUlpV2Z4RC1GdWRqMGZROVpBSkZZTENEcWwycXpZUW1mSWFYSQ?oc=5",
+        "source": "더구루",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "Lee Na-hyun sweeps all four races",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRSGNpazZzRDRpNEFDcVdJVHoyVjdwWF9JTElDNjZVSGVSbTZGRHV4cFYtTFFrUmRqMVlYV1lmX2V6cW80TXJROV9qWmg4eEwyQ1d4WkdOdHdYOXc?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "90년 만에 '크리스마스 꼴찌' 맨유…\"당장 뛸 전사 필요\"",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFB3bUM5d0JFSkJRcGYzUURIM296TnE3amd2Z3RUbGhPTlBKVGptZnVyZXJnM0JtcEZFMVhJXzVranJsX1hpQzItdVl1OGVUQjVqR3NUT0RlVmxjUQ?oc=5",
+        "source": "한국경제",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "한국인 국제적 대망신!…인플루언서, 하프코스 뛰고선 \"풀코스 2시간 39분 인증\"→거짓말 레이스 결국 철퇴+SNS 사과문 게재 \"2027년 출전 금지 징계\"",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE82MlZKWEtXYk9DZWUtbEtVTUM2X1NIdVB1Xzg4dnc5ZlVHak9CNDN4MVRSLV9pU2FKVnNvSWpyVE5FSW9qbjRTbFBidlJlbzdSaWFDcA?oc=5",
+        "source": "엑스포츠뉴스",
+        "date": "2026-12-24"
+      },
+      {
+        "title": "벼락 떨어져 6명 사망·11명 부상…X-마스 앞두고 열린 축구 경기서 참변→비 피하려 나무 아래 모였다가 사고",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNRWVGVWMzRk1NSGxxVzd1Tk4xNnFnblFnWVBuWVo5ektTZUFRbkFRbHhESTYxaUY1OGJzUElaNnlYZGpsWWlKMUtqamM0ZFJnUnY0UQ?oc=5",
+        "source": "엑스포츠뉴스",
+        "date": "2026-12-24"
       }
     ]
   }
