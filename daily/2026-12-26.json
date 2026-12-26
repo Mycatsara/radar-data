@@ -617,6 +617,247 @@
           "date": "2026-12-25"
         }
       ]
+    },
+    "수원 kt 대 부산 kcc": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "‘햄스트링 미세 파열’ 허훈, 2주간 못 나온다…이상민 감독 “허웅에게 볼 핸들러 역할도 해달라고 부탁”",
+          "url": "https://sports.khan.co.kr/article/202612261624003",
+          "source": "스포츠경향",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "[수원 토크박스] “배스로 시작해 배스로 끝난다” 상대도 안다… 문경은 감독의 고민",
+          "url": "https://www.sportsworldi.com/newsView/20261226503640",
+          "source": "스포츠월드",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "연패 탈출 시급한 KT, ���경은 감독이 강조한 건 ‘트랜지션 수비+공격 패턴 다변화’ [SS수원in]",
+          "url": "https://www.sportsseoul.com/news/read/1658831",
+          "source": "스포츠서울",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "성리": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "김용빈, 성리 꺾고 ‘트로트 천왕’ 2연패…막판 역전극",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098434",
+          "source": "전남일보|진일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "김용빈, 과반 득표로 트로트 왕좌 수성…팬투표 2연패 달성",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854870",
+          "source": "제민일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "김용빈 68.7% 대 성리 29.5%…스타덤 표심은 김용빈",
+          "url": "https://news.jkn.co.kr/post/1189907",
+          "source": "재경일보",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "미확인비행체": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "한반도 서해상에 UFO?···미군이 포착한 의문의 15초",
+          "url": "https://www.khan.co.kr/article/202612261007001",
+          "source": "경향신문",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "서해에 뜬 '별 모양' UFO…미 국방부 \"설명 못할 미스터리\"",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910507&plink=ORI&cooper=RSS",
+          "source": "news.sbs.co.kr",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "한반도 서해상 '미확인 이상현상', 美국방부 UFO 사이트에 공개",
+          "url": "https://www.yna.co.kr/view/AKR20261226002300071",
+          "source": "연합뉴스",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "필리버스터": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "이 대통령 ‘필리버스터 철회’ 요청에 국민의힘 “대법원장 탄핵 입장부터 밝혀라”",
+          "url": "https://www.khan.co.kr/article/202612261409001",
+          "source": "경향신문",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "與, 국힘에 \"학생 행진 보답한다면서 청년·민생법 처리는 막나\"",
+          "url": "https://www.yna.co.kr/view/AKR20261226028500001",
+          "source": "연합뉴스",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "정점식, 이 대통령 '필버 철회' 요청 일축‥\"염치없는 작태\"",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10003288_36911.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "스테픈 커리": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "'커리 통산 2만7000점·32점' 골든스테이트, 클리퍼스에 109-114 패배…NBA 역대 15번째 대기록 빛바랬다",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854904",
+          "source": "제민일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "‘오른쪽 팔꿈치 통증’ 스테픈 커리, 덴버와의 크리스마스 경기 출전 불투명",
+          "url": "https://www.rookie.co.kr/news/articleView.html?idxno=133204",
+          "source": "루키",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "'부상 안고 뛰었다?' 평상시와 달랐던 커리, 걱정되는 몸 상태",
+          "url": "https://jumpball.co.kr/news/newsview.php?ncode=1065561705451039&dt=m",
+          "source": "점프볼",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "소비": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "회 4점 남기고 \"환불해달라\"…사장님들 속 터지는 '거지 소비' [권용훈의 트렌드워치]",
+          "url": "https://www.hankyung.com/article/202612239164i",
+          "source": "한국경제",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "배달거지 허위 환불 사기죄 처벌은… 305회 770여만원 편취 징역 1년",
+          "url": "https://www.diarypoint.com/news/articleView.html?idxno=8680",
+          "source": "https://www.diarypoint.com/",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "[이슈] 회 네 점 남기고 환불해달라…번지는 '거지 소비'",
+          "url": "https://www.inven.co.kr/board/webzine/2097/2767907",
+          "source": "인벤",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "박충권": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "박원석 “김어준, 대학생 시위 ‘배후 조종’ 빌드업…지금 그 방송 나가면 안 돼”",
+          "url": "https://www.khan.co.kr/article/202612261136001",
+          "source": "경향신문",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "김어준 \"학총, 끼리끼리 모여 투표\"…여론조사에선 학생층 ‘탄핵 찬성’ 12% 불과",
+          "url": "https://news.jtbc.co.kr/article/NB12334826",
+          "source": "JTBC",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "[속보]주호영 “김민석 형과 김어준, ‘망언 대상’ 놓고 경합”",
+          "url": "https://www.munhwa.com/article/11641295",
+          "source": "문화일보",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "양지원": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "‘미스터트롯4’ 안산 장윤정은 곽영광…4년 만의 재도전 끝에 올하트",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855089",
+          "source": "제민일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "\"13년간 활동은 고작 몇 달\"…택배·배달로 생계 이어간 '슈퍼스타' 준우승자의 사연, 결국 눈물바다('미스터트롯4')",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/25/MZRTSYLBGVQTKOLGHAZWGMTGMY/",
+          "source": "조선일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "'슈스케' 박시환·V.O.S 김경록·용경빈 아나…'미스터트롯4' 첫방송",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01577686645682128&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "영공": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": [
+        {
+          "title": "핀란드 \"영공서 격추한 비행체, 폭발물 탑재 러 미사일인 듯\"",
+          "url": "https://imnews.imbc.com/news/2026/world/article/10003265_36925.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "[그래픽] 최근 러시아 유럽 침범 현황",
+          "url": "https://www.yna.co.kr/view/GYH20261226000100044",
+          "source": "연합뉴스",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "핀란드 공군의 미사일 요격·세르비아 공장 폭발…나토 회원국도 러 옛 우방도 안전지대 아냐",
+          "url": "https://www.asiatoday.co.kr/kn/view.php?key=20261226010010377",
+          "source": "아시아투데이",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "한화시스템": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-26T17:19:00+09:00",
+      "lastSeen": "2026-12-26T17:19:00+09:00",
+      "news": []
     }
   },
   "sections": {
