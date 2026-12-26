@@ -495,6 +495,266 @@
           "date": "2026-12-26"
         }
       ]
+    },
+    "xrp 레저": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "XRP 레저, 두 풀에 수수료 37% 집중",
+          "url": "https://www.tokenpost.kr/news/cryptocurrency/460726",
+          "source": "토큰포스트",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "[시세] 리플(XRP) 양자보안 호재…0.7568달러 지킬까",
+          "url": "https://www.coinreaders.com/280983",
+          "source": "코인리더스",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "양자방패 시험 38건 성공했지만…도지코인 지갑은 아직 그대로",
+          "url": "https://www.bonmedia.kr/news/articleView.html?idxno=9332",
+          "source": "비온미디어",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "증여": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "“남편이 이혼직전 9억 아파트 시누이에 증여했어요”",
+          "url": "https://www.munhwa.com/article/11641370",
+          "source": "문화일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "이혼 직전, 9억 아파트 시누이에 증여한 남편…\"너 놀고먹는 동안, 내가 벌었어\" [이런 法]",
+          "url": "https://www.fnnews.com/news/202612221028586830",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "[양기오 변호사 칼럼] 60%를 인정받고도 상대방보다 적게 남는다? 이혼 재산분할 ‘현금 정산’의 함정",
+          "url": "https://www.youthassembly.kr/news/1087114",
+          "source": "유스연합",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "天气": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "12 度以下的高地寒风，推婴儿车的家长都裹紧了外套|天文台|冬季季候风|香港|结冰_新浪新闻",
+          "url": "https://www.sina.cn/news/detail/5380325317285339.html",
+          "source": "新浪网",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "寒冷霜冻警告双生效 大帽山最低跌至-0.2度 市民凌晨冒寒追冰",
+          "url": "https://global.hk01.com/%E7%AA%81%E5%8F%91/60426138/%E5%AF%92%E5%86%B7%E9%9C%9C%E5%86%BB%E8%AD%A6%E5%91%8A%E5%8F%8C%E7%94%9F%E6%95%88-%E5%A4%A7%E5%B8%BD%E5%B1%B1%E6%9C%80%E4%BD%8E%E8%B7%8C%E8%87%B3-0-2%E5%BA%A6-%E5%B8%82%E6%B0%91%E5%87%8C%E6%99%A8%E5%86%92%E5%AF%92%E8%BF%BD%E5%86%B0",
+          "source": "HK01",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "阴雨寒潮“袭击”圣诞假期，汹涌人流“塞爆”深港跨境口岸",
+          "url": "https://www.hkcna.hk/cn/content/s6b2f5a75e4b08868105dbab3.html",
+          "source": "www.hkcna.hk",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "天気": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "２８日の天気（東日本）",
+          "url": "https://www.okinawatimes.co.jp/articles/-/1997776",
+          "source": "沖縄タイムス社",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "写真：冬休み子どもたちに無料で昼食提供 「ゆいまーるスマイルフェス」来年1月4日まで 沖縄",
+          "url": "https://www.okinawatimes.co.jp/articles/gallery/1997610",
+          "source": "沖縄タイムス社",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "２７日の天気（西日本）",
+          "url": "https://www.okinawatimes.co.jp/articles/-/1997342",
+          "source": "沖縄タイムス社",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "예금": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "은행권 정기예금 금리 줄인상…\"시장금리 상승 반영\"(종합)",
+          "url": "https://stock.mk.co.kr/news/view/1156658",
+          "source": "매일경제 마켓",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "카드 안 쓰고 월급 안 옮겨도… 연 4% 예금 등장",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004095",
+          "source": "IT조선",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "연 4%대 예금 내건 저축은행…고금리의 딜레마",
+          "url": "https://v.daum.net/v/1lz5nWGhCt",
+          "source": "Daum",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "김영철": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "주식·코인 “잘 안 한다”던 김영철, 6억1000만원이 24억8000만원 된 셈법",
+          "url": "https://www.segye.com/newsView/20261218509655",
+          "source": "세계일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "김영철·서장훈은 어쩌라고…다 같이 한 살 더 먹는데 52세 오나라만 어려지네",
+          "url": "https://www.mk.co.kr/news/entertain/12243367",
+          "source": "매일경제",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "오나라, 시상식 모습 어떻길래 \"얼굴 이상해졌다\" 난리..본인은 \"처묵처묵\"[Oh!쎈 이슈]",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/24/MEYGEMZUHE3TSZBWGNQTSNBVHA/",
+          "source": "Chosunbiz",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "นิวคาสเซิล พบ แมนซิตี": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "พรีเมียร์ลีก: หมุดหมาย: เฌเรมี โดกู ยิงประตูที่ 50 ในอาชีพ",
+          "url": "https://m.dongqiudi.com/th/article/100106879",
+          "source": "懂球帝",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "ถ่ายทอดสดฟุตบอล 'นิวคาสเซิ่ล พบ แมนซิตี้' ดูบอลสด พรีเมียร์ลีก อังกฤษ",
+          "url": "https://www.bangkokbiznews.com/news/sport/1266406",
+          "source": "bangkokbiznews",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "ปรีวิว-ฟันธง! เรือบุกสาลิกาบ็อกซิ่งเดย์",
+          "url": "https://www.naewna.com/n/sports/300612/",
+          "source": "แนวหน้า",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "newcastle đấu với man city": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "Kết quả bóng đá Newcastle - Man City: Chữa ngượng kịp thời (Ngoại hạng Anh)",
+          "url": "https://www.24h.com.vn/bong-da/ket-qua-bong-da-newcastle-man-city-chua-nguong-kip-thoi-ngoai-hang-anh-c48a1822489.html",
+          "source": "Tin tức 24h",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "ΖΩΝΤΑΝΑ Νιούκαστλ εναντίον Μάντσεστερ Σίτι: Η Νιούκαστλ έχει το προβάδισμα σε ισοπαλία χωρίς γκολ.",
+          "url": "https://www.vietnam.vn/el/truc-tieptruc-tiep-newcastle-vs-manchester-city-newcastle-nhinh-hon-trong-the-tran-hoa-chua-co-ban-thang",
+          "source": "Vietnam.vn",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Phong độ cực cao của tiền đạo Erling Haaland trong tháng 12",
+          "url": "https://bongda24h.vn/bong-da-anh/phong-do-cuc-cao-cua-erling-haaland-172-468125.html",
+          "source": "Bongda24h",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "인도": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "Ousted PM Sheikh Hasina vows to return to Bangladesh amid deadly protests",
+          "url": "https://www.aljazeera.com/news/2026/12/26/thousands-protest-in-bangladesh-as-ousted-pm-hasina-plans-monday-return",
+          "source": "Al Jazeera",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+          "url": "https://www.reuters.com/world/asia-pacific/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it-2026-12-26/",
+          "source": "Reuters",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "Bangladesh’s ousted leader Hasina plans to end exile in India and return home Saturday, aide says",
+          "url": "https://www.nbcnews.com/world/bangladesh/bangladeshs-ousted-leader-hasina-plans-end-exile-india-return-home-sat-rcna616421",
+          "source": "NBC News",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "배우": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-27T08:27:00+09:00",
+      "lastSeen": "2026-12-27T08:27:00+09:00",
+      "news": [
+        {
+          "title": "김무열, 편의점 아저씨 된 전직 암살요원…‘미스터 바코드’ 출연 확정 - 스타투데이",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12240917",
+          "source": "매일경제",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "넷플릭스 1위 ‘톱배우’ 출격… 2027년 방영되는 초호화 캐스팅 한국 드라마",
+          "url": "https://www.wikitree.co.kr/articles/1185721",
+          "source": "위키트리",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "암살 교육받던 막내, 잘나가는 미용사로…'미스터 바코드' 이선빈 변신",
+          "url": "https://ent.sbs.co.kr/news/article.do?article_id=E10010326582",
+          "source": "SBS연예뉴스",
+          "date": "2026-12-26"
+        }
+      ]
     }
   },
   "sections": {
@@ -1602,6 +1862,78 @@
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5jcmt6YlVIRDc1TUpIaUNBYjZUaUtaN1MxMGYtRDZwQ2JPWkJ5dzZUWWpNR1Fyc05BM0lOZnMwaGxJY2dhOGRWWTVVRUxIdUVKU01SdQ?oc=5",
         "source": "JTBC",
         "date": "2026-12-25"
+      },
+      {
+        "title": "세계 1위 꺾은 사발렌카 vs '전 세계 1위 격파' 안드레예바... 우승 상금 7억 걸린 결승 맞대결, 19세 천재 \"내 감각 믿겠다\" [인천 현장]",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBaQ0hLbzJvYUlFeGl3Qm1zeGs5cU1ybmRRbEtHWHRadEJKSEtaTVlxQTIzTWpuUUs2MUE3SjhweXFuNTY2MlJ6UV9kd3AxenRQVDhYRDA3XzVLWmNvZ3I3YkxrS0NsNXRsckHSAW9BVV95cUxQNXpjTExOY2R0OXh4bGFVaDZFOV9qYVRFRWVFaXNYQng3VkN0VmJqRkI4NHVBVVNlcEtCcld4Z2wwQV9CRjkwTnNOdDZ3V04zbnNLVkFfMW51Ml80QXNkV2RobnBaaDFiTTlLYlFXdEU?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "‘바둑 황제’ 신진서 9단, 하나은행 바둑리그 GS칼텍스 승리 견인…이번에도 인터뷰는 없었다 [쿠키 초점]",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1HeWstR1FTdmdpMTNXcWxuU05kNTJXbVA1eEc4NVhfakh2T3lIZ1RQbDdxUjJydHFReF9RbDRxNHFMQVJWTE5HWThxNm96MlZqR2ozOXFvYzVSREpZbmpuUzJjaw?oc=5",
+        "source": "쿠키뉴스",
+        "date": "2026-12-25"
+      },
+      {
+        "title": "[AI그래픽] 26일 KOVO 도로공사-IBK기은전 기록, 도로공사 리시브 효율 15% 우위",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBlVGxyZEU2N3RxdldFZHlHckt6NmdrbU9zU1U0UzhVU3BudU1Da2NvUGtaN1p6bFdFb2duTDFjVEsyLUg5ZDhFRjZTUkVDZDJWX2psSTNuSW9vT0Nm?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "여자농구 꼴찌 하나은행, 국민은행 꺾어…우리은행은 단독 4위(종합)",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBDaGg1QjAycWU3eWQtZHVjNDBZTEgyRll4WlhjQW1uRTJNb24zMVZlQmM4d3dqMTJTNy1Ia0FMRHJUZzBEcE5yQUdYMUxGaDNOMFA2UVhDWTdGdw?oc=5",
+        "source": "파이낸셜뉴스",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "유격수 몸값이 310억…내년 'FA 최대어' 박성한에겐 얼마를 줘야 할까",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5LMURiU2cyTDA2SXlxeE1Ba3hyUnUtSm9zcmlMYk1oNzEwVnNtWGZaXzBsV2dFM3dzVmhEelVWV09YSVRaQUVLaDJqWGhGSkRSRVVSZGU5VQ?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "◇오늘의 경기(27일)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EQjE1Z3RtUElyYmQtMGhrN3Y0RzRpSS1YSUpYWkcwMjhKWGQ1RUs1eVhlcTctd3VxZXViYnVIZF9lb1ZFNVpRUm1rR0poZ0VLaEo1OUItakl6T03SAWBBVV95cUxQandaNDZOZFJHTm5LYkhvRVJlY0VabE5VVnRta2pxMHhOekNfQ3ZIYmdqRXVua2ZRbHNoWjFfdWM0V3FqcG0tZndVcXA5X3lLakswQWhfQjB0Um9felZDaUk?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "[AI그래픽] 26일 WKBL BNK-우리은행전 기록, 우리은행 리바운드 16개 우위",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Mb3k2YkxLTEtFSGppLU5RaTN5NVdrUk80UkN0OHQ2dWxoR1V4WlFvR0JiZ1pDVWhiQTE0OENqaVdWcXJ3TXpkNUpEcy1DeHF6N1FldThPY3JXQQ?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "BBC 조명 받은 김민수, 3경기 연속골 폭발…레인저스 선두 질주",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE15SHNtWVkyUzVleVpncmdrMTBxdEx3a3JtQ0pSZHVzblkweVJLd2ZaTGdlZnNTWHVFcm5qamJXVGJYOC0tbDM4cTBKV3hCbmdYR2w2NjRfZ1dGQjktcDZWVExwbk5zUHc?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "하프 뛰고 풀코스 행세… 韓인플루언서, 대만 마라톤서 망신",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE82bXB0MERpS0RNSFRpRUxnOWhhVFloai1Da0xhNjhQWFNEclVHT2FWU1V0ZDd4bzBOeV9IWUFVemFxdTZoQl95SGQxcmdDMXN6WGc?oc=5",
+        "source": "매일경제 마켓",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "도대체 얼마나 더 잘하려고… 22세 웸반야마, 성탄절 3경기 만에 전설과 어깨 나란히",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9hUmt4U3oyY2dKLVFxOEFSOG4tZllyYVMwN1pXU1ppakVlSnNINVhROTUwMHM5N2w2eFBDZHBib3lXakV2MjVIZVlUUkpRd2Nv?oc=5",
+        "source": "문화일보",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "케인→손흥민→존슨→히샬리송 너마저! 토트넘, '기막힌 징크스' 화제...\"4시즌 연속 팀 내 최다 득점자 매각했다\"",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE90N3BsR1M1UDYtTXBOdWRDVmIzRFA5b3NIRDlKNVhxdkYySUJMdFM3b0stRGhVNGlEOXlmY0VBMVJzOFM3UnhEQWxkWHE2NURRX2N6anpCZjNPSFMwU2lZb0dpbTFiRWs2b0HSAW9BVV95cUxOVDZBYU01clRYZmxmczFNSWF2ZE9XSWk4Qk1hVzdES0draWlUSEsyNTdWTXF4ZnI0bTNfb2hxYWdCVGx3aXlTRk1Vd2hSakJFV1AyX0V6YVFOcGlQYXZfbFZmaE9ZeThDd1BsRDF0ZXM?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "[오피셜]최악의 '공식발표' 나왔다! 맨체스터 유나이티드 리산드로 마르티네스→마타이스 더 리흐트, 결국 부상으로 노팅엄전 OUT",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOX0k4OW9qeXVScXBmeFF5bnpQV1ZiQnZmbFRrNlB3ajRBR3NsZFQwb3lnQUZVNjlzLXUyX0czT2tJcUdhVnJseEpaRV8zY1FsN1NGWmo0ZHBsTGg3ZTh6ZnF6UU9hRldIY3ItNVZ6TWs4cDl6LVNoZE5iQVhaa0FUVEZTZlNYSlUyeGg4?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-26"
       }
     ]
   }
