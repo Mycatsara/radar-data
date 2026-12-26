@@ -395,6 +395,228 @@
           "date": "2026-12-25"
         }
       ]
+    },
+    "용인서울고속도로": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": [
+        {
+          "title": "수원 도심 '동맥경화' 뚫을 '오산~용인 민자고속도로' 본격화",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=03007766645681472&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "용인~광주 고속화도로·오산~용인 고속도로 민투심 통과…제2용서 고속도로 조기 착공 필요성 커져",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340156",
+          "source": "인천일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "수원 도심 8.3㎞ 터널로 잇는다…오산~용인 고속도로 민자심의 통과",
+          "url": "https://www.newstown.co.kr/news/articleView.html?idxno=726759",
+          "source": "뉴스타운",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "제주도 날씨": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": [
+        {
+          "title": "서울 체감 영하 21도 최강 한파‥서해안 폭설",
+          "url": "https://imnews.imbc.com/replay/2026/nwtoday/article/10003252_37012.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "영하 16도 강추위, 내일까지 전국 덮친다",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/26/WH5YQ5UNRBGKHPL67JNC6V73QE/",
+          "source": "조선일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "충남·세종·충남 한파주의보…서해안 2∼7㎝ 눈",
+          "url": "https://www.yna.co.kr/view/AKR20261226006600063",
+          "source": "연합뉴스",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "정철원": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": [
+        {
+          "title": "300억은 아니지만, 55억도 우리에겐 그만큼 큰 돈이다...그래서, 탈꼴찌 가능할까",
+          "url": "https://www.chosun.com/sports/baseball/2026/12/25/GM2WCYTGMM3DKN3FGYYTAY3EMI/",
+          "source": "조선일보",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "포기하지 않으면 기회 잡는다…김호령·홍창기·최지훈 대졸 FA 대박 사례",
+          "url": "https://sports.donga.com/sports/article/all/20261224/135264068/1",
+          "source": "스포츠동아",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "[무등의 아침] “키움으로 떠난 김호령…KIA의 새 중견수는 박재현?”",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8745197",
+          "source": "KBS 뉴스",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "김포시": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": []
+    },
+    "음악회": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": [
+        {
+          "title": "베토벤으로 채우는 1년…울산시향의 2027년 공연[울산톡톡]",
+          "url": "https://www.sedaily.com/article/20130555",
+          "source": "서울경제",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "왈츠부터 국악까지…골라 즐기는 신년음악회",
+          "url": "https://www.hankyung.com/article/202612249873i",
+          "source": "한국경제",
+          "date": "2026-12-26"
+        },
+        {
+          "title": "“포옹하라, 만인이여”…세밑에 울려 ��지는 ‘환희의 송가’",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8746641",
+          "source": "KBS 뉴스",
+          "date": "2026-12-26"
+        }
+      ]
+    },
+    "야구": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": [
+        {
+          "title": "\"미국서 야구 다시 배웠다… 이대로 끝내고 싶지 않아\"",
+          "url": "https://www.chosun.com/sports/world-baseball/2026/12/26/LYU4QFCKL5HUTAPSVCBRW5MCDU/",
+          "source": "조선일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "'김혜성 경쟁자 왔다' 다저스, 토로 마이너 계약…빅리그 오르면 120만달러",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854810",
+          "source": "제민일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "‘전체 2순위 출신’ 외야수 커스타드, 다저스와 마이너 계약",
+          "url": "https://www.mk.co.kr/news/sports/12242129",
+          "source": "매일경제",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "대한민국 축구 국가대표팀": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": [
+        {
+          "title": "'대한민국 캡틴' 손흥민 새삼 대단하다...월드컵 우승하고 대표팀 은퇴한 요렌테 \"A매치 휴식기가 정말 큰 도움...예전에는 훈련할 시간도 없었다\"",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701428",
+          "source": "인터풋볼",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "\"아틀레티코서 450경기 뛰고 은퇴하고 싶다\" 이강인 동료 깜짝 고백…계약 만료 6개월 앞둔 베테랑 미친 충성심",
+          "url": "https://www.fourfourtwo.co.kr/news/articleView.html?idxno=102636",
+          "source": "포포투",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "FC온라인, 서비스 종료 우려에 운영진까지 나섰으나... 차가운 시선은 계속",
+          "url": "https://www.ggilbo.com/news/articleView.html?idxno=1200731",
+          "source": "금강일보",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "대전광역시": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": []
+    },
+    "인공지능": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": [
+        {
+          "title": "키스하고 질투하고 코딩하고…오픈AI 에이전트들 기이한 결혼식",
+          "url": "https://www.yna.co.kr/view/AKR20261225063000009",
+          "source": "연합뉴스",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "족쇄 풀린 AI, 다음날 자기들끼리 집단 결혼식에 키스까지",
+          "url": "https://www.donga.com/news/Inter/article/all/20261225/135266729/1",
+          "source": "동아일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "AI 에이전트끼리 결혼도, 해킹도 하는 시대…AI가 문제냐, 인간이 문제냐",
+          "url": "https://www.khan.co.kr/article/202612251603001",
+          "source": "경향신문",
+          "date": "2026-12-25"
+        }
+      ]
+    },
+    "신동엽": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-26T10:35:00+09:00",
+      "lastSeen": "2026-12-26T10:35:00+09:00",
+      "news": [
+        {
+          "title": "전현무·신동엽·김숙·김영희 대상 경쟁…‘2026 KBS 연예대상’ 오늘 개최 [돌파구]",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12243120",
+          "source": "매일경제",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "관록의 김종민·전현무vs패기의 박서진..KBS 연예대상, 오늘(26일) 진검승부 [Oh!쎈 이슈]",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/26/GI4DKZLFGRRTSZRVGVTGENZZGI/",
+          "source": "조선일보",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "이찬원, KBS 연예대상 초청장 공개…40주년 시상식 참석 예고",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=854944",
+          "source": "제민일보",
+          "date": "2026-12-25"
+        }
+      ]
     }
   },
   "sections": {
@@ -1586,6 +1808,24 @@
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBNRWVGVWMzRk1NSGxxVzd1Tk4xNnFnblFnWVBuWVo5ektTZUFRbkFRbHhESTYxaUY1OGJzUElaNnlYZGpsWWlKMUtqamM0ZFJnUnY0UQ?oc=5",
         "source": "엑스포츠뉴스",
         "date": "2026-12-24"
+      },
+      {
+        "title": "웸반야마 41점·13리바운드…샌안토니오, 뉴욕에 93-91 승리",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zZlVicE1zMURYc19tZ2ZJX3hnc3JXbDB6TmVhVmFHWU9lRGtFaUgtMVdsOVoweTE3dV9tazdmRVVoNHZfLUdDX01XV253d3lsOE9oOUROdTFwSmtSMkNSNmhJR3Nlc0E?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "사우디에 알카라스·조코비치 있다면 한국엔 사발렌카·시비옹테크... 외신도 주목한 더 식스 \"여자판 식스 킹스 슬램\" [인천 현장]",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE4xNk5faFpualFsbG8zUWNKSGhUbV9jemxZbXBMTGVqVS0tc0pMQ096N3BtdEdjbng0U2hrS2tVTlZmU0xyU0JCeTVLWEZKM2Utb3RhbEljN21oZWlsaU9xM3d3ODVDb2wteGfSAW9BVV95cUxNOTNQUDJVRHNod2tGa1hHMHpUMktnZW1HbTJsVGRHS1RPUnBSWXVsd3pXVkRGenJZNmRmWmQtWlpPWDNWamV6dGJtZUlGMG5oOXVSa2g2empJb05BTk5yXy1hdnlyM3JHX3I5NXhxOUk?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "창원 입성한 LG 올루조비, 첫 경기 어땠나[스한 이슈人]",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBia2tjU1U5QmZzVm55cWpMamY0dFhqMmdjZ1NKeUxVbGRya2NFNWEzODBpVkwyZGhxdFc1enFIbHlHNE5IU2VYeUM0SEx1MDk2MVZibUVOSnBUWmRUbUJZOFhQZm9OZzB4WnBn0gFvQVVfeXFMT3NWaVlVQjZvalZOdF91dGNWVTVqanA2R1NxdnZmX2ZRa2dHN2R1WTdPSEdaWFA5TkVvN09zYk05eWhhX0JJQ2JRbXJfMmFrVE1uOXBWenhBelZkdHV2dFI5ZGlFazh2bm9ha0pFYm1N?oc=5",
+        "source": "한국아이닷컴",
+        "date": "2026-12-25"
       }
     ]
   }
