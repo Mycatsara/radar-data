@@ -996,6 +996,247 @@
           "date": "2026-12-27"
         }
       ]
+    },
+    "숲": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "최영우 SOOP 대표 \"내년 스트리머 콘텐츠 지원금 50억원으로\"",
+          "url": "https://www.yna.co.kr/view/AKR20261226048600017",
+          "source": "연합뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "[사진]감스트, 여자친구 기래민과 함께",
+          "url": "https://biz.chosun.com/entertainment/entertainment_photo/2026/12/26/HA2DGMLFHA4WMNRXGRTDQYTBMQ/",
+          "source": "Chosunbiz",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "SOOP, AI가 스트리머 방송 분석하고 기획까지…플랫폼 전면 개편",
+          "url": "https://zdnet.co.kr/view/?no=20261227095126",
+          "source": "지디넷코리아",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "sll": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": []
+    },
+    "역주행": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "4세 손녀 태우고 음주운전…역주행하다 SUV 들이받은 60대 남성",
+          "url": "https://www.donga.com/news/Society/article/all/20261227/135269941/2",
+          "source": "동아일보",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "고창 30㎝ 폭설 속 만취 역주행…미성년 손녀 등 3명 다쳐",
+          "url": "https://www.yna.co.kr/view/AKR20261226051800055",
+          "source": "연합뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "���린 아이 태우고…음주운전한 엄마·할아버지",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261227132003nwh",
+          "source": "연합뉴스TV",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "제설": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "전북 고창 40cm 넘는 폭설…‘차량 고립·눈길 사고’ 잇따라",
+          "url": "https://news.kbs.co.kr/news/pc/view/view.do?ncd=8749026",
+          "source": "KBS 뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "고창 46㎝ 폭설…호남·제주서 고립·교통사고 속출",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH202612271812101KQ",
+          "source": "연합뉴스TV",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "전남지역 대설·강풍 피해 50여 건‥6명 부상",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003387_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "종이팩": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "“종이팩, 헹군 뒤 말리지 않고 펼쳐 버리세요”…새해 분리배출 의무화",
+          "url": "https://www.khan.co.kr/article/202612271220001",
+          "source": "경향신문",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "“분리수거 어디까지 퉁치나요”…우유팩 분리수거 새해부터 의무화",
+          "url": "https://www.mk.co.kr/news/society/12243562",
+          "source": "매일경제",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "내년부터 아파트 종이팩 분리배출제 시행…재활용률↑",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=376656",
+          "source": "전기신문",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "독재": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "‘폭풍 엑스’ 이 대통령 “권한은 강제할 수 있는 힘”…온데간데 없이 사라진 소통·협치·통합",
+          "url": "https://www.khan.co.kr/article/202612271717001",
+          "source": "경향신문",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "李 \"권한은 강제할 수 있는 힘\" 파장 野 \"독재 선언이냐\"",
+          "url": "https://www.chosun.com/politics/assembly/2026/12/27/KUJMN2R5ZFAZRBK3HYFTED6WOU/",
+          "source": "조선일보",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "김진태의 '한국은행 춘천 이전' 공약 두고 강원 여야 공방(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261227045800062",
+          "source": "연합뉴스",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "이대호": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "런닝맨 : [선공개] 류현진, 괴력으로 지석진 ‘마지막 풍선’ 빼앗으며 복수 성공",
+          "url": "https://programs.sbs.co.kr/enter/runningman/clip/52880/OC485231680",
+          "source": "programs.sbs.co.kr",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "류현진·이대호, ‘런닝맨’서 예능 맞대결…야구 전설들의 유쾌한 귀환",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=855471",
+          "source": "제민일보",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "류현진 이어 이대호도 상식 박살 “고조선 언젠데요?” (런닝맨)",
+          "url": "https://sports.donga.com/ent/article/all/20261227/135270229/1",
+          "source": "스포츠동아",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "노무라 증권": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "[단독] ‘긍정왕’ 노무라의 변심?…“새해 반도체 랠리는 어렵다”",
+          "url": "https://www.mk.co.kr/news/stock/12243534",
+          "source": "매일경제",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "한국 밸류업, 日과 닮았다? 조목조목 반박한 도쿄증권거래소",
+          "url": "https://stock.mk.co.kr/news/view/1223927",
+          "source": "매일경제 마켓",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "“국장 투자만 하라는 것 아냐”…개미 해외투자도 존중하는 日 정부",
+          "url": "https://stock.mk.co.kr/news/view/1223926",
+          "source": "매일경제 ���켓",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "완주군": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "완주군 농촌 빈집 정비 성과 거둬",
+          "url": "https://www.jjn.co.kr/news/articleView.html?idxno=1061082",
+          "source": "전북중앙",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "빈집 철거해 주차장·주택으로",
+          "url": "https://www.wj1news.com/news/article.html?no=18348",
+          "source": "완주신문",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "용인 처인구 마평동 빈집 터, 시민 무료 주차장으로",
+          "url": "https://www.wide-news.kr/14669",
+          "source": "광역행정신문",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "윤태화": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-27T18:55:00+09:00",
+      "lastSeen": "2026-12-27T18:55:00+09:00",
+      "news": [
+        {
+          "title": "윤태화, KBS 전국노래자랑 결선서 김용임과 듀엣…댄스 도전까지 빛났다",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000098974",
+          "source": "전남일보|진일보",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "‘전국노래자랑’ 연말결선 방송 시작…영탁·이찬원 등 9팀 출연",
+          "url": "https://www.jejutwn.com/news/article.html?no=465981",
+          "source": "제주교통복지신문",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "이찬원, '전국노래자랑' 연말결선서 축하 무대…박서진·강문경과 트리오",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3793740",
+          "source": "국제뉴스",
+          "date": "2026-12-27"
+        }
+      ]
     }
   },
   "sections": {
