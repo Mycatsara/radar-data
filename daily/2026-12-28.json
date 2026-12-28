@@ -501,6 +501,266 @@
           "date": "2026-12-27"
         }
       ]
+    },
+    "뉴데일리": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "\"현실판 K드라마\" 美·中 달군 탄핵 규탄 학생총회",
+          "url": "https://www.chosun.com/national/national_general/2026/12/28/6VSMCHC56JED3DM4A4ULBN5L7I/",
+          "source": "조선일보",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "'과잠' 이어 '교복' 행진‥대학총회 줄이어",
+          "url": "https://imnews.imbc.com/replay/2026/nw930/article/10003538_36996.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-28"
+        },
+        {
+          "title": "내란 때와 달리 국회와 대립하는 광장의 대학생들…투쟁 동력 어디로?",
+          "url": "https://www.khan.co.kr/article/202612280600111",
+          "source": "경향신문",
+          "date": "2026-12-28"
+        }
+      ]
+    },
+    "장례": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "3일장 치르는데 1700만원… 유족들은 장례 영수증에 한숨",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/28/FWYONVQ2MNBB5JXUXCNBQIKLVA/",
+          "source": "조선일보",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "[장례식장의 경영학 1] 사망자 늘어도 장례식장 경영환경은 제각각",
+          "url": "http://www.sjnews.co.kr/news/articleView.html?idxno=76097",
+          "source": "상조장례뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "2026년 올해 상조·장례업계에 울린 가장 큰 경고음",
+          "url": "https://www.sjtv.co.kr/m/view.php?idx=1769",
+          "source": "장례인뉴스",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "구제역": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "청주·충주 농장 5곳서 구제역 추가 발생…가축 151마리 처분",
+          "url": "https://www.ccdn.co.kr/news/articleView.html?idxno=1120071",
+          "source": "충청매일",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "충북도, 구제역 추가 확산 차단 총력…긴급백신·이동 제한",
+          "url": "https://www.newspim.com/news/view/20261228000210",
+          "source": "뉴스핌",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "[속보] 성탄절 구제역 5건 무더기 확진…청주 돼지 1곳·충주 염소 4곳",
+          "url": "https://www.pigpeople.net/news/article.html?no=20588",
+          "source": "돼지와사람",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "관광객": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "외국인 관광객 누적 2115만 명…비수도권 입국 전년비 28.5% ↑",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978729&pWise=main&pWiseMain=A2",
+          "source": "대한민국 정책브리핑",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "'한국여행중 화재사고' 호주청년 중태…관광객 재난통계는 전무",
+          "url": "https://www.yna.co.kr/view/AKR20261225040800004",
+          "source": "연합뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "‘올다무편’ 찍고 태권도장으로…K일상에 지갑 연다",
+          "url": "https://www.sedaily.com/article/20131354",
+          "source": "서울경제",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "투자": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "AI 부채 늘면서 보험 비용도 사상 최고치로 급등",
+          "url": "https://www.yna.co.kr/view/AKR20261228020100009",
+          "source": "연합뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "[AI 고속도로] 빚으로 짓는 AI 데이터센터…빅테크 투자에 '경고등'",
+          "url": "https://zdnet.co.kr/view/?no=20261228082928",
+          "source": "지디넷코리아",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "AI 빚잔치에 커지는 부도 공포…빅테크 CDS 프리미엄 사상 최고",
+          "url": "https://www.hankyung.com/article/202612284470i",
+          "source": "한국경제",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "삼성증권": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "삼성증권, 홈페이지 28일부터 내년 1월 3일 운영 중단",
+          "url": "https://www.financialpost.co.kr/news/articleView.html?idxno=308995",
+          "source": "파이낸셜포스트",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "불장 끝난 삼성증권, 이젠 성장보다 배당주로 주목[종목e슈]",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01095526645682456&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "연말 치킨값 벌어볼까…배당 막차 노릴 투자처는",
+          "url": "https://www.dailian.co.kr/news/view/1731580/%EC%97%B0%EB%A7%90-%EC%B9%98%ED%82%A8%EA%B0%92-%EB%B2%8C%EC%96%B4%EB%B3%BC%EA%B9%8C%EB%B0%B0%EB%8B%B9-%EB%A7%89%EC%B0%A8-%EB%85%B8%EB%A6%B4-2026",
+          "source": "데일리안",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "갑질": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "\"회사 허락 없이 집 나가지 마\"…괴롭힘 신고에 돌아온 공문",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008910200",
+          "source": "SBS 뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "DL이앤씨 '아킬레스건' 된 플랜트사업…대표가 직접 챙긴다",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451338",
+          "source": "연합인포맥스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "'갑질' 이해욱 DL 회장, 이사회서 사과‥노조, 경찰 고소 예정",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003140_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "유학생": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "베트남 유학생 7명 가르쳤는데…속 타는 지방대의 현실",
+          "url": "https://www.hankyung.com/article/2026122741691",
+          "source": "한국경제",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "이틀 걸릴 일을 반나절에…베트남 유학생 인턴의 힘",
+          "url": "https://www.gbnews.kr/news/articleView.html?idxno=89119",
+          "source": "글로벌 비즈 뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "국적 다르지만 영락없는 ‘부산 사람’…지역에 뿌리내린 그들 [유학생 36만, 그들의 ‘코리안 드림’]",
+          "url": "https://biz.heraldcorp.com/article/10978441",
+          "source": "헤럴드경제",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "대구날씨": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "대구·경북 출근길 눈…곳곳 '거북이 운행'에 시민들 불편",
+          "url": "https://www.yna.co.kr/view/AKR20261228026100053",
+          "source": "연합뉴스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "미끄러울라, 골목 눈 치우는 주민",
+          "url": "https://mobile.newsis.com/photo_view.html?pict_id=NISI20261228_0021580802&pID=1&cID=&sID=1&type=photoMain&idx=3",
+          "source": "뉴시스",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "소복이 쌓인 눈",
+          "url": "https://www.news1.kr/photos/8283119",
+          "source": "뉴스1",
+          "date": "2026-12-27"
+        }
+      ]
+    },
+    "권상우": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-28T10:30:00+09:00",
+      "lastSeen": "2026-12-28T10:30:00+09:00",
+      "news": [
+        {
+          "title": "권상우, 430억 성수동 건물 유기견 위해 무료로 내줬다",
+          "url": "https://www.donga.com/news/Culture/article/all/20261228/135273553/1",
+          "source": "동아일보",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "권상우, 아내 손태영 부탁에…430억 성수동 건물 공짜로 빌려줬다",
+          "url": "https://www.mk.co.kr/news/society/12243881",
+          "source": "매일경제",
+          "date": "2026-12-27"
+        },
+        {
+          "title": "권상우, 430억 성수동 건물 직접 공개..\"80억 세차장→팝업 빌딩 탈바꿈\" [핫피플]",
+          "url": "https://biz.chosun.com/entertainment/enter_general/2026/12/27/GU2DEYLEGJQWIMBWGJTGIZJSGA/",
+          "source": "Chosunbiz",
+          "date": "2026-12-27"
+        }
+      ]
     }
   },
   "sections": {
@@ -1649,6 +1909,66 @@
         "title": "마라톤 하프 뛰고 \"풀코스\" 자랑… 대만서 ��라 망신시킨 한국인",
         "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZnVaOUJRcnJFM0F3NUd1cnZxdU5KMHZ2emVyeW5YWEFZY0dLNDdaMUhWVS1YVmIweDFFSWhDam82RWstMTRjVkRpaEFBMERyV1R1X2daM3BsZGZtSk5COXJjT2ZyZVdabW0zY1hURzdMUFRLa1l6Y05YcWR4LVU2YWZ0aWdFdjloRy0zc1ZpM293aDM4MmdhUEJvM0RLZw?oc=5",
         "source": "조선일보",
+        "date": "2026-12-26"
+      },
+      {
+        "title": "양의지보다 3살이나 어리다, 팔팔한(?) 박동원의 가세...두산 포수 운영, 뭐가 최선일까",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNc2dRZ1NPMGtRRTd1MUp1aXk1R1R0NDRhX2prWnY4c2FsNlpwQmtPQ1NPdy1rQ2VXbmxHbHRhRVJ0U2dLX2ZhdDJvTVdrQkp4OUt0dHNkMlRPZEdzRDEyd3FRWGdua2xYX3k0cHdNZWJwM1ZxWXFBVzZ6bGs3U211dWp6aw?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "‘제2의 샤라포바’ 19살 안드레예바, 사발렌카 꺾고 슈퍼매치 우승!",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1FSUdOV2FTY2tsMVI3empuT01ZcFNGZWVxVGJlNlJybmhEY3VTd003eXJ3cmk0cWh4dHdXWjd4VHVsR2UyNWZ6VHlrU3BSb2U5MTgxT0lOR0lPWEVIcDZKMW5NckE5dw?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "스코틀랜드 뒤흔든 김민수, 손흥민-이강인 잇는 20살 특급",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1SeG9DS1FKS0pDZlRqdEtNQUlXQ054U3VuRVZxdmw3M3dpWUJub0daU2NPV28zbGpsMGR2ck9aYVphazlsUi1SYzM5amJ0bkN3b0RIaHE1OUhqc0U?oc=5",
+        "source": "경기일보",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "‘장녀 폭행 혐의 체포→감독 사퇴’ 7개월 만에 입 열었���…요미우리 복귀 앞둔 아베 전 감독, “나를 못마땅하게 여기는 분들도 많겠지만”",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE0xcG5nZjJjbFFpZF95cWE3cXA0dndYZVJLVDRqSEN1TkZTRzl5eEVWdzhrWGY4MkwxVEE2OEx3bGpHVE1FMFlnT2ZYOFh1bVdFQ0JwdWpjUjdIX0JrbURPdzdtd2pld2R1clHSAW9BVV95cUxOOUhsYjdFckZ0b0JYVmF2S0YwRXgyWE5ia1MwS2VmLXNZVHJLQkRHRkZmQ2tESXN1UDZMYUVVRUpXNWZ5YnNMVGtISXhQTHBHQWNUX3pYc3ZoMWo3RE1EaTlibGZOTG9RV2VxbFVmUHM?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "페드루, 선발 복귀전서 해트트릭…첼시, 코번트리 3-1 제압",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB6VzYxQlNoeVhBNm1CRkUzNzVJczBkSm9OVnNfTU9VTWNZVGVaRG5TaHpzbnppcWJXdlVIUmtmRXE3THo0TTU2bk1nODhtd0VqNkIzWndONm94WlHSAWBBVV95cUxOOWdQblBORm11TTV4enRvaXhubFE0eWlBWFRMbXplaDRxcnlyOWJxemhOZkhRVTBFWGs1bWJnRzh3V3lldGNlUkdmRmJNNGx6YXR4WEQ1TkltekZiUjJoY0U?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "맨유, 노팅엄 상대로 시즌 첫 무실점 승리…강등권 ’탈출’",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1IZVRGd0NhY3VJTEY0VGdjVG9SaGtCb29YXzFOMnV0S0F5eFBybFBvWWR3SFNuRVZwdGhKeWZSQ1FmQndCTDVGblNJb0hTa21ienNaMHp3SktncHI2RVhNekZjUG9ERWc?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "뉴스UP 12월 28일 07:50 ~ 09:20",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE0tT2hnbWhLZnUwTS1SeVdVZTQ5ell2MXo1Zko1LVZ1S3ZyMGczZWtKOUJtMVFzTlZhckZIVFpHTW5wcHJpYjBoWlhoRDMtUFdZWUJMQnRrNDhodHZxV2pZbWRDRkRWZw?oc=5",
+        "source": "YTN",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "현대모비스 베즐리, 26.5m 프로농구 최장거리 버저비터 쐈���!",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFAzU1NDdmdxQjNNcHRsb2FCaTd0UFJORElVY29oS3hSOXMzMThzTkRaS0ZONXBlTUJtTF9Zc1pXb200WEFCaTJHWXBpYlZ5WTVJdG5QWkdOTmpFME5lTnd4Qms1UDhFYkVpNFE?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "'이주영 19점' 가스공사, 단독 3위…현대모비스 베즐리는 역대 최장거리 버저비터",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5yRU5WMUIxdVRDSXRhZjRyM0RqSmlJRmRWUFVwR19KQjMtMWRUUS04QW9HYUdyd1JOc3lCN2xoMGltSU9iSGs2cTlnbXBUdWxNVlVHNzF2OTNfd25Bald2T3ZZWEp3aUhDeGc?oc=5",
+        "source": "SBS 뉴스",
+        "date": "2026-12-27"
+      },
+      {
+        "title": "[AI그래픽] 26일 WKBL BNK-우리은행전 기록, 우리은행 리바운드 16개 우위",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9Mb3k2YkxLTEtFSGppLU5RaTN5NVdrUk80UkN0OHQ2dWxoR1V4WlFvR0JiZ1pDVWhiQTE0OENqaVdWcXJ3TXpkNUpEcy1DeHF6N1FldThPY3JXQQ?oc=5",
+        "source": "뉴스핌",
         "date": "2026-12-26"
       }
     ]
