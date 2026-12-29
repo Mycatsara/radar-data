@@ -520,6 +520,266 @@
           "date": "2026-12-29"
         }
       ]
+    },
+    "북대서양 조약 기구": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "러 외무 \"나토 추가 확장 중단·동유럽 전력 축소 요구 여전히 유효\"",
+          "url": "https://www.news1.kr/world/europe/6402098",
+          "source": "뉴스1",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "라브로프 외무장관, 러시아의 서방 접근 전망에 대해 언급",
+          "url": "https://ko.laodong.vn/the-gioi/ngoai-truong-lavrov-noi-ve-trien-vong-nga-xich-lai-gan-phuong-tay-1823723.ldo",
+          "source": "Laodong.vn",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[세계현안] 우리는 NATO와의 군사적 충돌이 아니라 갈등의 종결을 향해 나아가고 있다",
+          "url": "https://www.tongiltimes.com/news/articleView.html?idxno=4425",
+          "source": "통일시대",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "장봉도": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "인천 장봉도∼모도 연도교 건설사업, 예비타당성조사 통과",
+          "url": "https://www.yna.co.kr/view/AKR20261229081600065",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "인천 장봉~모도 연도교 예타 통과…옹진군 북도면, 영종도와 이어진다",
+          "url": "https://www.kyeongin.com/article/1777873",
+          "source": "경인일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "인천 장봉~모도 연도교 예타 분과위 통과…민주당 인천시당, 섬 주민 이동권 보장” 환영",
+          "url": "https://www.kyeonggi.com/article/20261229580077",
+          "source": "경기일보",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "마이클 버리": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "\"AI 거품 이미 터졌다, 하지만…\" 마이클 버리의 경고",
+          "url": "https://www.hankyung.com/article/202612297809i",
+          "source": "한국경제",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "엔비디아 던지고 이것 샀다…'빅쇼트' 마이클 버리 승부수",
+          "url": "https://www.mt.co.kr/world/2026/12/28/2026122815034928170",
+          "source": "머니투데이",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "또 돈 냄새 맡았나…'빅쇼트' 주인공이 작정하고 사들이는 종목",
+          "url": "https://view.asiae.co.kr/article/2026122418305820202",
+          "source": "아시아경제",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "탄핵": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "[속보] 헌재 \"대법관 격려금, 대법원장의 사실상 관여 여부가 쟁점\"",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10003947_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "헌재, 국회엔 “소추사유 보완”…曺측엔 “李 신속심리 소명”",
+          "url": "http://www.ekn.kr/web/view.php?key=20261229028419351",
+          "source": "에너지경제신문",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "조희대 탄핵심판 법정공방 시작…양측 첫 대면",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261229160356xjr",
+          "source": "연합뉴스TV",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "대한민��� 청와대": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "장차관급 인사 임명장 수여식",
+          "url": "https://www.president.go.kr/photos/president/8je9LYMn",
+          "source": "대한민국 청와대",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "김혜경 여사, 서울대학교어린이병원 크리스마스 희망나눔 행사 - 사진 | 멀티미디어",
+          "url": "https://www.korea.kr/multi/policyPhotoView.do?bbsKey=74996&pageIndex=1",
+          "source": "대한민국 정책브리핑",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "서울대어린이병원, 크리스마스이브 환아 위한 '우리들의 메리 크리스마스' 행사 성료",
+          "url": "https://www.lawissue.co.kr/view.php?ud=202612282015191500f34b3b3f63_12",
+          "source": "로이슈",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "김민수": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "'15경기 무득점→5경기 4골' 김민수, 레인저스서 \"아직 배가 고프다\"",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856083",
+          "source": "제민일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "'거액의 이적료 합류' 韓 축구 '차세대 에이스' 김민수 초대박 각오! \"더 많은 골 넣고 싶다는 갈증…축구에만 집중\"",
+          "url": "https://www.chosun.com/sports/world-football/2026/12/29/GIZGCNJSMNRDIODCMIZDSYTCGQ/",
+          "source": "조선일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "5경기 4골 폭발‥'스코틀랜드는 좁다'",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10003445_37004.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "은행": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "신한은행, 퇴직연금·자산관리 독립 조직 신설…미래 성장사업 강화",
+          "url": "https://marketin.edaily.co.kr/News/ReadE?newsId=04798646645683440",
+          "source": "마켓인",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "신한은행, 고객 조직 세분화로 전문성 강화…정보보호 역할 확대",
+          "url": "https://www.donga.com/news/Economy/article/all/20261229/135286833/1",
+          "source": "동아일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "신한금융, 다시 ‘1등 금융지주’ 노린다",
+          "url": "https://www.straightnews.co.kr/news/articleView.html?idxno=318675",
+          "source": "스트레이트뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "코스피": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "배당락일임에도 선방…코스피 1.93%, 코스닥 3.27% 상승(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261229134051008",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "미 쿠바 공습, 시장 충격은 제한적…장기화 여부 주목",
+          "url": "https://stock.mk.co.kr/news/view/1225135",
+          "source": "매일경제 마켓",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[속보]美, 쿠바 공습에 뉴욕증시 일제 하락…나스닥 0.4%↓",
+          "url": "https://www.munhwa.com/article/11641808",
+          "source": "문화일보",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "국민건강보험공단": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "건보공단 직급 부풀려... 8년간 5192억 빼먹었다",
+          "url": "https://www.chosun.com/national/welfare-medical/2026/12/29/3UY4GUSLY5F3LBWMK6FHLYEHPY/",
+          "source": "조선일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "\"건보공단, 5·6급을 4급으로 계산해 인건비 5천192억 과다집행\"",
+          "url": "https://www.yna.co.kr/view/AKR20261229077800001",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "“내 건보료로 월급 올렸나”…5·6급을 4급으로 계산해 인건비 5192억 더 쓴 건보공단",
+          "url": "https://www.mk.co.kr/news/economy/12245155",
+          "source": "매일경제",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "여군": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-29T19:34:00+09:00",
+      "lastSeen": "2026-12-29T19:34:00+09:00",
+      "news": [
+        {
+          "title": "北 여군, 생리대 없어 천으로 대체…행군 중 민가에 도움 요청",
+          "url": "https://www.dailynk.com/20261229-2/",
+          "source": "데일리NK",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "대한민국 육군 사상 첫 여군 특공연대장 탄생…5군단 이지영 대령 23일 취임",
+          "url": "https://www.munhwa.com/article/11641412",
+          "source": "문화일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "‘최초’의 자부심 이어 미래로…이지영 제705특공연대장 취임",
+          "url": "https://www.kyeonggi.com/article/20261223580462",
+          "source": "경기일보",
+          "date": "2026-12-29"
+        }
+      ]
     }
   },
   "sections": {
