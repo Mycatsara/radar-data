@@ -260,6 +260,266 @@
           "date": "2026-12-28"
         }
       ]
+    },
+    "손범수": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "손범수, 오늘 부친상 비보…진양혜 시부상",
+          "url": "https://www.mk.co.kr/news/hot-issues/12244569",
+          "source": "매일경제",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "손범수, 부친상…예비역 공군 준장 손호인 씨 별세",
+          "url": "https://www.newsis.com/view/NISX20261229_0003926765",
+          "source": "뉴시스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "손범수, 부친상…예비역 공군 준장 부친 향년 95세",
+          "url": "https://www.sportsseoul.com/news/read/1659253",
+          "source": "스포츠서울",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "셀트리온": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "셀트리온, 식약처·미국 FDA에 자가면역질환신약 임상1상 신청",
+          "url": "https://www.yna.co.kr/view/AKR20261229041600017",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "셀트리온, 자가면역질환 치료제 韓·美 임상 1상 신청",
+          "url": "https://biz.chosun.com/science-chosun/bio/2026/12/29/DFPUJNQVCBFRBFB3JFGM5Z6UHM/",
+          "source": "Chosunbiz",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "셀트리온, 자가면역질환 신약 CT-P77 임상 1상 IND 제출",
+          "url": "https://www.newspim.com/news/view/20261229000161",
+          "source": "뉴스핌",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "포스텍": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "“논문 몇 편보다 세상에 없던 연구 하나”… 포스텍의 40년",
+          "url": "https://www.donga.com/news/It/article/all/20261227/135270983/2",
+          "source": "동아일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "김성근 POSTECH(포항공과대학교) 총장 “과학기술 인재양성 체계, 특성화대학으로 넓혀야… ‘다름과 일깨움’ 가치 선도”[파워인터뷰]",
+          "url": "https://news.unn.net/news/articleView.html?idxno=603084",
+          "source": "한국대학신문",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[송년특집]2027년, 포항공대 제2건학(POSTECH 2.0) 프로젝트 본격화",
+          "url": "https://www.ynenews.kr/news/articleView.html?idxno=87388",
+          "source": "영남경제",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "투자 전략": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "“규제 소식 하나에 5% 급락”…이번 주 삼전닉스 주가 변수는? [잇슈 머니]",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8749218",
+          "source": "KBS 뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[26년 12월 29일(화)] 방향성 잃은 반도체주…삼성전자·SK하이닉스 쏠림 줄었다 - 비티의 오늘 주요 뉴스 요약",
+          "url": "https://contents.premium.naver.com/btnote/btpick/contents/261228205738962le",
+          "source": "네이버 프리미엄콘텐츠",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "美반도체 지수 회복에...SK하이닉스 프리마켓서 2% 상승",
+          "url": "https://www.fnnews.com/news/202612290817361787",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "팔당대교": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "전국 국도 42.1km 29일부터 개통…팔당~와부 등 상습 정체 해소",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148978835",
+          "source": "대한민국 정책브리핑",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "팔당대교~와부 5.1㎞, 29일 전면 개통…남양주시, 상습 정체 ‘숨통’",
+          "url": "https://www.kyeonggi.com/article/20261228580493",
+          "source": "경기일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "국도 5호선 춘천∼화천 14㎞ 30일 임시 개통…통행시간 6분 단축",
+          "url": "https://www.yna.co.kr/view/AKR20261228135900062",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "서울시교육청": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "학생에 유용한 3천747곳 정보…서울교육청 '교육자원 지도' 공개",
+          "url": "https://www.yna.co.kr/view/AKR20261228145000530",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "우리 동네 교육시설 어디에?…서울 교육자원 3747곳 지도에 담았다",
+          "url": "https://www.newspim.com/news/view/20261228001095",
+          "source": "뉴스핌",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "서울시교육청, 교육 자원 3,747곳 한 지도에…「서울 교육 자원 지도」 공개",
+          "url": "https://www.seoultopnews.kr/news/articleView.html?idxno=101106",
+          "source": "톱뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "추미애": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "10년간 역대 최대 230.5조 투입 철도망 확충…GTX D·E·F 구축",
+          "url": "https://www.yna.co.kr/view/AKR20261229053100003",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "신규 철도사업 103.6조 '역대 최대'…GTX-D·E·F 국가계획 반영",
+          "url": "https://www.fnnews.com/news/202612291058258257",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "출퇴근길 ‘주차장’ 황산 “GTX-F 경유해야”",
+          "url": "http://m.hanamilbo.net/news/articleView.html?idxno=12936",
+          "source": "하남일보",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "재산세": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "동두천시, 군사시설 내 사유지 재산제 혜택 적용",
+          "url": "https://www.yna.co.kr/view/AKR20261228058300060",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "군부대에 묶인 땅, 세금은 덜었다…동두천 74필지 감면",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7200774",
+          "source": "주간한국",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "군사시설에 묶인 사유지 세 부담 던다…동두천시, 74필지 세제 혜택",
+          "url": "https://www.sedaily.com/article/20131452",
+          "source": "서울경제",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "방학": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "평택시, 돌봄서비스 활성화를 위한 소통의 장 마련",
+          "url": "https://www.yna.co.kr/view/RPR20261228004400353",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "평택시, 초등 돌봄 공백 해소를 위한 협력 방안 논의…틈새돌봄 사업 확대",
+          "url": "https://www.newspim.com/news/view/20261228000678",
+          "source": "뉴스핌",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "대구남부교육청, 겨울방학중 ‘동네틈새안전망’ 운영",
+          "url": "https://www.newsis.com/view/NISX20261228_0003925660",
+          "source": "뉴시스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "송가인": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-29T11:49:00+09:00",
+      "lastSeen": "2026-12-29T11:49:00+09:00",
+      "news": [
+        {
+          "title": "진진경·알고보니혼수상태, 송가인 '서울의 달' 리메이크…1월 1일 발매",
+          "url": "https://www.newspim.com/news/view/20261229000057",
+          "source": "뉴스핌",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "진진경, 송가인 명곡 ‘서울의 달’ 재해석…새해 첫날 발매",
+          "url": "https://www.sportsworldi.com/newsView/20261229503302",
+          "source": "스포츠월드",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "진진경, 송가인 ‘서울의 달’ 리메이크 음원 발매",
+          "url": "https://www.topstarnews.net/news/articleView.html?idxno=16312449",
+          "source": "톱스타뉴스",
+          "date": "2026-12-29"
+        }
+      ]
     }
   },
   "sections": {
@@ -1354,6 +1614,120 @@
         "title": "아베 전 감독이 밝힌 그날의 기억...\"장녀가 나를 3번 디스했다, 모두 내 책임\"",
         "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5YWWQzV1JUc1k4U3NGdFFJamh5eTROX1pXOVVTdS1KejlaaHdtUVFGVmtKaFIyVG12SnQ2U19rdWtKWFdIdkJ0SlU2UEZZWF9FWDVBYlFWc1hBNlk?oc=5",
         "source": "일간스포츠",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "\"프리미어리그 팀들이 줄 섰다\" 韓 축구 대박! 오현규, 'PL 3위' 브라이튼 430억 러브콜...\"베식타스 역사상 가장 비싸게 팔릴 것\"",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE42a2tqelZyTDJvZERfWTd5WmcwVGs4Q3FlbENjYlhubHNPdldxSVFTU2FMYmJyeFFnb1ZrYV9rQWxfbWtiVTgzNVZQYnYtdkRzbjAyRW8yaU1qaUFqbGpYalY4a3NBZVVmZ3fSAW9BVV95cUxONlpVNlYteWZnRFhYTlhBb0JQYzlKWWZ2LVExVkw3anZiMDBYNFdYU2Fnd0c2ZnpfenJ0QzduTTNrbGlRd3dfUnlaVlJtN1EyTVNlRnIxaXJoYjZ6c1R2cHEyX3JZaEdMLVhEMDhodmc?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "황희찬, 샬케 이적 후 데뷔골로 분데스리가 12월 ‘이달의 골’ 선정",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OaVk0c2tXRUxsVlF4MU85UHZhVDEzTmo3NjB1QWc0NENqZzd4OGhFQ1VVT0RvUGxBUDlySFlWd3cyWDFVS2h4V1IzTENzNkVrVVNvNUNKdG9HNm8?oc=5",
+        "source": "경기일보",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "\"구단 해체도 생각한다\" OK저축은행, 주말경기 확대 반대에 폭탄 발언! KOVO 날벼락...\"중대한 사안, 구단 공식입장 요청\" [공식발표]",
+        "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOTVNqeFE2VUlWU1pzcFFlemRuT1Y2Q1lKTk9ZZ2s1X2FyMVRfUDduZ0VIMkRaekQweGNRam90RTJjLWpNSENsYTMtSEIzSEUtcE1lV2N6dDZURVVrMFpQMU10ZDFQbnRkUmVFNENaUmFBaDFULXphZjBucG1xZHZLSEJhbmZ0UQ?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "스포츠뉴스 - 무패 행진 이어간 김민수, 홈팬들 열광시킨 황희찬 나란히 2경기 연속골...",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE00S051ZUl5WG0tQ0h2VVA0c1ducXBJOXBqTEszcVlXQWdUMG0zcGF1akhkX1I5VGg2ek9MamFUdHBKT2NEZUNGa1FBMGJLQVlN?oc=5",
+        "source": "MBN 홈페이지",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "여자농구 ‘꼴찌’ 하나은행, KB 이어 삼성생명도 제압…2연승",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1NWE9Dc0Q4SjRuU1lrWF9uLVVSZVZFU2ExeU1GbWNlNTFKWnI0ZUNDdHN4T1g3M09lZ1k2SS1DV0l3ODhKUlEyd2ZVMDk4emppWk1jZVJQY3dHT1VFd080eWVfVzNMdHRTTFZkVVV1RDUwNnBi0gFmQVVfeXFMTjlmTUZsTFFYc1lWamM2MkFiOTc0UUdDRVVVVW9ad0xaalJwRXpfNklFM1pKLUpCME94TUtCaFI3YzlsWW9odGEycHU0QkVFNVhyempYeWVTWTl2UU11TU1jbHRmWUh3?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "시속 230㎞ 질주에 경찰 정차 명령까지 거부…NCAA 유망주, 결국 무기한 출전 정지",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFB0RHlkWWI5NkpBMHdUcTBwaWFiQW84SmRlRjhFc09CV0lfbW4xOTBfVXZtbnZLTjRvSUYya01xYTlacnVzVDdmZndoQ3RmMW1w?oc=5",
+        "source": "문화일보",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "1000골까지 8골…호날두 “발롱도르·챔스 우승보다 값질 것”",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBvaFhyMnFuRDdEQy1HOGp2Y1M5SzN2RC1sRzdaV3M3NUFkTlNxWFdmSVozbzd0WlFqQlpabFRfTG1xUmpJeWZsTnRmVHA3NTVhNUlWSkRqMWVZaEJ6R2dEUVVSREI?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "[2026 연말포커스 ⑩] 월드컵의 눈물, 아시안게임의 환희와 논란...2026 한국 스포츠가 남긴 숙제",
+        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9ZV0I3MEVDLU8xYmhJZTBWV0NZNFlYRndkTkxTR2h6REdsUHBCMmFtVnNCMmhxbHlmUkEtajdRb1Q1ZjBLQ2IwUFE2RldDNUdwU3c1cm03T2U?oc=5",
+        "source": "포커스타임즈",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "프로농구 올스타 투표 1위는 이정현… 대세 인���",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9CSTFuM0lOWjZ3SklxOUQta0tSYlBPSnVFTUg5b3BndDFKcE5CMjljTnNuVGJKa1dWQ1VnUkVCSzluTzVWS2dqOEVGcElnZXhLTmZsLUcxQW1LNkl2ZnFfbTE3R1c?oc=5",
+        "source": "매일일보",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "신유빈이 해냈다…대한항공, 종합탁구 여자 단체전 2연패(종합)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5tdjdxVUFsaGg0aURmZFhOUVdxZnZsYnhTSXNJTy1FZm5uRkF2UW9kV19wOGRVUm9NVXRLMzk5VWVoR04tSU5mYXVOaEQzM2xVRE1KZ0ZRNnFTMTDSAWBBVV95cUxOR0JyR3dMSjlCY3E0YlR1d2VCRERINjd4NVFpaEszc09iM3VoR1I2anBoamdIdmtxdzdqQWY5WllTZ3F4SFdhNUhwdGZRUTY0VlN5VkkzV0h6ZnB4Mk5MTlU?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "’전반에만 69점’ KT 화력 폭발…DB에 29점차 대승",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zZGg0TE9vdzZrcXVUeVg1Ylc5QmQxLV9jYU9YVktWR2ZKbjhsYUktcl9ZcTFUd2kxNl9Mb0tfeVd0VDJZcjh2MFhnVlgyNnNIZjF5RjJyYmg2WlpRRFFoZ0Rlcjd6b00?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "김연아가 전하는 연말의 따스한 메시지는?",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBFUFZ5WjlvZXEteTBLVG1TZWlqM1NVWndweDZlWEpJRzFtSFZ4NS1ZbW1yTlJtNkpjcnQ5aVd4dndxaUp2RlZ5Z1l3eWRRMzduMXYxNW4zMmp1R3M?oc=5",
+        "source": "하퍼스 바자 코리아",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "[핌 포커스] 왕빈 공백 메운 돌아온 소년 가장…김우진 부활이 반가운 삼성화재",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9vVmtFSWhpTGQwSUJCUEY0M1dvNlFnZHZrSHdJd2ZwTTFaSlZ0UU1ydnVCOWwtaGd6Q1hNcUpDRmhWZXI4UWJ2TGxhQncxcXdQb0hLYVNDbEJ4dw?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "“음바페는 득점 기계, 지금처럼만 하면 발롱도르 받을 것”… 찬사 쏟아낸 호날두, “분명히 확신한다”",
+        "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5CajdLOVVpZmdYd2taT1JTdTc5T3ZqNzdKYUVWUUd6dUxiSFpUX3ByQkhoT3pOY2cySlk2ZW1RVm05SzlBZklRUnc3eWFPNUtxYnJTWGFXR2JWUE1UaGJYLU9aLXE3Q3htLXc4TnBR?oc=5",
+        "source": "베스트일레븐",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "프로배구 남자부 1~4위, 승점 ’3점’ 내 포진…연말연시 선두 다툼 가열",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSN1lPaEdQRXM4cUwyQVZwaEwzLWxZcXFjMGg5TU5GcGloOXdWT3VSc1dpUUJVbEdLU2lJcXpoTXEzbVc5TnRHcG94T2oxNjJVUEpBVk54NmZIYjNTSXN4V0VEMk9tOWs?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "K리그 '외국인 사령탑' 열풍…전북·포항 이어 울산도 가능성",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBuTUNmMXBDeWhFZEZjenVkUzZ4RXJwSDVLMFdiYVB1T3M0R0RfRVVhRE1DWGU4YTdrNmFDWGVzYW1QejREb1FwaHhuRjBmNVJMTmYwbEVvUl9ydzTSAWBBVV95cUxPWG5BY2pLSWtzd0RIRThGY0dvWDJMakdjU1dUeHZjbDEzSnZUcWJFRmZ1UEo3QWZiVE9SWVlMNFU2Mm80TTlKa2Nlc1NodzREZ3BuajFVSm1PaFd4aW1GVnc?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "가스公 ‘돌풍’… 그 중심엔 ‘복덩이 신인’ 이주영",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE55QkdlbWFfbnRSakpzWTNVOHM0MjE2dDRTbEJKUDhWVy14VHo2a3Z3LUl6Rm9qdUJzZHdSVUJRODRnWVhVRXk0elhOdnhjR2tr?oc=5",
+        "source": "문화일보",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "'손가락 골절' 우리카드 한태준, V리그 올스타전 불발→현대캐피탈 황승빈 대체 발탁",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBkZ2RDV3ZweVVEQ3lkb3JzTFV5dGlScmVGbkxraWZEMXMxcm84MVBCSk14Vy1XRHJxWW4wamhVdUxVSWNTTnRmZE5nYjlOdGRtYkpfWFRtbFU0SzNpbTV0UGZablczS2EtT1HSAW9BVV95cUxPWW1vWF82YWJYUHhITVNvcEpfZkJhNHMtcW96cGJpS3JCME1Bem9aVVpreGtDNFoyc2JIUUYwRzAzOGdkWjNCVzI2czc0elNPNlExbDBDZWZfcm1jc1FOS0VvTENFX1dTNXlVdU5IMWc?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "커리, 오른쪽 무릎 과신전 부상…피닉스전 결장 확정",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5sNjF4RDlsVTdfOU0wN0FwSlJHcHNvWDJ0WXFjcmZYaVI0YTUyQUpLMno3eVFTV19PQ25pNnozU0hON0xvYnVzaFFSa2lKakF1TmpYWVRNbGlQZXBUUDhRVEprVGVvQnZhME9NTm9kVQ?oc=5",
+        "source": "전남일보|진일보",
         "date": "2026-12-28"
       }
     ]
