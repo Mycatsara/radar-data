@@ -260,6 +260,266 @@
           "date": "2026-12-29"
         }
       ]
+    },
+    "앤서니 데이비스": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "NBA 골든스테이트, '왕조 주역' 그린 내보내고 데이비스 영입",
+          "url": "https://www.yna.co.kr/view/AKR20261230031800007",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "블록버스터 트레이드 터졌다! 워싱턴, GSW에 AD 내주고 그린 영입",
+          "url": "https://www.mk.co.kr/news/sports/12245654",
+          "source": "매일경제",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "‘앤서니 데이비스 골든스테이트행’…그린·포르징기스·무디·2032 픽 워싱턴으로",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856168",
+          "source": "제민일보",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "화재": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "서울 중랑구 망우동 주택서 불‥1명 사망",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10004076_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "서울 용산 이태원 아파트서 화재…60대 남성 심정지",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230065638Q9E",
+          "source": "연합뉴스TV",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "밤사이 서울 중랑·용산서 잇따라 불…1명 사망·1명 심정지",
+          "url": "https://www.yna.co.kr/view/AKR20261230008200004",
+          "source": "연합뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "이민정": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "‘이민정♥’ 이병헌, 늦둥이 딸 얼마나 귀하면..여행 내내 품에 쏙 “잇몸 만개 미소”",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/29/GM3TCNZTGAZWMYTFGIYTENBTMQ/",
+          "source": "조선일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "이병헌·이민정 가족 첫 해외여행…비행기서 울고불고한 딸에 진땀",
+          "url": "https://www.mt.co.kr/entertainment/2026/12/29/2026122919545897126",
+          "source": "머니투데이",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "11살 이병헌 아들, 아빠 키 따라잡겠다…폭풍 성장 근황 공개",
+          "url": "https://www.newsis.com/view/NISX20261230_0003928504",
+          "source": "뉴시스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "everton vs man city standings": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "Everton 0-0 Manchester City: Premier League – as it happened",
+          "url": "https://www.theguardian.com/football/live/2026/dec/29/everton-v-manchester-city-premier-league-live",
+          "source": "The Guardian",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[Live/fREE]*** EBenfica vs Sporting CP Live Free Today Liga Portugal…",
+          "url": "https://steady.page/en/livescore/posts/c2085806-7ca3-4fc2-b25a-f0a517e13c5c",
+          "source": "Steady",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "Gerónimo Rulli: Man City goalkeeper keeps clean sheet on Premier League debut",
+          "url": "https://jadwallive.com/en/news/23022",
+          "source": "jadwallive.com",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "나스닥 지수": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "[속보] AI 우려·국채금리 상승에 뉴욕증시 하락…7대 기술주 일제히↓",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01981126645683768&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[뉴욕마켓워치] 고금리 앞에 산타는 무력…달러↑채권·주식↓",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451808",
+          "source": "연합인포맥스",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[글로벌 마켓시황] 3대 지수 이틀 연속 하락…'구글 해킹' 투자심리 약화",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008915382",
+          "source": "SBS 뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "래미안원베일리": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "“30억 버는데, 대부업체 쯤이야”…반포 ‘로또분양’에 3금융권 대출 문의도",
+          "url": "https://www.mk.co.kr/news/realestate/12244912",
+          "source": "매일경제",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "(추천명단)(#서초구)’디에이치 반포124′ 서울시 장애인 특별공급 기관추천 명단",
+          "url": "https://news.seoul.go.kr/welfare/archives/585432",
+          "source": "분야별 정보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "'국평' 분양가가 30억…서민 공급 물량은 어디에",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008913539",
+          "source": "SBS 뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "간호사": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "신경림 간협 회장 \"간호사 1인당 환자 5명·전담간호사 법제화\"",
+          "url": "https://www.news1.kr/bio/general/6401750",
+          "source": "뉴스1",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[신년사] 간호협회, 2027년 간호법 현장 안착에 총력",
+          "url": "https://www.kmedinfo.co.kr/news/articleView.html?idxno=99799",
+          "source": "e-의료정보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[2027년 신년사] 한국간호학원협회 공화숙 회장",
+          "url": "https://www.rehabnews.net/news/articleView.html?idxno=32958",
+          "source": "재활뉴스",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "skhy": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "Shinhan cuts SK hynix target price on weaker shipment outlook",
+          "url": "https://biz.chosun.com/en/en-finance/2026/12/30/WDBFGPKKJFBBRDE6JIKYUWC7S4/",
+          "source": "Chosunbiz",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "KOSPI and KOSDAQ rise by over 1%… Samsung Electronics and SK Hynix up despite U.S. airstrike on Cuba",
+          "url": "https://www.mt.co.kr/en/stock/2026/12/29/2026122908465613647",
+          "source": "머니투데이",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "U.S. Semiconductor Stocks Rebound, SK Hynix Rises 2%; Samsung Edges Up on Ex-Dividend Date",
+          "url": "https://www.news1.kr/en/economy/1000024486",
+          "source": "뉴스1",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "강혜연": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "[포토+] '극한84' 사랑해 주셔서 감사합니다 (MBC 방송연예대상)",
+          "url": "https://www.hankyung.com/article/202612299537H",
+          "source": "한국경제",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "[ET포토] 동방신기 유노윤호, '차원이 다른 아우라'",
+          "url": "https://www.etnews.com/20261224000279",
+          "source": "전자신문",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "이틀 만에 직캠 2500만 뷰 터졌는데…투어스, 이번엔 유노윤호와 뭉쳤다 (‘2026 가요대전’)",
+          "url": "https://tvreport.co.kr/music/article/1101142/",
+          "source": "TV리포트",
+          "date": "2026-12-29"
+        }
+      ]
+    },
+    "출연료": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-30T09:14:00+09:00",
+      "lastSeen": "2026-12-30T09:14:00+09:00",
+      "news": [
+        {
+          "title": "화사, 30분 노래하고 ‘4억’ 받았다? 대만 기업 송년회 출연료설에 현지 들썩",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/28/MNTDSMBTMM2DOYZXMRRWCMZRMM/",
+          "source": "조선일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "“30분 공연에 4억? 1억 받았다”…화사측, 대만 기업 송년회 출연료 해명",
+          "url": "https://www.donga.com/news/Inter/article/all/20261229/135285057/2",
+          "source": "동아일보",
+          "date": "2026-12-29"
+        },
+        {
+          "title": "`30분에 4억 아니고 1억!`…`젠슨황 최애` 화사, 화끈하게 공개한 실제 `출연료`",
+          "url": "https://www.imaeil.com/page/view/2026123008563994967",
+          "source": "매일신문",
+          "date": "2026-12-29"
+        }
+      ]
     }
   },
   "sections": {
@@ -1371,6 +1631,102 @@
       {
         "title": "[오피셜] 드디어 공식발표! 안세영 또또 대기록 정조준→인도 오픈 1번 시드 확정…54년사 최초 여자단식 3연패 도전한다",
         "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBnX1ZlY2hQUU5kZHI4eDR3Nl9LOEloeFhCSXM5a00wSmJlbWVGSEFxd3ItSmVvX0hNdHJVeVM1M1NOYVhmWmFVOHZjZGJoQlJPTnFReA?oc=5",
+        "source": "엑스포츠뉴스",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "주말 경기 확대 놓고 KOVO-OK저축은행 갈등 격화…‘해체 협박’ VS ‘총재 제소’",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kLWlpOWs2NEh0VXBWZ3BZVURYMnJQNS1hMUVsQzI2bjRyUlFYWmhBRGxNSVI3LUd5ZEpiRmR4V053OXRlY0hPSDktS0JzT29pekZzdHY1QXlzVXc?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "의정부시, 46만 시민과 ‘국제스케이트장’ 유치 총력전 나서",
+        "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1lNUlMSTFSN1VhdHhqd0Y4eG1sbHFKcURtV2l2ejN1X01JY1lFTUpfUUxyMF9Melg3dlYycExia09uQmYxUjhYV0VqOFU5TWg3?oc=5",
+        "source": "문화일보",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "'16년 만에 여자단식 2연패 쾌거' 하지만 주천희가 매긴 2026년 점수는 달랑 70점...대체 왜?",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBLZVhlMGx6RVNaeHpiUHRmc0gybnFrTk1ETDlOZnNHbEVWTGJsa1NXOWxuLTBVaGY3OW9USFVqZGFUalF3MGFhVDdtM0hvRmgyQjBjVUstR1h2Z0xZMElFWk1qbFE2Y2dzUEHSAW9BVV95cUxPUkU3YktVQTVIVklidUpoVTVfR0pITFRfSGVpdTdCSk16WHRSdS1UaFBtS1owRUZPU3BOMnNfU1ZHTmtwNThBUk5mN3piX25uQVBNY0dtbHBvck9TS2otd2pCb0RBMDVfQ0dGYzh2dlk?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "포체티노 \"발로건 징계 유예, 월드컵서 미국팀 패배 요인\"",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ocnJ0dGtrVVN0Tnd4VndKN2dIOE1GSWIwam9CTGw3cUxYcEZvcjVRWm9hOVZITHYyUUVJckg3bzFIb0dDdGFuYnR5d1kxZk1JSVNiblRGR1R6ZVRZQWhXUkhUNHVHNU0?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "대표팀 떠났지만… 새해에도 ‘메호대전’은 계속된다",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1jQmZUS2l6Nm91Tk51eFJBZmpCS2xBOGlDb0s2ZFBNOGNkNGRkMTBSQURuck9OYWFDcXVMR1JGTGQ2NzBDck11M2g4MlFPUG9hQy1QbHdocV9ZQ0t1NGNPNjNuOUJjdzBkaENfVWhjd3d6TlZT0gFmQVVfeXFMTkxsWkUwN3FvQmpiS2Z5YjU0NnZkRFBSb0RrSHNqenhHT2FYdGlITkdsUFdnQXo4UGJtampDbjJKalZhdGZJWmpYdllYcXZRdG5HUFVRX0VIVFN6WllNVi02VnNrZGV3?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "물오른 엄지성 4경기 연속 공격포인트…배준호는 시즌 첫 골",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wamVGLTlhYWUzR1p1ZjZ1TnlkWlFmb1JoS0RkdE15Vk8wM0RHb3BOZ3R4dGZLcWNYeGpJcmR6S0x0R2lSeVpUaDgxazBlRWU0XzVzT0g3MzVuM3hyVEd1OEV0UE0?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "트레이드 카드 수집이냐고…차명석 단장이 답하다. LG의 선택, 왜 ‘유틸리티 또 유틸리티’일까",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNd2xIeFVBVTFYbFZBX2dXVWdBLXlXd3VIRFRjeWZQR25yVVZqYmFEM05pdlFxU3Ntb1hXVTJNVS13cXlmenNKUzFhRG5wb2JEQzkydFVWZ0xaWXU2R0pEaGR3Vm1tS25QUmpsaWJtUDRtSERhS2pCbDNhVWNCNnpCbGt2VdIBlwFBVV95cUxNcUE1bkwyamExUjRBNTFsMWE0TktGcUtxTzZ4bFdXY3N4OFlDVzFYWDl3QXU0eVNRUUNuNWFhS1diSkYzSEpmT2JWenVYeEM1SXdqZ295aFlHM2lxbWZhYXBjLThwbElJU2s2SXliSFdUVTdEZkpRdmcxbVRIRERVRlpEU1JHTVg1WkhQZlJLaXp0eDZicGFZ?oc=5",
+        "source": "Chosunbiz",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "여자배구 GS칼텍스, 흥국생명에 3연승…선두 맹추격(종합)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE40cHpYaWNGSlJVMEZjMFBxQ1JSWjFpMDRRS2l5a2wzYkRDUVIzVXUtM29zT2VTaUlBM2RWb05fZ2ZHcGJEcnBzOG5kd1VGa1dJVU43LTFiSDlkRzTSAWBBVV95cUxNOUpMcUVHUkM0SHh4QnhzRml3ZzBNN2t6MEtJMHlKRHdBdXAzWTdiMFo3bXY4aldVd2FuWE9hc3k2U2gwbEJhMTZvbUU4ME5VZGZHQnIwRU1CZDdZajJ6UUk?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "[2026 올해의 표류] 정몽규 떠난 지 반년, 끝내 회장도 못 뽑았다...'월드컵 대참사'에 쇄신 외치던 韓 축구는 지금",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE85cEFFUUtpVTdzbnJ5aGx3TU9EcHNzMkx4a3R1NjFERWl1bmwxWWtuckRQUEFMMHF2N2ZZQTZfemN6MHQ3MkRpRnlDcVJxMDhpWWFNcTVZSjhmRW03emlJd0VkZUNzMHdraVHSAW9BVV95cUxQd0ZqaU12RXBPUHJFM0ZMRXQtUHRBRWxVNzdLMEd2bVBXRDhoVlBtMS1RRFB1ZU1zM1lvXzVpOXBRdHl6Z2dFd3lNZWFReXNrVlpucXlkb19CSWhRQVR4bGh6YXJxZ1ZmaXJnUEJrcWs?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "현영민 축구협회 전력강화위원장 사임...박충균 대행 체제",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBzejlBRDJva09LLURTa3RwaHFHbEFfX3lVSXdYODVObkJhSFdnaVRBdVRVdXk1UjdkYmY1Q05yMHZyNHhiYmtnZGZOQzRxRkxZMTVuLXpGWFp1cjNuS0E?oc=5",
+        "source": "YTN",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "프로농구 고양 소노 이정현, 데뷔 후 첫 올스타 투표 1위",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9iZUxMMkZ3N202YXFxTmFxRmstX3VqZUVUSmNNVHZGS2xuejhwZEIzNDJxY3h4MVlvU0RsZjdDelZVWExkMGVKTkpCRVdfay1rVFNEMUR5b3luSWpHYnFhY2tYcGtHanRNa1AtdDdxTQ?oc=5",
+        "source": "기호일보",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "[프로축구] 'K리그1 승격' 수원 삼성, 강원 측면 수비수 강준혁 영입",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1SLVNQNnl5Y1RBNzV6cVdjckVYaXlpRjJoR0M1NVBjSEs3ZW9qYUpleDNqRjB4VElTZnNoaV93NlFBSk9qUTM2Q2xhangxb3REUUtQMEl1YWF0UQ?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-29"
+      },
+      {
+        "title": "래시퍼드 쐐기골… 맨유 강등권 벗어나",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQQ1lTN1BOd1NvUmdUNXJFdDd2cnpLMVZMQmFlOVM3UzV0Qm5LcEZ0Y0FycVZBVXYxbFhzUTJnX3dQQmdIWkllbVRwZ01ZRmhPNS0yTG5hMV94S3hCMG5HLUxpNGJsNVpqZnhfbFBqTUktYVJJVHVsTUgzNm5rOFRxSkx0YjhFOXlMcUhF?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "'韓 축구 초대박!' 16호 프리미어리거 탄생하나! '최근 5경기 5골' 오현규, 토트넘 아닌 브라이튼 깜짝 등장 \"430억 지불할 수 있다\"",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB2R19XSXBaa0lKUDZKYXYwd25xcG0tVGRCSEthSkxiTXlRT3FrMG9kLURLTjN6SnVVRFlsVWs2RW52T3JLaTFyOEZjTFVEd0NYMmsxNEphUXM4ZUw3Q25JQkZSMHF1M2w1LUpqOXNfekc?oc=5",
+        "source": "SPOTV NEWS",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "‘156㎞ 유망주’ 마이애미 페드로 몬테로, 오토바이 사고로 사망…향년 19세",
+        "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5ua0RNUUdnYkwzcFBjcEpYSm5nZVhxd0N2ejl1ME1EV3BaNmtweF9ZZm5pTlFpYlROZzNpU1FRNUwzNVZLcHFBQ3hIdGZMVTNaOGFDenUyVGZpR0lwVnQzWDgwSlR6bkU1TDYtZUNnNm5EZw?oc=5",
+        "source": "스포츠동아",
+        "date": "2026-12-28"
+      },
+      {
+        "title": "[오피셜] 안세영, 72년 만의 '대역사' 도전! 4연패 정조준…새해 첫 '슈퍼 1000' 말레이시아 오픈 출격 확정",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9jODV1YXpiM0ladkhEZ1NldldyVGx6aV9sNjNpM3ZVVFRCdlZ4ZHU5Mnl5SVFka3dIMy1LX1p5cWNXbk50WDRmME4tSnhYMHBYY3U2Uw?oc=5",
         "source": "엑스포츠뉴스",
         "date": "2026-12-28"
       }
