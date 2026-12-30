@@ -520,6 +520,266 @@
           "date": "2026-12-29"
         }
       ]
+    },
+    "lakers vs rockets": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "【NBA HIGHLIGHTS】++ Lakers vs Rockets: Top Plays and Memorable Moments",
+          "url": "https://steady.page/en/live-sports-tv/posts/b4e16ce5-aa4b-44fc-bdd2-f120c4a47007",
+          "source": "Steady",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Luka Doncic News: Cooks for 40-point double-double",
+          "url": "https://www.rotowire.com/basketball/headlines/luka-doncic-news-cooks-for-40-point-double-double-546211",
+          "source": "RotoWire",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Walker Kessler gets real on Rockets challenge while expressing confidence in Lakers",
+          "url": "https://sports.yahoo.com/nba/articles/walker-kessler-gets-real-rockets-013635249.html",
+          "source": "Yahoo Sports",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "나주시": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "명칭 사라졌던 나주 영산포읍…45년 만에 부활했다",
+          "url": "https://www.mk.co.kr/news/politics/12245988",
+          "source": "매일경제",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "[패트롤] 나주시-화순군-고흥군-보성군",
+          "url": "https://www.ekn.kr/web/view.php?key=20261230026029591",
+          "source": "에너지경제신문",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "나주시, 영산포읍 45년 만에 부활…새해 첫날 3개 동 통합 출범",
+          "url": "https://www.greened.kr/news/articleView.html?idxno=359026",
+          "source": "녹색경제신문",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "부모": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "월 167만 원 넘으면 배우자까지 ‘날벼락’…은퇴 후 닥치는 ‘건보료 청구서’ [잇슈 머니]",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8751431",
+          "source": "KBS 뉴스",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "\"통장에 5억? 13년이면 다 쓴다\"...제발 자식한테 '돈 주지 말라'는 전문가",
+          "url": "https://www.fnnews.com/news/202612280638015220",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "[이윤학의 삼코노미]직장은 은퇴해도, 일과 돈은 은퇴시키지 마라",
+          "url": "https://www.khan.co.kr/article/202612292019005",
+          "source": "경향신문",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "2026 mbc 방송연예대상": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "출연료 전액 쾌척 김민, 신인상 받고 ‘묵언 소감’ 왜?",
+          "url": "https://www.donga.com/news/Society/article/all/20261230/135288271/1",
+          "source": "동아일보",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "‘신인상’ 김민, 뒤늦은 수상 소감 “깜빡하고 들어갔다” [2026 MBC 방송연예대상]",
+          "url": "https://www.mk.co.kr/news/broadcasting-service/12245531",
+          "source": "매일경제",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "\"최민수 좋아해서\"…김민, 신인상 받고 말없이 퇴장한 이유는",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261230105043sSX",
+          "source": "연합뉴스TV",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "동해선": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "경주~울산 광역전철 국가계획 반영…동남권 광역 교통망 구축 탄력",
+          "url": "https://www.dtnews24.com/news/articleView.html?idxno=819119",
+          "source": "디트NEWS24",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "경주~울산 광역전철 국가철도망 계획 반영…동남권 초광역 교통망 구축 탄력",
+          "url": "https://ujnews.co.kr/news/newsview.php?ncode=1065583429286595",
+          "source": "울산종합일보",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "[패트롤]경주시-칠곡군-달서구-신용보증기금-계명대-대구보건대",
+          "url": "https://m.ekn.kr/view.php?key=20261230020099492",
+          "source": "에너지경제신문",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "한서희": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "마약으로 감옥 갔던 한서희 “필로폰 투약 제일 후회해” 눈물",
+          "url": "https://www.donga.com/news/Culture/article/all/20261230/135288389/1",
+          "source": "동아일보",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "한국 마약실태 다룬 다큐 '하이코리아'…\"목숨걸고 만들었죠\"",
+          "url": "https://www.yna.co.kr/view/AKR20261229102100005",
+          "source": "연합뉴스",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "“거울 속 내가 산송장 같았다”…넷플릭스 다큐서 오열한 한소희",
+          "url": "https://www.mk.co.kr/news/hot-issues/12245830",
+          "source": "매일경제",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "과징금": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "화장품 할인율 부풀렸다…달바 등 6개사 과징금 16억원",
+          "url": "https://www.yna.co.kr/view/AKR20261230052200002",
+          "source": "연합뉴스",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "뷰티업계의 새빨간 거짓말 '오늘만 반값'…정상가부터 가짜였다",
+          "url": "https://news.einfomax.co.kr/news/articleView.html?idxno=4451903",
+          "source": "연합인포맥스",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "공정위, 달바 등 6개 뷰티사업자에 ‘표시광고법 위반’ 과징금 15억8000만원",
+          "url": "https://biz.chosun.com/policy/policy_sub/2026/12/30/V2Y6FQTMSZF5JN3XZOXNONBCEE/",
+          "source": "Chosunbiz",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "박건우": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "박건우, NC와 4년 60억 비FA 다년계약‥2031년까지 동행",
+          "url": "https://imnews.imbc.com/news/2026/sports/article/10004199_36946.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "프로야구 NC, 박건우와 4년 총액 60억원에 비FA 다년계약",
+          "url": "https://www.yna.co.kr/view/AKR20261230099700007",
+          "source": "연합뉴스",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "18홈런 유격수가 310억을 받는 시대… 삼성에는 이미 17홈런을 때린 23세 유격수가 있다",
+          "url": "https://www.fnnews.com/news/202612280232441418",
+          "source": "파이낸셜뉴스",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "판결": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "[판결] “등기부에 없는 대표이사 출석 재판은 위법”",
+          "url": "https://www.lawtimes.co.kr/news/articleView.html?idxno=231720",
+          "source": "법률신문",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "대법 \"법인 재판에 실질 운영자 아닌 등기상 대표가 출석해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261229078900004",
+          "source": "연합뉴스",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "대표권 없는 사람이 출석한 법인 재판… 대법, 벌금 10억원 판결 파기",
+          "url": "https://biz.chosun.com/topics/law_firm/2026/12/29/WECZO6Q4BNH53F267OHP7BZXNQ/",
+          "source": "Chosunbiz",
+          "date": "2026-12-30"
+        }
+      ]
+    },
+    "exo": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-30T16:01:00+09:00",
+      "lastSeen": "2026-12-30T16:01:00+09:00",
+      "news": [
+        {
+          "title": "SM says Chen, Baekhyun and Xiumin will no longer be EXO members in 2027",
+          "url": "https://www.koreatimes.co.kr/entertainment/20261230/sm-says-chen-baekhyun-and-xiumin-will-no-longer-be-exo-members-in-2027",
+          "source": "The Korea Times",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "SM Entertainment Officially Announces Chen, Baekhyun, And Xiumin’s Departure From EXO",
+          "url": "https://www.soompi.com/article/1901444wpp/sm-entertainment-officially-announces-chen-baekhyun-and-xiumins-departure-from-exo",
+          "source": "Soompi",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "Exo-CBX Expelled From EXO; SM: “Not EXO Members as of January 8 Next Year”",
+          "url": "https://www.sportschosun.com/en/celebrity/2026-12-30/202612300100173230012875",
+          "source": "스포츠조선",
+          "date": "2026-12-30"
+        }
+      ]
     }
   },
   "sections": {
