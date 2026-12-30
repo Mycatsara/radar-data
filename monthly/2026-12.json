@@ -1,0 +1,4030 @@
+{
+  "month": "2026-12",
+  "keywords": {
+    "2028": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "함덕주": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "유지애": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "김성원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "에코프로 비엠": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "조진웅": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "김지찬": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "부산일보": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "세종특별자치시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "마라톤": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "보통주": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "여자 기성전": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "박동원": {
+      "days": 3,
+      "count": 3,
+      "maxTraffic": 5000
+    },
+    "유해란": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "박해민": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "sk텔레콤": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "강유정": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "빌보드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "삼성전자": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "인플레이션": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "아시아나": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "청약": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "한화생명보험": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "巴菲特": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "엔화 환율": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "치킨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "페르 십 반둥": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "전도연": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "aws": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "필라데피아 대 멤피스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "엔화": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 2000
+    },
+    "필라데피아 대 덴버": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "비건뉴스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "apple": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "삼성그룹": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "정년연장": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "thứ hạng của newcastle gặp man utd": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "무엇이든 물어보살": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "별자리": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "como vs cremonese": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "구룡마을": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "교통량": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "미군": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "타자": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "100 일 의 거짓말": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "롯데글로벌로지스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "유조선": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "jtbc": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "서울 지하철 5호선": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "차두리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "한지민": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "정연": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "문희경": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "김용건": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "내일 날씨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200000
+    },
+    "south africa vs bangladesh": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "cuaca besok": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "조윤희": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "weather tomorrow": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "thời tiết ngày mai": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "폐암": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "테니스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "코인판": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "psg": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 100
+    },
+    "김주애": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "치어리더": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "아시안 게임": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "대공황": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "툴루즈 대 psg": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "쇼트트랙": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "오경미": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "이찬원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "보이스 피싱": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "부산 날씨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "로봇": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "삼성바이오로직스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김병만": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "단체교섭": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "이란": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "학교 폭력": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "브래드 갈링하우스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "육군사관학교": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "김간지": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "루원시티": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "실버팰리스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "이종범": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "대구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "어린이": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "눈꽃": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "브렌트퍼드 대 맨 시티": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "세리에 a": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김훈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "노팅엄 포레스트 대 브라이턴": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "축구중계": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "프로시노네 대 인테르": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "liga inggris": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "아데산야": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "premier league": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "ufc": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 5000
+    },
+    "성과급": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "kf-21 보라매": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "뉴잉글랜드 대 콜럼버스 크루": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "대한민국의 전시작전권 전환": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "연말정산": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "봉평터널": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "축구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "드라마": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 20000
+    },
+    "마진 콜": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "복면가왕": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "관저": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "sbs": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "상담사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "원희": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "persebaya vs persib bandung": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "무기": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "조세": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 20000
+    },
+    "더 제너레이션 매치": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "수학": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "해외축구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "무료중계": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 100
+    },
+    "spurs vs arsenal": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "토트넘 대 아스널": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 20000
+    },
+    "정성호": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "newcastle vs sunderland": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "아틀레틱 대 레알 마드리드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "athletic vs real madrid": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "이다해": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "rc 셀타 포르투나 대 마요르카": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "샘 올트먼": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "애널리스트": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김시우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "qwen4": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "오클라호마시티 대 la 레이커스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "teams": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "최저임금": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "경제학자": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "청룡영화상 남우주연상": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "피클ai": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "코오롱티슈진": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "한준호 아나운서": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "맘다니": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "일본 방위성": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "엘리뇨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "소방": {
+      "days": 2,
+      "count": 3,
+      "maxTraffic": 200
+    },
+    "위례신도시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "입원": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "한다 감": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "깔깔마녀": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "의왕시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "서울중앙지방법원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "아이온큐": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "일기예보": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "박은빈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "경제": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "반려견": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "tsla": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "잠실종합운동장 잠실야구장": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "현대 싼타페": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 5000
+    },
+    "계약 결혼": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "한강버스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "해고": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "박성한": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "솔비": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "미스터 트롯 4": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 2000
+    },
+    "ott 서비스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "분양가 상한제": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "세무냥이": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "이기혁": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "bayern vs slavia praha": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "man utd đấu với leipzig": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "아시아나항공": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "태권도": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "휴머노이드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "man utd vs rb leipzig": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "대구백화점 본점": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "챔피언스리그": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "한준호": {
+      "days": 3,
+      "count": 3,
+      "maxTraffic": 10000
+    },
+    "황정민": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "글 항아리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "손빈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "베트남": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "이혜숙": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "부총리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김광규": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "삼성sds": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "상속": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "타원곡선 암호": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "liverpool vs porto": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "천위페이": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 5000
+    },
+    "이민정": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 1000
+    },
+    "강진광주고속도로": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "арсенал – реал мадрид": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "uefa champions league": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "챔피언스리그 경기": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "อาร์เซนอล พบ เรอัลมาดริด": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "arsenal đấu với real madrid": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "챔스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "조희대": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "총선": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "박진영 배우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "chatgpt": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "새마을금고": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "icc cwc qualifiers playoff": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 2000
+    },
+    "지수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "개인정보": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "거제경찰서": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "스타 벅스 노동조합": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "자폭형 무인 항공기": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "기안84": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 5000
+    },
+    "김소현": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "혜리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "기후변화": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "이승우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "대기 오염": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "사이드카": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "조권": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "최정": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "lpba 당구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "칸": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "강성태": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "한국경제신문": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "청��천": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "임금": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 1000
+    },
+    "바타": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "제임스 매디슨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "류현진": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "김호중": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "최예나": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "도경완": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "메이플 자유전직": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "박현호": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "풀무원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "프랑스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "이지호": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "인벤": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "광주": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "이영지": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "화이트캡스 대 세인트루이스 시티 sc": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "형사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "찰스 올리베이라": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "여군": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 1000
+    },
+    "액추에이터": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "지예은": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "g20": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "창원 lg 세이커스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "분데스리가": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "김승현": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "bangladesh vs south africa": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "실버 팰리스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "데포르티보 대 아틀레틱": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "arsenal đấu với bournemouth": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "트렌드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "마인츠 05 대 sc 프라이부르크": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "원더독스": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "일본": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "김어준": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "성심당": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "배치표": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "무명전설": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "조영수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "석유": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "현대엘리베이터": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "유성우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "이진우": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 20000
+    },
+    "포스코그룹": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "엔제리너스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "백화점": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "호랑이": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "데이비드 베이커": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "듄3": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "돔 경기장": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "부산 kcc 이지스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "카를로스 알카라스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "이스타항공": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "이상민 이혜영": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김혜경": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "저축은행": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 5000
+    },
+    "아파트": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "김영희": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "수도권 광역급행철도": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "하비에르 아기레": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "액화천연가스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "너구리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "압구정현대3차아파트": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "정읍시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "금융감독원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "공공기관": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "부모": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 5000
+    },
+    "이화영": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "lck 어워즈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "서초구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "스마일게이트": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "산트 안드레우 대 발렌시아": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "맨체스터 유나이티드 fc": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "liverpool vs bournemouth": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "황희찬": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "두산에너빌리티": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "미스터트롯4": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "오현규": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "지로나 대 알라베스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "방어": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "lg 트윈스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "mbk 파트너스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "지방이전": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "손새은": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "택시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "hậu hoàng": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "제프 베이조스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "포항시": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "제네시스 g80": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "순찰": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "앤트로픽": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "주식시장": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "2030 년 fifa 월드컵": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "김지민": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "노원구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "종정": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "우리 은행 해킹": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "ngân hàng": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "전 청조": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "김도영": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "혼인": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "김우석": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "마이크론 실적발표": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "연구": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "압구정동": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "편의점": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "노무현": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "stray kids skz-replay 2026 pt.2": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "스타필드 빌리지 청주": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "정동원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "토마스 프랑크": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "대진연": {
+      "days": 3,
+      "count": 3,
+      "maxTraffic": 2000
+    },
+    "스팀 겨울할인": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "운세": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "s&p 500": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "고소영": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "벼": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "vix": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "real ávila พบ เรอัลมาดริด": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "비서": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "유재석": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "mu": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "정은채": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "nepal vs namibia": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "이준호": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "홍창기 보상 선수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "한우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "선수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "대한민국 대통령": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "모로코": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "서울대학교 관악캠퍼스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "천천히 강렬하게": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "남희석": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "임은정": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "가요대축제": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "2호선": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "토지거래허가제": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "백정현": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "설날": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "이청아": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "소방서": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "아들": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "김포시": {
+      "days": 2,
+      "count": 3,
+      "maxTraffic": 500
+    },
+    "gta": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 100
+    },
+    "roblox replay": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 100
+    },
+    "해병대 교육훈련단": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "이하늬": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "일본 지진": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "경상북도": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "보그": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "트럼프": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "바이에른 대 베르더": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "프로시노네 대 라치오": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "라치오": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "황인범": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "앤트로픽 주가": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "kt": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "2025 kbs 연예대상": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "한국배구연맹": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "이현중": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "한미약품": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "매일경제신문": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "안재현": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "연금": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "경기남부": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "나성범": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "정동윤": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "위조": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "유격수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "mls": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "테라노스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "배두나": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "수원발 ktx": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "차승원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "김민석": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "이선민": {
+      "days": 2,
+      "count": 3,
+      "maxTraffic": 200
+    },
+    "장재인": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "김정현 아나운서": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "구성환": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "민혜연": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "sri lanka national cricket team vs india national cricket team match scorecard": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "sri lanka vs india": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 2000
+    },
+    "리센느": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "수원 kt 대 창원 lg": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "레버쿠젠 대 아인트라흐트": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "엄지성": {
+      "days": 2,
+      "count": 3,
+      "maxTraffic": 200
+    },
+    "남현희": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "이영애": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "노리치 시티 대 울브스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "듄: 파트 3": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "맨 시티 대 헐 시티": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "아우크스부르크 대 파더보른": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "국가교육위원회": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "아옳이": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "ลิเวอร์พูล พบ สเปอร์ส": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "liverpool vs spurs": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "티비": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "리버풀 대 토트넘": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 20000
+    },
+    "밀란 대 코모": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "브렌트퍼드 fc 대 뉴캐슬": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "리즈 유나이티드 대 풀럼": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "엔비디아": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "유럽 의회": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "김혜윤": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "롯데 자이언츠": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "왕즈이": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "ลำดับของ ลิเวอร์พูล พบ สเปอร์ส": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "마인츠 05 대 1. fc 쾰른": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "1255회 로또 1등 당첨 번호와 자동·수동 당첨자 현황 및 1등 배출점 정보 알려줘": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "부동산": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "라이언 와이스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "스포츠조선": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김예건": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "박지성": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "윤석화": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "아틀레티코 마드리드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "키움 히어로즈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "lg에너지솔루션": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "김길리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "경마": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "고양 소노 대 서울 sk": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "비트코인": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "추방": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "kbo 리그": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "실업": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "강원 fc": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "황우여": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "규제 완화": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "jersey vs italy": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "이병태": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "피의자": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "dk": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "맨유 아스날": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "브라이턴 대 입스위치": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "레이더": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "파리바게뜨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "선덜랜드 대 크리스털 팰리스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "노팅엄 포레스트 대 에버턴": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "배달": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "pl": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "맨유": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 2000
+    },
+    "숲": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 2000
+    },
+    "อาร์เซนอล พบ แมนยู": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "arsenal đấu với man utd": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "al-nassr vs al kholood": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "우니온 베를린 대 호펜하임": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "celta vs atlético": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "arsenal vs man utd": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "삼성e&a": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "배당": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "klasemen arsenal vs manchester united f.c.": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "사랑이 온다": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "자산": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "해운대구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "환희": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "한남더힐아파트": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "로베르트 레반도프스키": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "레알마드리드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "조원태": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "제네시스 gv90": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "총학생회": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "한국산업인력공단": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "인터엑스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "안랩": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "민생지원금": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "중국": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "장동주": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "수사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "권력 남용": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "이더 리움": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "퇴직금": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "일론 머스크": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "태양광 발전": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "트레이드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "핵연료": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "도미닉 솔란케": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "시장": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "버거킹": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "엘리자베스 올슨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "해커": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "골드만삭스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "김연아": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 1000
+    },
+    "이시아": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "오영준": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "홍원식": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "샬럿 대 필라데피아": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "fc 파말리카오 대 fc 포르투": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "동지날": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "애덤 백": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "아리엘 후라도": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "에일리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "군산시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "랜스 헨릭슨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "골프장": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "이승환": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "여자 야구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "lig 디펜스&에어로스페이스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "삼성 엑시노스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "종합병원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "공원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "장동혁": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "다산정약용함": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김민우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "두번째 시그널": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "이차 전지": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "강원랜드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "자동차": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "지휘관": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "hlb이노베이션": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "송지효": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "정유미": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "부천 하나은행": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "중앙일보": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "인테르 대 라치오": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "황성빈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "x": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "정청래": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "서영교": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "푸바오": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "국내총생산": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "청주": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "성리": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "히샬리송": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "앤 트로픽": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "엠디에스코리아": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "추경호": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "의용소방대": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "영화": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "공공기관 지방이전": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "재건축": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "정미애": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "닛케이 평균주가": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 100
+    },
+    "hd현대중공업": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "강동윤": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "이부진": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "chuyển khoản": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "대통령": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "충남 혁신 도시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "김수현": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "그랜드 테프트 오토 vi": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "김희애": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "항공 승무원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "허경영": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "보육": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "배구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "수지": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "pce": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "유기 발광 다이오드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "유진 박": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "서현숙": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "al-ahli vs al-nassr": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "al nassr": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "국가보안법 폐지": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "알아흘리 사우디 대 알나스르": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "고려대": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "연세대": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "심형탁": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "신유빈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "디즈니": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "제논": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "하나은행": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김민수": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 1000
+    },
+    "인천국제공항": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "루닛": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "배재대": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "중앙대": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "크리스마스 캐롤": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "netflix": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "울진군": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "전국노래자랑": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "권고": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "여수시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "스파이더맨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "패션": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "스테픈 커리": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "조석래": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "성시경 사랑이 눈에 보이는 것보다 가까이 있음": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "서장훈": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 2000
+    },
+    "유럽 중앙은행": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 500
+    },
+    "중소벤처기업진흥공단": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 100
+    },
+    "이상민": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "india national cricket team vs sri lanka national cricket team match scorecard": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "나홀로집에2": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "단발": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "india vs sri lanka": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "roblox": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "피파온라인4": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "엘레나 리바키나": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "천천히 강렬하게 파트3": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "에어버스 a321neo": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "연차": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "안민석": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "매일경제": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김민재": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "소방청": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "관세사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "최홍만": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "소방방재신문": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "의료": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "기장군": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "관세청": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "세종역": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "노화": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "조희대 대법원장 탄핵소추": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "외야수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "당구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "xrp 레저": {
+      "days": 2,
+      "count": 2,
+      "maxTraffic": 2000
+    },
+    "이자": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "대한민국": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "임혜인": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "천천히 강렬 하게": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "배준호": {
+      "days": 1,
+      "count": 2,
+      "maxTraffic": 200
+    },
+    "시가총액": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "너의 그라운드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "성시경": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "미디어오늘": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "전북 현대 모터스 fc": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "재난지원금": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "nba": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "뉴욕 대 샌안토니오": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "삼성전기": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "리사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "용인서울고속도로": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "제주도 날씨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "정철원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "음악회": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "야구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "대한민국 축구 국가대표팀": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "대전광역시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "인공지능": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "신동엽": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "수원 kt 대 부산 kcc": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "미확인비행체": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "필리버스터": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "소비": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "박충권": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "양지원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "영공": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "한화시스템": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "토트넘 대 본머스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "죽음": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "pss vs persija jakarta": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "승무원": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "แอสตันวิลลา พบ ลีดส์": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "kbs 연예대상": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "kbs": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "明天的天氣": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "면세점": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "로또1256": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "hull vs liverpool": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "에버튼 대 선덜랜드 순위": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "헐 시티 대 리버풀": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "레스터 시티 대 afc 윔블던": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "기사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "웨스트 햄 대 노리치 시티": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "군함": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "임종훈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "셀틱 대 머더웰": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "증여": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "天气": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "天気": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "예금": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "김영철": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "นิวคาสเซิล พบ แมนซิตี": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "newcastle đấu với man city": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "인도": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "배우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "배윤정": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "로버트 다우니 주니어": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "네이버클라우드": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "보일러": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "트와이스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "하계 올림픽 탁구 혼합 복식": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "폭음": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "박정우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "sll": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "역주행": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "제설": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "종이팩": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "독재": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "이대호": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "노무라 증권": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "완주군": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "윤태화": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "맨유 대 노팅엄 포레스트": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "알나스르 대 알와슬": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "coventry city vs chelsea": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "첼시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "제니": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "청담동": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "김지영": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "coventry vs chelsea": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "ลำดับของ แมนยู พบ ฟอเรสต์": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "palace vs arsenal": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "프리미어리그": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "크리스털 팰리스 대 아스널": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "코번트리 시티 fc 대 첼시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "알나스르": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "굴": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "man utd đấu với nottm forest": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "뉴데일리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "장례": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "구제역": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "관광객": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "투자": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "삼성증권": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "갑질": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "유학생": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "대구날씨": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "권상우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "권력 분립": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "황연주": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "방탄소년단": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "이해욱": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "sk그룹": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "더 시즌즈 - 성시경의 고막남친": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "bbc": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "미국 쿠바": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 10000
+    },
+    "cuba": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "사미자": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "전라남도": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "롯데그룹": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "삼성": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "옥주현": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "달 착륙": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "카카오": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "화사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "에이티즈": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "서울 이랜드 fc": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "손범수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "셀트리온": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "포스텍": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "투자 전략": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "팔당대교": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "서울시교육청": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "추미애": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "재산세": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "방학": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "송가인": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "북대서양 조약 기구": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "장봉도": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "마이클 버리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "탄핵": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "대한민��� 청와대": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "은행": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "코스피": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "국민건강보험공단": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "설현": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "ai": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "종합 부동산 세": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "김진수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "감염": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "우물": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "영덕군청": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "장동민": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "피싱": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "앤서니 데이비스": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "화재": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "everton vs man city standings": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "나스닥 지수": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "래미안원베일리": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "간호사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "skhy": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "강혜연": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "출연료": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "lakers vs rockets": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "나주시": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "2026 mbc 방송연예대상": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 5000
+    },
+    "동해선": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "한서희": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "과징금": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "박건우": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "판결": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 500
+    },
+    "exo": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "한양증권": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "고독사": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "lck": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "지석진": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "비상식량": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "혈당": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 2000
+    },
+    "김신영": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 200
+    },
+    "노바크 조코비치": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    },
+    "디플러스기아": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 1000
+    },
+    "mbc 연기대상": {
+      "days": 1,
+      "count": 1,
+      "maxTraffic": 100
+    }
+  }
+}
