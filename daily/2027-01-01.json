@@ -2,10 +2,10 @@
   "date": "2027-01-01",
   "keywords": {
     "new year's day": {
-      "count": 1,
-      "maxTraffic": 1000,
+      "count": 2,
+      "maxTraffic": 2000,
       "firstSeen": "2027-01-01T02:44:00+09:00",
-      "lastSeen": "2027-01-01T02:44:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
       "news": [
         {
           "title": "What's open and closed on New Year's Eve and New Year's Day 2027 in CT",
@@ -23,6 +23,18 @@
           "title": "Connecticut Sets New Year Holiday Hours for Businesses and Services",
           "url": "https://beritajejaring.co.id/en/connecticut-new-year-holiday-hours",
           "source": "BeritaJejaring.co.id",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "What stores close early on New Year’s Eve? Who’s open on New Year’s Day? - WBBH",
+          "url": "https://www.gulfcoastnewsnow.com/article/businesses-closed-new-years-day-eve-walmart-hours/74822994",
+          "source": "Gulf Coast News and Weather",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Three US grocery store chains to close for New Year’s Day",
+          "url": "https://www.independent.co.uk/bulletin/lifestyle/trader-joes-costco-aldi-store-closures-new-years-day-b3110803.html",
+          "source": "The Independent",
           "date": "2026-12-31"
         }
       ]
@@ -238,6 +250,240 @@
           "title": "황정음, 두 아들 키우다 빠진 살…그 두 아들과 네 끼 먹고 다시 찌웠다",
           "url": "https://www.mk.co.kr/news/entertain/12246625",
           "source": "매일경제",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "이경실": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "이경실, '코 성형' 전 사진 보니..확 달라진 분위기 \"콧방울 달라\"",
+          "url": "https://www.sportschosun.com/entertainment/2026-12-31/202612310100180600013664",
+          "source": "스포츠조선",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "이경실, 22세 코 성형 전 사진 공개… 이번엔 “광대를 좀 깎을까요?” 폭탄 발언",
+          "url": "https://www.bntnews.co.kr/article/view/bnt202612310229",
+          "source": "bnt뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "이경실, 코 성형했다…수술 전 20대 사진 쿨하게 공개 \"콧방울 달라\" (마이스킨)",
+          "url": "https://www.xportsnews.com/article/2234245",
+          "source": "엑스포츠뉴스",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "골프": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "'양처럼 세계 초원을 누빈다'…'양띠 골프스타'",
+          "url": "https://www.asiae.co.kr/article/2026123110324832121",
+          "source": "아시아경제",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "2026년 큰 성장, 2027년이 더 기대되는 '양띠 골퍼' 김민선7… \"내년 LPGA 데뷔, 더 과감하게 도전해보겠다\"",
+          "url": "https://www.smartbizn.com/news/articleView.html?idxno=163900",
+          "source": "스마트비즈",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "\"일단 부딪혀볼래요\" 닥공여왕의 LPGA 출사표",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=01118486648593456&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "한강 벨트": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "서울 아파트 전셋값, 98주만에 상승 멈춰… 매매가는 5주째 하락",
+          "url": "https://www.donga.com/news/Economy/article/all/20261231/135299793/2",
+          "source": "동아일보",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "8% 넘게 뛰고 하락세로 마감…올해 서울 집값 흐름 보니",
+          "url": "https://www.etoday.co.kr/news/view/2667424",
+          "source": "이투데이",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "서울 아파트값 5주째 하락…올해 누계는 8.55% 상승",
+          "url": "https://www.yna.co.kr/view/AKR20261231082000003",
+          "source": "연합뉴스",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "사직야구장": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "롯데 옮기면 프로야구 5개 팀이 돔 안방",
+          "url": "https://www.kookje.co.kr/news2011/asp/newsbody.asp?code=0300&key=20270101.22002010432",
+          "source": "국제신문",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "'프로야구·K팝' 열기 담을 돔구장‥부산·인천 낙점",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004557_37004.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "스포츠·공연 복합형 돔구장 건립 후보지, 부산·인천 선정",
+          "url": "https://www.korea.kr/news/policyNewsView.do?newsId=148979126&pWise=main&pWiseMain=A5",
+          "source": "대한민국 정책브리핑",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "추경호": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "李 \"기본소득 대상 영남이 적은 건 신청을 안 해서\"",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10004458_36911.html",
+          "source": "MBC 뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "李가 공유한 글 ‘팩트 착오’…추경호 “거짓 내용 확산 깊은 유감”",
+          "url": "https://www.donga.com/news/Politics/article/all/20261231/135297670/1",
+          "source": "동아일보",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "대구시, 정부 공모 탈락에... \"자체 돔구장 건립하겠다\"",
+          "url": "https://www.chosun.com/national/national_general/2026/12/31/LKQ6PLV3HVANRNEJ2FUYVZ5Z7M/",
+          "source": "조선일보",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "원자력 잠수함": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "한국이 핵잠 연료 구할 방법도 모른다고?…우크라 매체가 ‘빼먹은 사실’ [밀리터리+]",
+          "url": "https://nownews.seoul.co.kr/news/newsView.php?id=20261231601010",
+          "source": "나우뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "李 “원잠 건조” 발언 이틀만에… 정부, ‘우라늄 덩어리’ 도입 추진",
+          "url": "https://www.chosun.com/politics/diplomacy-defense/2026/12/30/7KS7ZILQQRELXHFPQCRFGL5D5A/",
+          "source": "조선일보",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "정부 \"핵잠 연료 도입, 한미 별도협정 필요…美와 신속 협의\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261229098451504",
+          "source": "연합뉴스",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "국가유공자": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "속초시, 국가유공자 보훈수당 월 5만 원 인상…새해부터 지급",
+          "url": "https://www.g-enews.com/article/Society/2026/12/20261230090542813020ae620e86_1",
+          "source": "글로벌이코노믹",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "속초시, 보훈수당 3종 월 5만원 인상…유공자 예우 강화",
+          "url": "https://www.yna.co.kr/view/AKR20261230073700062",
+          "source": "연합뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "[화성소식]보훈명예수당 월 18만원으로 인상 등",
+          "url": "https://www.newsis.com/view/NISX20261228_0003925234",
+          "source": "뉴시스",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "장은실": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "[사진]장은실, '드레스에 숨긴 반전 근육'",
+          "url": "https://www.chosun.com/entertainments/entertain_photo/2026/12/30/MIYTGMLDMNSDANZUHBTDCYLBMY/",
+          "source": "조선일보",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "'골때녀' 소희, 상큼한 미소",
+          "url": "https://www.news1.kr/photos/8288867",
+          "source": "뉴스1",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "[포토] 포즈 취하는​​​​​​​ 동상이몽팀 (2026 SBS 연예대상 레드카펫)",
+          "url": "https://www.ajunews.com/view/20261230230451568",
+          "source": "아주경제",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "넥슨": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-01T08:15:00+09:00",
+      "lastSeen": "2027-01-01T08:15:00+09:00",
+      "news": [
+        {
+          "title": "넥슨·엔씨 새 판 짜는데…게임업계 전문경영인 체제 향배는?",
+          "url": "https://m.ddaily.co.kr/page/view/2026123108150889218",
+          "source": "디지털데일리",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "[2027 it피플] 강대현 ‘던파’ 살리기, 이승면 투자 재편… 시험대 오른 넥슨 투톱",
+          "url": "https://it.chosun.com/news/articleView.html?idxno=3000000004270",
+          "source": "IT조선",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "[기자25시] 게임업체 대표 교체의 영향력은?",
+          "url": "https://www.tgdaily.co.kr/news/articleView.html?idxno=408866",
+          "source": "더게임스",
           "date": "2026-12-31"
         }
       ]
