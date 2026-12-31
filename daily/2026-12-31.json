@@ -501,6 +501,266 @@
           "date": "2026-12-30"
         }
       ]
+    },
+    "이상일": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "용인시, 민선 9기 공약사업 206건 확정",
+          "url": "https://www.yna.co.kr/view/AKR20261231049700061",
+          "source": "연합뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "용인특례시, 민선 9기 공약사업 206건 실천계획 확정·공개",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340572",
+          "source": "인천일보",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "용인특례시, 공세탑실·풍1동 골목형상점가 지정…총 39곳으로 확대",
+          "url": "https://www.kyeonggi.com/article/20261229580185",
+          "source": "경기일보",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "굿파트너": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "'굿파트너2' 시청률 17.5%·화제성 1위 석권…시즌1 최고 기록까지 0.2%p, 13회 새해 첫날 방송",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=856283",
+          "source": "제민일보",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "장나라에 김혜윤 붙였더니…17.5% 찍고 20% 넘보는 韓 드라마",
+          "url": "https://www.mk.co.kr/news/culture/12246653",
+          "source": "매일경제",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "장나라, 박해진에 “그러다 골로 간다” 경고 (굿파트너2)",
+          "url": "https://sports.donga.com/ent/article/all/20261230/135289368/1",
+          "source": "스포츠동아",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "한경": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "'6월에 안 팔길 잘했다' 환호…1년새 408% 폭등한 회사",
+          "url": "https://www.hankyung.com/article/2026123018451",
+          "source": "한국경제",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "538% 수익 vs 98.5% 손실…올해 가장 많이 오른 주식은 대한광통신·안랩",
+          "url": "https://www.newspim.com/news/view/20261230001166",
+          "source": "뉴스핌",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "2026년 상승률 상위 10종목 : 광통신·전력·보안 강세",
+          "url": "https://contents.premium.naver.com/pokara/pokara61/contents/261231094810392cj",
+          "source": "네이버 프리미엄콘텐츠",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "북구": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "대구북구, 교통사고 잦은 교차로 4곳 개선…3.7억 투입",
+          "url": "https://www.newsis.com/view/NISX20261230_0003929495",
+          "source": "뉴시스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "대구 북구, 교통사고 잦은 교차로 손보고 도로 안전도 높였다",
+          "url": "https://www.pressian.com/pages/articles/2026123012134536704",
+          "source": "프레시안",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "대구광역시 북구, 북구청네거리 외 3개소 교통환경 대폭 개선… 구민 생활 속 안심 통행 기반 구축",
+          "url": "https://www.mhns.co.kr/news/articleView.html?idxno=774070",
+          "source": "더쎈뉴스",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "happy new year": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "Weekend Outlook: Happy New Year!",
+          "url": "https://www.iberkshires.com/story/84818/Weekend-Outlook-Happy-New-Year-.html",
+          "source": "iBerkshires.com",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "North Adams: Fresh Start theme planned for First Friday",
+          "url": "https://www.berkshireeagle.com/community-news/north-adams-fresh-start-theme-planned-for-first-friday/5707991",
+          "source": "Berkshire Eagle",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "Happy New Year? Why you feel sad on New Year's Eve",
+          "url": "https://www.usatoday.com/story/life/health-wellness/mental-health/why-do-i-feel-so-sad-on-new-years-eve/93024855007/",
+          "source": "USA Today",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "리그 오브 레전드 챔피언스 코리아": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "[단독] 디플러스 기아, 자체 매각 실패…LCK 매각 작업 돌입",
+          "url": "https://news.sbs.co.kr/news/endPage.do?news_id=N1008917140",
+          "source": "SBS 뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "2026 이스포츠 선수 간담회",
+          "url": "https://www.yna.co.kr/view/PYH20261230083400013",
+          "source": "연합뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "강유정, e스포츠 체불 논란에 \"전수조사 추진\"",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20261230234202xHQ",
+          "source": "연합뉴스TV",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "타일러 오스틴": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "'깜짝, 미국 복귀' 홈런타자 오스틴, 아시아 떠나 친정팀 양키스와 마이너 계약…우타자 1루 백업 기대",
+          "url": "https://www.chosun.com/sports/world-baseball/2026/12/31/G44DKOJSMEYDCOJUMY2WENDCGE/",
+          "source": "조선일보",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "데뷔전에서 저지와 백투백 홈런 때렸던 유망주, 친정 양키스 컴백",
+          "url": "https://www.mk.co.kr/news/sports/12245929",
+          "source": "매일경제",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "\"아시아 안 가요\" 깜짝뉴스, KBO행 그저 루머였다, 고환암 이겨낸 거포 친정 뉴욕 양키스 '전격 복귀'",
+          "url": "https://www.sportschosun.com/baseball/2026-12-30/202612300100173970012963",
+          "source": "스포츠조선",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "광주광역시": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "울산시, '고유가 피해지원금 집행' 우수기관에 선정",
+          "url": "https://www.yna.co.kr/view/AKR20261231026200057",
+          "source": "연합뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "장성군, 행안부 지역사랑상품권 운영 평가 ‘최우수’선정",
+          "url": "https://www.viva100.com/article/20261230500205",
+          "source": "브릿지경제",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "진천군, 민생경제 3개 분야 우수 평가…특교세 5억 원 확보",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797325",
+          "source": "국제뉴스",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "학생": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "한파 속 10시간 만에 5000명 모였다… 경상국립대도 대법원장 탄핵 규탄",
+          "url": "https://www.chosun.com/national/regional/2026/12/31/DFV6EZATJNDD3O2YR42V42WVDE/",
+          "source": "조선일보",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "전주대, '대법원장 탄핵반대' 결의…군산대·우석대는 무산(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261231001051055",
+          "source": "연합뉴스",
+          "date": "2026-12-31"
+        },
+        {
+          "title": "26세대, 그들이 분노하고 원하는 가치는",
+          "url": "https://www.newdaily.co.kr/site/data/html/2026/12/29/2026122950291.html",
+          "source": "뉴데일리",
+          "date": "2026-12-31"
+        }
+      ]
+    },
+    "총학생회": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2026-12-31T11:17:00+09:00",
+      "lastSeen": "2026-12-31T11:17:00+09:00",
+      "news": [
+        {
+          "title": "[사설] 제주대 학생들이 보여준 ‘진짜 탄핵’의 원칙",
+          "url": "https://www.chosun.com/opinion/editorial/2026/12/31/PYSO2V33MFEBDNUKNHDUPX5BRY/",
+          "source": "조선일보",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "제주대 총학생회장 탄핵됐다···조희대 탄핵 규탄 결의안에 ‘규탄’ 표현 뺐다가 역풍",
+          "url": "https://www.khan.co.kr/article/202612301000001",
+          "source": "경향신문",
+          "date": "2026-12-30"
+        },
+        {
+          "title": "[한라일보 저녁잇슈] 2026년 12월 30일 제주뉴스",
+          "url": "https://app.ihalla.com/article.php?aid=1798619368794554121",
+          "source": "한라일보",
+          "date": "2026-12-30"
+        }
+      ]
     }
   },
   "sections": {
@@ -1692,6 +1952,24 @@
         "url": "https://news.google.com/rss/articles/CBMijglBVV95cUxOX0dBTTlfZnpXMDlneEU1YVN1eWxGa0VQR1RCSWdrRi1PNFdkbkRYNzFxV1FWdkEtUHE4dGo0dE9YT0k3cGJoQmZGamNfZGZQbkVJazZReFF5d3ZjZkd0ODhzTXdYd04wdE1XWExkVjlZT2ZFRHk3UmtqT0RBU1lhX3dfb3hpUXJLYXRBQmNHcHI1d0tEQkpYNFdGZGJILU5FUExoazhNM2JDRHFFSUxCUUkyMVVUdEdudXB3cnhCNVd6QUY5STh2RFdLZWxkV3UwbmdhTWF4SGZlSGVhQ3BzRUtiVFpyZjVwVEJhNWtVcTh4YzlpeW9RYWFXRjhYaVloMHNvVVlfV0h2NEpxZTI1TzBWZ2JrWXg1cDNrRUVJQmpOYktpT1ZZU0RCcTkzUjQ3OUZ6Tm5pdklHS2Jjc0dDTUdQcnJtME1hOXdNc1QzNnpveDNRN1pDMk1QWDc4bXNmVVp1RjdFd0lFanNic3FPWmdnVW83b3ZLREJRNWplbXM1SFJtelRWTUF3R1lpdnV5cnkwNTRuWWN3SmM2X2tWUFdOSmtnWlJVaU5IaW5CWXh0MkhJaWJRbnl2aVFmZGQ1MVpqbzhENHRkWGtIa01LNm9kaXV6Sk94WF9vM21UZWIwZ0hGQUJNTXdGMXFzUy13XzEzRzFpbXAtMUtKbEJMZ1liTzNWNjVhMXg1NlNJR3dvcTZrWi04U1pSV3NJdHlxVUVDNVNwMjRkWmZ1MzM4Rk9LN3lkb0YxLURMWVJDRUVaSGpIcGZlemlLZ3pFV05WMXZncVk3elQtc3Y5dlpSY21jTE1BRHlTZ1BmcWhXTXBjQnc4YkVrS3dPSDFpOTluaGtRYS1WVGN0RmdLLTlBd0F3UmtuSGxRenBQWFd6ZTFjYnZpRWxid3JMcU9wbkVScDJPX2hJamdSc1MzTkp6aERkV0hEcHVQQkpqYTN4bERYVnBuVTA2RUxOelR2Rjd2QTdCa004cGtvU0l5ZVhoVmRwWUJLczNObFRuOGNQWXZFbno4Uk1sS1FGUnQ3ZERMZ1JCYVJSMEZsR1dveXZfZjVkOFh4ZE1UczRVUzRxRE5yZUhTZ0N0aTl1NmtralBBTTltRDBzdFNrNGRPUUZGcjdDWUF3VVRER25hbklIbjhxaW9FUkVhZlBWM3RqN1FURkt1YkFuTm1CdWdNNWFmZTlqNWdEMk9MdGlJRzJnU19MdzVJNzRxdWFBeW5jdmFVNVJBT20tai1hc014RzZGX3JkbHlFYjN3Z0IzYzhkTUlLM3N2MHBiek9OaW15RUtzdXlFVmtlVlZzX1N1OHVCMFRkZGFJZ0dzUnAwN1pvRHZ5Yk9ZZUtzM3dha2NnLU9ZejNtRmpFN0JKYUtJbklnZ0pad25qT3E5bG0yZjZFS3R0Y2tfNkdUcUdYYUJCRmZSdG5fXzVvbng2bHJfZGRfY2Qwa3JLdDZsNUU2X0d4LXdQTTdXLVJabm9ySUFqT0dKZl95Nk9iNVRDVnNna2J0ZlNFYnVEUHBiaEk0NTJGQVRsWW41dWx5NDlaeldKZw?oc=5",
         "source": "Goal.com",
         "date": "2026-12-28"
+      },
+      {
+        "title": "국내 축구 연봉 1위는 이승우 17억…대전, 연봉 최다 지출 구단",
+        "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE93NjB1R3RqYkhKNHpwSzBGYkpDalM4b1FnRkdkVVBBZTZ4S0lPNkR0NWNmcUE1X3VjcnphOVkxc1dSRkFsUkQ3MHFPV2F3OGxTZGxwSExIYjltQ1ZwNUdEaTZXbWI?oc=5",
+        "source": "한겨레",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "370억 폭풍 투자, 13년 ‘원클럽맨’ 계약은 아직…4년 전 FA 미아, 권희동은 어떤 대우 받을까",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9ZMXg3QjNJQXRJekNESzRJUXdDbVdNQXJmTjVSaVlSTHdWZ25OU3VEUk1QZTVuWFRDeTIzMUtXc3R0Qm9ISVJISktIcDEtYnBaTnlYY3NoUWR1ZlYtRmRZUDhJTE1ZM21QNWfSAW9BVV95cUxNZzVZcHNhWlZmR2VneU9wZmRrZVp1cjN0UzVLNWFfczJKUTVqbDN1ZnNuaU04aU93VnZGNGZMaEpTY2ZzV3hrTGJXY1BQV3c2aUFwVTlmejVfOVZDaGY3bkdXNzloRklZM1dfUF95c0U?oc=5",
+        "source": "머니투데이",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "'멀티골' 레인저스 김민수, 4경기 연속골…셀틱 양현준, PK 유도",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9NVXVTNm40X3VOaEhtaUFFdFlKcDhjQzJFX3ZMWW1HN282MVNwdkhHQkhCWUlCN1U2VUROTjdEWDJyek1JQ1hfMjBVemtvb2JhcDg1Qm5TOG5pcWNwaTlyaEpGaVhRcmliOUE?oc=5",
+        "source": "SBS 뉴스",
+        "date": "2026-12-30"
       }
     ]
   }
