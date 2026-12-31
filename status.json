@@ -1,7 +1,7 @@
 {
-  "lastRun": "2026-12-31T18:45:00+09:00",
-  "lastOk": "2026-12-31T18:45:00+09:00",
+  "lastRun": "2027-01-01T02:44:00+09:00",
+  "lastOk": "2027-01-01T02:44:00+09:00",
   "failStreak": 0,
-  "latestRaw": "raw/2026/12/31/1845.json",
+  "latestRaw": "raw/2027/01/01/0244.json",
   "lastWarning": "TECHNOLOGY: HTTP 429 https://news.google.com/rss/headlines/section/topic/TECHNOLOGY?hl=ko&gl=KR&ceid=KR:ko"
 }
