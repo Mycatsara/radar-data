@@ -690,6 +690,247 @@
           "date": "2027-01-01"
         }
       ]
+    },
+    "김인석": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "“증상도 없는데 내가 암이라고?”…개콘 출신 김인석도 걸린 ‘한국인 1위 암’ 정체 [헬시타임]",
+          "url": "https://www.sedaily.com/article/20133209",
+          "source": "서울경제",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "김인석, 29세에 갑상선암 진단…투병 사실 숨긴 이유는",
+          "url": "https://www.fnnews.com/news/202612311134173643",
+          "source": "파이낸셜뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "'안젤라 박과 이혼' 김인석, 29살에 갑상선암 수술까지…\"불만 있나\" 제작진도 ��랐던 투병 ('아침마당')",
+          "url": "https://www.chosun.com/entertainments/broadcast/2026/12/31/MNTDONDEGNSTOYJYMEZWIMZQMY/",
+          "source": "조선일보",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "폐수": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "용인반도체클러스터 공업용수 공급 개시…하루 최대 '26만5000톤'",
+          "url": "https://www.etnews.com/20270101000055",
+          "source": "전자신문",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "SK하이닉스 용인 팹에 용수 공급 시작…하루 최대 26만5000톤",
+          "url": "https://www.hankyung.com/article/2027010150437",
+          "source": "한국경제",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "왜 '용인' 인근서만 무리수와 편법이 끊이지 않을까",
+          "url": "https://www.ohmynews.com/NWS_Web/Series/series_premium_pg.aspx?CNTN_CD=A0003295766",
+          "source": "OhmyNews",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "김정은": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "北, 지대공미사일 공장 공개…김정은 \"탄도미사일 요격 성공\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20270101024151504",
+          "source": "연합뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "김정은, 새해 첫날 ’탄도미사일 요격’ 이례적 주장",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101194116Vaw",
+          "source": "연합뉴스TV",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "김정은, 중요 군수 공장 시찰‥\"탄도미사일 요격 성공\" 공개",
+          "url": "https://imnews.imbc.com/news/2027/politics/article/10004642_36911.html",
+          "source": "MBC 뉴스",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "전력": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "정부, 외국투자가를 위한 '데이터센터 투자 가이드북' 발간",
+          "url": "https://www.yna.co.kr/view/AKR20261230165600003",
+          "source": "연합뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "전력 부족에 ‘자가 발전’ 나선 빅테크…달라지는 전력주 지형도",
+          "url": "https://www.hankyung.com/article/202612313653i",
+          "source": "한국경제",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "[AI 고속도로] 데이터센터 전력 신청 12GW…실제 공급까지 얼마나 걸릴까",
+          "url": "https://zdnet.co.kr/view/?no=20261231080744",
+          "source": "지디넷코리아",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "송가인": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "싸이와 피네이션 식구들, 손글씨로 쓴 새해 다짐",
+          "url": "https://www.etnews.com/20270101000066",
+          "source": "전자신문",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "“행복하고 웃을 일만 가득하길” 임창정·송가인·코요태 등 신년 인사",
+          "url": "https://www.mk.co.kr/news/musics/12247755",
+          "source": "매일경제",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "큐브엔터 아티스트들, 2027년 새해 인사…새로운 도약 예고",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3798732",
+          "source": "국제뉴스",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "음악회": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "정미년, 1월 인천 문화나들이",
+          "url": "https://www.kihoilbo.co.kr/news/articleView.html?idxno=3045672",
+          "source": "기호일보",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "대전시향, 희망과 설렘의 새해 첫 무대 7일 신년음악회…",
+          "url": "http://breaknews.com/1266301",
+          "source": "브레이크뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "대전시립교향악단, ‘신년음악회’ 개최",
+          "url": "https://newsmeter.co.kr/article/1011316",
+          "source": "뉴스미터",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "최주환": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "의미심장한 인사말? 38세 베테랑, 팬들에게 고개 숙였다…\"어떤 시간이 기다릴지 모르지만\"",
+          "url": "https://www.spotvnews.co.kr/news/articleView.html?idxno=1028006",
+          "source": "SPOTV NEWS",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "[프로야구] 키움 \"최주환, 타팀 이적 의사 있던 것은 사실…재계약에 집중할 것\"",
+          "url": "https://www.newspim.com/news/view/20270101000191",
+          "source": "뉴스핌",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "“다가올 2027년에는 또 어떤 시간들이 기다리고 있을지 모르겠지만…” 8월 이후 1군에서 사라진 최주환의 먹먹한 연말 인사",
+          "url": "https://www.koreadaily.com/article/20261230141033749",
+          "source": "미주중앙일보",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "이투데이": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": []
+    },
+    "광주광역시": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "[전북의 창] 정읍사랑상품권 1,300억 원 발행…할인율 14%로 상향",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8753751",
+          "source": "KBS 뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "영월군, 지역사랑상품권 내년 충전 인센티브 12→14% 상향",
+          "url": "https://www.yna.co.kr/view/AKR20261231073800062",
+          "source": "연합뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "예천군, 2027년 예천사랑상품권 할인율 13%로 확대",
+          "url": "https://www.y-cnews.com/news/articleView.html?idxno=29166",
+          "source": "예천연합뉴스",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "레알 마드리드 cf": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T21:23:00+09:00",
+      "lastSeen": "2027-01-01T21:23:00+09:00",
+      "news": [
+        {
+          "title": "‘맨유와 공식 합의’ 레알 마드리드, 16세 유망주 JJ 가브리엘 영입",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856726",
+          "source": "제민일보",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "맨유가 6년간 키운 16세 축구 천재, 레알 마드리드가 품었다",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02056566648593456&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "[오피셜] 레알 마드리드, 맨유의 ‘1700억 유망주’ 품었다 “훌륭한 구단 간 관계를 통해 유소년팀 합류 허용...",
+          "url": "https://sports.khan.co.kr/article/202701010835003",
+          "source": "스포츠경향",
+          "date": "2027-01-01"
+        }
+      ]
     }
   },
   "sections": {
@@ -1869,6 +2110,36 @@
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zWExkVTEzNXg1WkhNVWJTb1ZQOXIyVVlRTDVnZm9KSDd4X0FqSUw1enp5cDVOSTY1U0JER3dFemRQU1RpelpwblYxS29ud2pKRVVtRGJ0bmpKN1pGOW9QSDRHUQ?oc=5",
         "source": "MHN스포츠",
         "date": "2026-12-31"
+      },
+      {
+        "title": "'6경기 6골' 김민수 몸값, 미친 듯이 치솟고 있다…스코틀랜드 기자 \"레인저스 역대 최고 이적료 가능\"",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBfTjZENGVGZm95OWNxbVJfQ2RZV1ExT2kwMWMzZzBqMW9nNm5kWE0zZVVCRUl3dC1rRDZFc1NuNEVySDBhUmEtbXowNFJFZ0dRSl9YaVF3WXEtMG9ZZFVkUDdSajVoeUF3RXfSAW9BVV95cUxONU50OVJFNUdFUzU4dXBsUXJEcGpxdEM3dnFfM1laNnNNMnJQYTE2TDhpRlJzU0NwZGNjS1VNRzVtYUVOOFRxcXhqU3hkeUp0bXhnRkJSMDhqclpBX0tIczJjdWNteWlfamh1VFlaRDQ?oc=5",
+        "source": "머니투데이",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "10년 만에 나란히 우승 놓친 '현대가'…벤투·포포비치로 명예 회복 도전",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVzU1VFdyQ291UE5zU2RueHYxRWdla0ZwejNiZzV2dkN0MHJZR2dGdlBMTVh4YlZseExBR3hsRi1oU1JnNUZGWlUyUkNPLTNWMDFYTQ?oc=5",
+        "source": "뉴스1",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[AI그래픽] 1일 KOVO GS칼텍스-SOOP전 기록, SOOP 블로킹 득점 14-7 압도",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE44UVZNaFhUYnMyUHR5TXVNZXI1eHZDT1RCelVNQk9TZmRFSERoV2p5OHRweUVNZEhLbE1wb19jZWl5MEl2WTZqU2JIeWxOckRDSEstYjJvdDl3Y2dY?oc=5",
+        "source": "뉴스핌",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "프로배구 대한항공, 새해 첫날 삼성화재 완파...SOOP, 창단 첫 2연승",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBFLVBCYTdrOG5sQ2dOUTJBazd2VFV4Qzc3NnVhOG12ZEo0MUVNTjJ4YnM4M0ItNjZHRFAzcEtwNXFpZlZKSmVXUzMtQ0NYbm5TSUFtSVBYQk1wYnpNWnc?oc=5",
+        "source": "YTN",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "여자농구 우리은행, 박지수 빠진 KB 잡고 공동 2위",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1wSzI1ZjhYcHQtSl9tZndkQXRyMW1YZXFlN3ptTmxZVF81VDF4V0x2ZkotaDdielVJLU1KcVY2eVA3dGl5dlhILXRicEZwdTlGQnpzUnJoQTBkR2fSAWBBVV95cUxOMHQ1OW9WVGFOM2MzZUJOd2ZrLXB4ZXVxUk9qLVdzaUFmNE5tVDg3bTFFX0VwWW9ENDc2Z3FoRlJ4b1JKR2M3aGtkZVJLOWlDZWZfQXJRTm5LYUpGTFJmeWc?oc=5",
+        "source": "연합뉴스",
+        "date": "2027-01-01"
       }
     ]
   }
