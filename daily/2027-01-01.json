@@ -487,6 +487,209 @@
           "date": "2026-12-31"
         }
       ]
+    },
+    "경북대학교 대구캠퍼스": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": []
+    },
+    "lpga": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": [
+        {
+          "title": "Jeeno Thitikul, Nelly Korda and the LPGA’s New Money Era",
+          "url": "https://sports.yahoo.com/golf/articles/jeeno-thitikul-nelly-korda-lpga-225639203.html",
+          "source": "Yahoo Sports",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "The race for this top LPGA money milestone has only just begun",
+          "url": "https://www.golfdigest.com/story/lpga-tour-prize-money-payouts-2026-how-much-every-player-made-earned",
+          "source": "Golf Digest",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "2026 LPGA Tour Money List: How Much Every Player Earned and Who Beat Nelly Korda for No. 1",
+          "url": "https://ziregolf.com/2026-lpga-tour-money-list/",
+          "source": "ziregolf.com",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "배현진": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": [
+        {
+          "title": "장동혁 \"징계소송, 대법 판단 받을 것…비대위 요구 근거 가져와야\"",
+          "url": "https://www.yna.co.kr/view/AKR20270101032700001",
+          "source": "연합뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "국힘, 배현진 ‘당원권 정지 무효’ 1심 판결에 항소",
+          "url": "https://www.donga.com/news/Politics/article/all/20261231/135298628/2",
+          "source": "동아��보",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "국힘, 배현진 징계 무효 1심 판결에 항소‥\"사법부 과도한 개입\"",
+          "url": "https://imnews.imbc.com/news/2026/politics/article/10004510_36911.html",
+          "source": "MBC 뉴스",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "폭설": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": [
+        {
+          "title": "[2026 EDITION – MOVIES] 11월 , 12월",
+          "url": "https://cine21.com/news/view/?mag_id=111575",
+          "source": "씨네21",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "2027년 1월 1일 뭐 볼까...김윤석·구교환 '폭설'부터 픽사 '소울'까지",
+          "url": "https://www.gukjenews.com/news/articleView.html?idxno=3797902",
+          "source": "국제뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "새해 첫날 ���팡플레이서 ‘폭설’…와우회원 3일 한정 이벤트",
+          "url": "https://www.jejutwn.com/news/article.html?no=466286",
+          "source": "제주교통복지신문",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "발전": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": [
+        {
+          "title": "신인천-개별요금, 부산-직도입…남부발전 LNG 새판 짰다",
+          "url": "https://www.electimes.com/news/articleView.html?idxno=376894",
+          "source": "전기신문",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "“전력공급 안정화 역할 기대”…남부발전, 대형 가스복합 2기 연료공급 전환",
+          "url": "https://www.mk.co.kr/news/business/12247633",
+          "source": "매일경제",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "부산복합 직도입·개별요금제…남부발전 3600㎿ 연료 조달 전환",
+          "url": "https://www.betanews.net/article/view/beta202701010020",
+          "source": "베타뉴스",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "장윤기": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": []
+    },
+    "채널a": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": []
+    },
+    "해양 오염": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": [
+        {
+          "title": "“닦아도 닦아도 안떨어져” 바다 덮친 기름에 제주 어민들 한숨",
+          "url": "https://www.donga.com/news/Society/article/all/20261231/135300723/2",
+          "source": "동아일보",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "[르포] \"다 굶겠어요\"…새해 밝았지만 기름 덮친 제주 어촌마을 시름",
+          "url": "https://www.yna.co.kr/view/AKR20270101033600056",
+          "source": "연합뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "치워도 치워도 밀려든다‥강풍에 방제 '난항'",
+          "url": "https://imnews.imbc.com/replay/2026/nwdesk/article/10004556_37004.html",
+          "source": "MBC 뉴스",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "조세": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": [
+        {
+          "title": "월세 공제 늘고 원천징수 줄고…새해 달라지는 세금",
+          "url": "https://www.yonhapnewstv.co.kr/news/MYH20270101062710aBd",
+          "source": "연합뉴스TV",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "[포토]수도권 집 팔고 지방 이사하면 양도소득세 최대 5억원 감면",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02952006645684096&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "[함영진의 부동산화수분] 새해 부동산 절세 키워드 ‘거주’…'양도세·종부세' 기준 바뀐다",
+          "url": "https://weekly.hankooki.com/news/articleView.html?idxno=7201163",
+          "source": "주간한국",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "김상환": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2027-01-01T12:56:00+09:00",
+      "lastSeen": "2027-01-01T12:56:00+09:00",
+      "news": [
+        {
+          "title": "‘조희대 탄핵’ 맡은 김상환 헌재소장 “첨예한 사건일수록 깊이 숙고”",
+          "url": "https://www.khan.co.kr/article/202612311200111",
+          "source": "경향신문",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "대법원장 권한대행 “사법부 초유 비상상황, 국민 신뢰 회복하겠다”… 헌재소장 ”사회적 갈등, 헌법 중요성 되새겨“",
+          "url": "https://news.jtbc.co.kr/article/NB12335674",
+          "source": "JTBC",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "헌법재판소장 \"헌법, 공통 약속·기준‥국민 신뢰, 가장 소중한 가치\"",
+          "url": "https://imnews.imbc.com/news/2026/society/article/10004413_36918.html",
+          "source": "MBC 뉴스",
+          "date": "2027-01-01"
+        }
+      ]
     }
   },
   "sections": {
@@ -1540,6 +1743,132 @@
         "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9CcXBHQnhiZm1RX0pJd0wtU3djS3VFb25BdDVDNlZER01qOS1zczlJM2YtNEhfeFpvVFBxNkhqUG8zMWxDV0ZLeDI4ODhiWnNDTFdjV0J2cUxYLVJ3Q2poMk1ZRF9YckNVUlE0Wg?oc=5",
         "source": "인천in 시민의 손으로 만드는 인터넷신문",
         "date": "2026-12-30"
+      },
+      {
+        "title": "'KBO MVP' 김도영부터 배준호·황유민까지…2027년 빛낼 양띠 스타는",
+        "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1WcG1Vclo0NERJcmNaUDF6VElROVV5TTRXZ2NkYXJhcERJMDd4SzlmbHNJSHUwcTJqb1hLTVdjaE9lNkNXQVctb2RnMmZJZXRnODNUcWZqUQ?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "'K리그에 부는 외국인 감독 바람' 울산도 창단 44년 만에 첫 외국인 사령탑 선임…호주 대표팀 이끈 포포비치 지휘봉 잡았다",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE84X2N6U3lhVzBVM1V3RWxEQTdUYS1BbjU1VDZfaDJKdHZ6cTNTUy1SclVpQlRoUXA0RU9HTUgxVE94bWZEbC1XZ0RJOFlKaE4xSDRTX3pKM0lCbkpIekZGck1LYk10RlNBcHfSAW9BVV95cUxNUTJkblVyMGpGY25EcWZreUxkUVl6eFdUNzJFMlJLdUkxN2hkTHUzeVYzTlE3X0lHTWJ0MmQ0el9oU2tkWUcyRE0zR3UtU2VZazFCdmVkRE9TN3dBLUVaVXFnNkJZcUJJcnJxR1pwZ2c?oc=5",
+        "source": "머니투데이",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "'와우!' 김민수, 몸값 422억 원까지 치솟나?'…레인저스 역대 최고 이적료 기록 깰 재능, 스코틀랜드 현지 기자 파격 전망",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNMDlNYy1oa0lGZmpSZ21lQzlEdXhoZ1VmSEJ1VTNyNHhwdVVxSDhxaDJVUTNpOFFvd2JDemRsYjlJUTRmYjZLeUxDcWdMWjF2RV9BY3ZReFhZNlY3YU5hdThFRWdvbEZURHVrZkUtbHNjRXNDbDVuWkdCa0VTRTg4WE13WdIBlwFBVV95cUxOcDNBT3d1Qml5ZGMwVXhWaTRIUEt1SGI3RjAyU0xXOEp5UjRiZ0sxWURMSjhvYmg2dFNPdEtSQW9hQVdiNllTWkVPcGY3VFJZVjVDdXhhbmFhVm5NUEg2SUQtTGJ0MnBYRTA2M0htMnBVRHJKbGFCZHBwN1BNcGp2X1lMS2RfMDNYRFgwaG9Eenk0UV9RZ3N3?oc=5",
+        "source": "Chosunbiz",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "이용수 축구협회장 직무대행 “신뢰 회복·공정한 차기 선거 진행”",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBfN09XaDFSUmgyQ3BlclJISmZqQWllcVliMFRKSks3VzNtdTFNWnBSMTJkM2JFLTc3d0RkRHlRYlR2eFM4VGVxbzBYUTFmUkJid1g1X2Jub25mOFdYTlFodS1ueG1RQQ?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "2027년에도 태극전사는 달린다…진천의 새벽 깨우는 국가대표들",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE96Rm9qVTdWRy1TdmpkLTFqd3dMd1I2STJtUmtvUUh3Q3lMRnRrRThFY3dkWExReVRraER2R2RpOVhRSDROYnNNNXhOM1hQRl9Gb0JmTjZfdHFDTk3SAWBBVV95cUxQS0FYbE9HR21MR0V2UXprc0ZMLVJmZVp4SlBSQnBwQm4xblUzOGFNZjV6TGpYZHpIZnlKVmxyX0ZxTkZuQ3c2QVF3alE0TXFzQ084ZGpGS1NBVHlIY1lVZDU?oc=5",
+        "source": "연합뉴스",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "16년 만 존속 위기 맞은 광주FC…부실 경영·경질 파동에 쇄신 시험대",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1FSzRxYmw2NUZfYXN0cGhzRGdFSW93THBxZVFCVHpRNkxjZURKeWNfTGVBS3NraXotaXluVzBQTjNhQnNDQ21GaXM1Y0l3Y0FNbEJwZTRkYUpHcXF6Q0R2QWYyQXB5TTA2Qk81N3lRVQ?oc=5",
+        "source": "전남일보|진일보",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "K리그1 강원, 크로아티아 장신 수비수 마트코 영입",
+        "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nR2YtSnVNVmpZckJEQU5rMnVZYnJ4S3pkNDRCSTl5aVVPQWpNdnBRaHRhR1NtMjQ0ZlBpVm1zMkhreE9TME44dFdSdjgyVnBiZnE4Z3pwbXpZNzFTQ2c?oc=5",
+        "source": "YTN",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "‘임시’ 꼬리표 뗀 모레노 축구 대표팀 감독 “새해 기쁨 가득하길”",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1rN2lPZE9mSTZTSTBmSEoyVXY3ZlRjTS1vUTJjNFIyZUc3cDZKS0ZBbkhkWHVPcXFndmVYMHNPWDJGMFZONF9vTTRKbGVnRFFSSkI1MkFZX053b1JjLW1FdkxMcXpXTzNmcWtqa09CcV9YYkla0gFmQVVfeXFMT0N6Z2pERFo4cWNsMm9zenM4NzFtY0RzNHkyVmIyN2pKSm5qQW14eE5OOTk2cHFDeG42MGpKMmVLWmtkdmpPVFBnaXZzbjFYc3hKQ2pXTkJHb0diZzE0cmZrMjdTRW5n?oc=5",
+        "source": "동아일보",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "한국 야구, 2026년 WBSC 세계랭킹 5위…일본 1위 수성",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9BNzFLNnNlalFhbjJGcjI4MVZGMVpId3J0WG9qcjRLRlR6Yy0yVEJVeldTZ2kwaFhMc0dOb045TEJwc0d2OHlUNS1XSlVtSFVFbGpxYzlfOGNpSDBGRTFQWEFjUm90Zw?oc=5",
+        "source": "KBS 뉴스",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[2026 연말 결산④] 쿨링 브레이크·폭염중단·시스템 먹통…기후변화, 스포츠도 멈췄다",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5vaGVQeTMteHVkcHN3ZmV6MFQ0U0NpNEVfYWk5djljQ3hwQkxQb2tmVEViX3NiODdUVjRXU0QtaXJiSDZqeGVvOHk5RGZkcngwTkdGZm05RTJxZzFy?oc=5",
+        "source": "뉴스핌",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "[뒷북STAT] ‘이정현과 3R MVP 경쟁’ 이주영, KBL 최초 3점슛 기록 도전 중",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5aM2w2RmhHVUZOQ0lhTGpwOUpWQ3RiNFhsdjUySE9UTk9OV2RCZ1M3b2xuN0w2c0Z0VnFHOV9XSjFWa0dqbWltdGxiNy1YY3dvclZtbm1QdGlFYUlJYkE4My0wdVdXTzVXMWdWMU0tc0tMYXNzNnRn?oc=5",
+        "source": "점프볼",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "'1위' 한국전력이 잘 나가는 이유, 벤치를 보면 알 수 있다",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE4xbXhzcWc1REkxSXhPUzRwREpSOHppR0JRbjVPam84ZUUzTzJhd1I5Y3VLWUVOYXB5Q1JoSlUxLTdjZTJ1S0Zoc01FaThiOUk1ZUo0VWdiaUxoUQ?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "윤영달 PBA 총재 “새해 12개팀 체제 기반 마련하겠다”",
+        "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFA1am1DRFhtYUJlSmR2ZDg5WGo5Wkd2VW1JczZiZEs1MVpNdHhJU3FMdzVkZ1p6dDZrLURELWJ6cnpfWjVkZm5mXzg4QkFTY1JEVzdsUXhQWncxNllhdTAzMlRhTkxaT3hhbnhYVGJqRQ?oc=5",
+        "source": "한겨레",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "K리그1 챔피언 서울, 강원서 뛴 198㎝ 수비수 박호영 영입",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5jNHAtQzVDallLVjJEZENQbEE4cGxrMXN3MVZfRXJHM3Z5OWItdEJQelAycXJTQ2VDWFliLVl0SnhmSG0yWkJVSm9EYW10OFBaZDB0X1o1RHhWQ3PSAWBBVV95cUxOVTQ3UjE5Q2NrMmp4X2VwOHlPZTlONHhwbkQxTHpyQ1JiVU12ZUJtdU1FM2V3RkUxQTFraGEwaDgySXMtVE5aaDRMT1RGYkV5d1NYZ2FjMHpNbXFsU1hlUUQ?oc=5",
+        "source": "연합뉴스",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[프로축구] 수원 삼성, 국가대표 미드필더 박태준 영입…이정효 감독과 재회",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1EclUxdDBoQ3d2SnQ4aUxvWXQ3RElQRHlxTW11OVMwNmotejI2R0FES1czNlNROFRtNHQ2T2kxOXlBTHYxdVZrYnMyWVRIdGhGUk5Hd0Y5ZHlNbVVo?oc=5",
+        "source": "뉴스핌",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "[오피셜]대반전 '공식발표' 나왔다! 맨유 '추락한 에이스' 마커스 래시포드 54% 압도적 지지…선덜랜드전 팬이 뽑은 '최우수 선수' 선정",
+        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1tT3ZVako1TmZMZTdYdTBBVzlQRHdnY2d0c3FLX3l0amFEQXVMUS1QTTJ3Mjh6WFNwWmFmM2RUYVFac0trcXp1S1g2dXpOX2F6bWhnTlRTZFBERWY3bkJvVnVxNG5iMlQ1dENGczZTMFV2OXZLdUFQRnlhVDA5Zw?oc=5",
+        "source": "스포츠조선",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "현대캐피탈 2위 도약·도로공사 5연승…올해 마지막 V리그서 웃었다(종합)",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5ReWQ1QUhZV3B2dkI1WHZwcG1NQjQzZTVjcTBEZFdWVS1TQ2lvSl9BVi1aZEQtbzBaOEluU0c4YXhGOVo1WHNPVzFXQ09LeG9XSlFpYkFMYmlwUQ?oc=5",
+        "source": "뉴스1",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "여자 축구 ‘황금 세대’ 떴다… “브라질 월드컵에서 일 낼게요”",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSnJyNWpyaTBCRmdKemVzWGYxYVFRLThCemlFV3pVbDd0b1A1MHlDX2pjbmpaaWxSY1dZYjllQ0U2dEJUZ0JwWURJRXRaWXh6cmUzRzJSZXE2T0lDT1QzU1dRTkt3cUFVdmNod1BmWVV5Z2tVdUs4TVZuSGpaVWJEZ0FTQQ?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "'전 세계에서 안세영이 유일하다' BWF 선정 '불멸의 명장면' 10개 중 혼자 2개 독식...상대는 모두 日 야마구치",
+        "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOZHJINWpzZFNRMGF5UGlWUzV4VTNrbTZSUWx2a3VqMXhVbERKZWxWMERMRko2TUtMV3BZRUowR0U5a21UNHlreGlhcU4yRzVxSVlNS3lhYVFLaWFDM05sdUdhT2dTZE5YWkc0eTRpcTJQemF5UjMycW41YTBXVmRGUklpUmE4OEpPVk9v?oc=5",
+        "source": "조선일보",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "[오피셜] ‘17년 커리어 굿바이’ 현역은퇴 발표…기성용과 함께 ‘올림픽 동메달’ 역사 썼던 김보경 “내 마지막 팀 안양, 오래오래 기억할 것 같다”",
+        "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE92ZGNHc1V5WFIzZVdwSWpMNVRjN2ZZb3JUU0RzM2lienFXelFDTTZFQzFIVlVNRnMyZVllSDdOZlQxV2IxUFAxR0JhMERFUFFlMzNCWjY1bXpsNTN1WEVfcUtVSFB6dGhMZnZ0ZUhCVVM?oc=5",
+        "source": "SPOTV NEWS",
+        "date": "2026-12-30"
+      },
+      {
+        "title": "역대급으로 재미 없던 한국시리즈?…어쩌죠, 삼성 야구는 좀 더 재미없어질 예정입니다만",
+        "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zWExkVTEzNXg1WkhNVWJTb1ZQOXIyVVlRTDVnZm9KSDd4X0FqSUw1enp5cDVOSTY1U0JER3dFemRQU1RpelpwblYxS29ud2pKRVVtRGJ0bmpKN1pGOW9QSDRHUQ?oc=5",
+        "source": "MHN스포츠",
+        "date": "2026-12-31"
       }
     ]
   }
