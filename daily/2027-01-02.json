@@ -520,6 +520,228 @@
           "date": "2027-01-01"
         }
       ]
+    },
+    "주식": {
+      "count": 1,
+      "maxTraffic": 5000,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": [
+        {
+          "title": "1억 넣었으면 6억 됐다…‘삼전닉스’ 출렁일 때 500% 넘게 뛴 ‘숨은 주도주’",
+          "url": "https://www.kyeonggi.com/article/20270102580069",
+          "source": "경기일보",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "“삼전닉스 반토막 날 때 7배 뛰었다”…AI가 바꾼 증시 주인공",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=04309926645684096&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "1억이 5억 됐다…가장 많이 뛴 주식, 반도체 아닌 이것[김근희의 증시랩업]",
+          "url": "https://www.mt.co.kr/stock/2027/01/02/2026123115492646063",
+          "source": "머니투데이",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "대구신문": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": []
+    },
+    "구미경찰서": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": [
+        {
+          "title": "상주경찰서 중앙지구대, '2026 베스트 지역경찰관서' 선정",
+          "url": "https://daily.hankooki.com/news/articleView.html?idxno=1440294",
+          "source": "데일리한국",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "고령경찰서 대가야지구대, 경북경찰청 베스트 지역관서 선정",
+          "url": "https://www.kbsm.net/news/view.php?idx=548226",
+          "source": "경북신문",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "제천서 청전지구대, 충북 ‘으뜸 지역경찰관서’ 1위... 개인도 1위",
+          "url": "https://www.chungnamilbo.co.kr/news/articleView.html?idxno=929322",
+          "source": "충남일보",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "포항시": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": [
+        {
+          "title": "새해 첫날 제주에 강풍·폭설…항공편 결항·어선 화재도(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20270101038451056",
+          "source": "연합뉴스",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "포항시, 강풍·한파 속 호미곶 해맞이 안전관리 총력···1만8천여 명 방문",
+          "url": "https://www.dtnews24.com/news/articleView.html?idxno=819192",
+          "source": "디트NEWS24",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "대설특보 속 첫 해돋이‥이 시각 성산일출봉",
+          "url": "https://imnews.imbc.com/replay/2027/nwtoday/article/10004617_37012.html",
+          "source": "MBC 뉴스",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "입양": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": [
+        {
+          "title": "보호소 입양견 만남 공간은 통행 많은 곳 피해야",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=435728",
+          "source": "비건뉴스",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "고양이 두 마리 입양 전 보호소에서 볼 친밀 행동",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=432335",
+          "source": "비건뉴스",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "“누구와 자주 비빌까?” 다묘 가정 고양이 관계 기록법",
+          "url": "https://www.vegannews.co.kr/news/article.html?no=432438",
+          "source": "비건뉴스",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "충남 아산 fc": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": [
+        {
+          "title": "변성환 감독 손 잡고 출항 준비하는 충남아산…코칭·지원스태프 구성 완료 “자부심 느낄 수 있는 팀 만들겠다”",
+          "url": "https://www.sportsworldi.com/newsView/20270101507109",
+          "source": "스포츠월드",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "[오피셜] 충남아산에 ‘천군만마가 돌아왔다...이은범 군 전역-김정현 임대 복귀",
+          "url": "https://www.interfootball.co.kr/news/articleView.html?idxno=701977",
+          "source": "인터풋볼",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "충남아산FC, 변성환호 코칭스태프 구성 완료…���도용·이상용 코치 등 합류",
+          "url": "https://m.news.nate.com/view/20270101n11509?mid=s02&list=recent&cpcd=",
+          "source": "네이트",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "천마산": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": [
+        {
+          "title": "남양주 천마산서 해맞이 후 하산하던 10대 추락해 숨져",
+          "url": "https://www.yna.co.kr/view/AKR20270102009200060",
+          "source": "연합뉴스",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "천마산 사망 사고에도 ‘해맞이 기쁨’ 홍보글…최현덕 남양주시장 처신 논란",
+          "url": "https://www.incheonilbo.com/news/articleView.html?idxno=1340629",
+          "source": "인천일보",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "친구들과 새해 해돋이 보러간 고교생, 하산길에 50m 추락…발 헛디딘 듯",
+          "url": "https://www.donga.com/news/Society/article/all/20270102/135305080/1",
+          "source": "동아일보",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "나 혼자 산다": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": [
+        {
+          "title": "‘나 혼자 산다’ 이엘, 인왕산 새 보금자리 첫선…소탈한 매력에 시청률 8.2%",
+          "url": "https://www.jemin.com/news/articleView.html?idxno=856901",
+          "source": "제민일보",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "이엘, 고등학교 검정고시로 졸업 \"남들이 가지 않는 길을 가봐도 괜찮더라\" (나혼산)",
+          "url": "https://biz.chosun.com/entertainment/tv/2027/01/02/MY2TIYRTGAYTQNTFMYZGMNDBG4/",
+          "source": "Chosunbiz",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "\"이소라를 말해야 했는데..\" 김신영, 초보DJ 이엘 앞 '아찔' 실수담 오픈",
+          "url": "https://www.koreadaily.com/article/20270101071758282",
+          "source": "미주중앙일보",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "윤이나": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": [
+        {
+          "title": "프로골퍼 박성현, 팬카페와 동물보호단체에 2천500만원 기부",
+          "url": "https://www.yna.co.kr/view/AKR20261231084200007",
+          "source": "연합뉴스",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "박성현·윤이나, 팬들과 함께 연말 나눔 실천…동물 보호·소아환아 지원",
+          "url": "https://www.edaily.co.kr/News/Read?newsId=02817526645684096&mediaCodeNo=257",
+          "source": "이데일리",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "윤이나+'빛이나', 연세의료원 소아청소년 치료비 기탁...누적 기부금 1�� 넘겨",
+          "url": "https://www.g-enews.com/article/Sports/2027/01/202701011403522226daecd3dad5_1",
+          "source": "글로벌이코노믹",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "대구 한국가스공사 대 수원 kt": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2027-01-02T17:21:00+09:00",
+      "lastSeen": "2027-01-02T17:21:00+09:00",
+      "news": []
     }
   },
   "sections": {
@@ -1687,6 +1909,48 @@
         "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5QnFPZDJtb3o0eHZJdFc1UGwxaW9sTWZSQ2tGbzFTQW96T0JZemREdHdBRUZKWlJyOGRLbmFNWkpKZXJaM21ZbmtEMm0yNkpjWnNYUUhLMWpDSXJUNXBvc2lwNUwtT1ExZE1Z0gFvQVVfeXFMTWI2b0xxX1FEZzhYSWlOREJqQWlSZVdkNnN4eEFCOVZSRjJwTExTZFlFbHNCZVhJMFJ0bzZsWFQ3a1J4NWxNSWVTX2JYS3F3NzBYRGhxdVowcENGZnJvdW55QTI0a05WTHRUS3AyTlE4?oc=5",
         "source": "한스경제",
         "date": "2026-12-31"
+      },
+      {
+        "title": "스완지 엄지성, 정미년 ‘새해 첫 골’로 5연속 공격포인트",
+        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA4SnBFQ2VUamtiaWtaZ2NzVWJMWDh4c1ZJZnRKcjJod0wwNDFBdjl3YVFveFNkQ0lmS25XVWJoUFVDR1ljYkhpRDRFT2dWNjdGWTVsdENFcExtQ2ZBTm9Mb1pzeEtKdzZWZGo3bE9iajZvSndT0gFmQVVfeXFMTjZzekszREZKRURiblk2ckljWk1tWl94VmxFUTEtcGJTV01ubFNYbXdEYzJmcm9zZWZuWFpVRUJGU0JIVkd1MlFyNlczbjFEYWx4cWhraVpreUltbk1sQ1FDRUFnN193?oc=5",
+        "source": "동아일보",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "K리그1 강원, 부산서 뛴 미드필더 손휘·센터백 김동욱 영입(종합)",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBseG5kV0F3T1JyTDNJa0pCaTVNa0I2MVdmdjR4Sm92Ukw4dHN3S1BMVWVfYkhiMUFxNGJtWUgyaWhHaGRpZjl6THVIV1lQbVBkb2xGcG5XM1dDUVHSAWBBVV95cUxQbkhUM01qX3QtM2gtREtiSV9LYW5QM09nQTktdE4tYlkyMHFHS0o1VHMycER2QmRkMXNzbWlLdk4yMWEyaERxczdSbmVUXzFja2dWU0FqQU1KSUJ6UWZzM2U?oc=5",
+        "source": "연합뉴스",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "[현장 인터뷰] 승부처서 서브 에이스로 친정 울린 SOOP 유가람 \"한 번은 이기고 싶었다\"",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAwUkk0WDdrWEJSUmVOcG5pUjhOZ1RBaDBZMTVyZW1sRFZUcTZIcXR4SnJJU3BtbXg3aUxqMHJVVF95UzRfN3BIZmM4aldLaml3eHV5aC11OGtkemF4?oc=5",
+        "source": "뉴스핌",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "’42세’ 르브론 제임스, NBA 최고령 트리플더블",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1ReFBrWVRhTV9HQUtTZXNKSU5PYkJZbjlWbWNfS1N1TG5QdXB1VWRyS2JlbHZvWTNsbGJoWXVHZ2FTR0llbEJYdmVBdktEdDBJVk9QTTV0dmpMc2JkS01RYjFycjR4N2s?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "'슈퍼루키' 이주영, 종료 2초 전 위닝샷…가스공사 4연승 질주",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE10Q1hRaTBadzRQYmhva3hWLWVzcF9pTWxkY1k0VWtPS1VmX0c3QXljSmdKYTdWNDktdnFEZzU1Z3IzNWVvMkdlek1YMjdjWFRVMk82NDdlTjdtQQ?oc=5",
+        "source": "뉴스1",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "'K리그1 챔피언' FC서울, '환상적인 바이시클 킥' 이건희 영입으로 공격력 더 강해졌다",
+        "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQT2JUcDBCTmVzT0ZDQlZMelJOeVRpenhHQlJyUmgycWtSbFlrRDM0U3NHQnFSLUZEWklHZllGRWdDOHdvNmxZUDJjZFpDVzlZX1BtOEgtQzdYMFFiZjRORjdGdVhNNlFvWDhMRHA2TnFqeE9hakM0bXBmSGtadzZpa3RPWdIBlwFBVV95cUxNSXc3SXpoVk5VcHliMW1hRFNZSFJicVpYeW5xQkNnXzVvOE13ZzhKSTdfX09qVG5vU2lyTjhRRXFkWWcxQTBxRWhqdE1rN29pLXFNdVo0azNWUGxCZGY2WG5uUk9YWDBuNmVvSGhtbXJEXzMyTUxfNUVWaXBFQ0JXWW1IaWF2Vzl5QVF1eWpRQU5IamY0akMw?oc=5",
+        "source": "Chosunbiz",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "'김단비 18점 8R 10AS' 트리플더블급 활약, 강이슬도 더블더블... 우리은행, 선두 KB 잡고 0.5경기 차 맹추격",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBWbTBFWE1NOUk5NWR5RFB1QVZraFh0M0pwMzA4YXVUdDdMdXhaVXBlbS0zR3VEX2d1aHNkczI5Q1lSNE1PVHExTFg1bEJBNk1sUDhsTDdQNHUxR3B3MEZpLVZudG1TeC1MYXfSAW9BVV95cUxPNzFwdGlHdEt1OU1qODZ4SGx1dW1mUlAyd0pQengyV1p2SWxNVzN2RFZQTEZYVm82aE9ldVJnQVg4WTdaOXZOeFk5U3JUem05T1NjcEp0NnFPQXFKd1RLam5hUnA0UTRNd1dFNDE0R1U?oc=5",
+        "source": "머니투데이",
+        "date": "2027-01-01"
       }
     ]
   }
