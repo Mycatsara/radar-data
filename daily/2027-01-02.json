@@ -260,6 +260,266 @@
           "date": "2027-01-01"
         }
       ]
+    },
+    "동아일보": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "‘돌멩이’ 소환한 이 대통령, 김민석에 ‘항복선언’ 맡길 수 있을까",
+          "url": "https://weekly.khan.co.kr/article/202701011351001",
+          "source": "주간경향",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "`차는 발 뭉개주는 바위가 될 거다`…李 11년 전 쓴 `돌멩이` 글 보니",
+          "url": "https://www.imaeil.com/page/view/2027010112052788874",
+          "source": "매일신문",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "‘돌멩이가 나서달라’ 李 호소에도 ‘홍위병의 돌팔매’가 안 보인다",
+          "url": "https://www.chosun.com/politics/politics_general/2026/12/31/OD6TD3ABEJH7XMQLFFHOIHUCDA/",
+          "source": "조선일보",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "구해줘! 홈즈": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "‘구해줘! 홈즈’ 나왔던 그 집주인, 대구서 52억대 전세사기 의혹",
+          "url": "https://weekly.chosun.com/news/articleView.html?idxno=61234",
+          "source": "주간조선",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "예능 출연 임대인, 52억대 전세사기 고소 당해…피해자 90%가 청년",
+          "url": "https://www.donga.com/news/Society/article/all/20261230/135293611/1",
+          "source": "동아일보",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "‘방송 출연’ 공인중개사 전세사기 의혹…특별법 보호도 못 받아",
+          "url": "https://news.kbs.co.kr/news/view.do?ncd=8752094",
+          "source": "KBS 뉴스",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "농협은행": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "[단독] “동료 599명이 한날한시 짐쌌습니다”…농협은행 희망퇴직 35% 늘어",
+          "url": "https://www.mk.co.kr/news/society/12246939",
+          "source": "매일경제",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "39세도 희망퇴직…은행권 이제 30대까지 짐 싼다",
+          "url": "https://biz.sbs.co.kr/article/20000355919",
+          "source": "SBS Biz",
+          "date": "2027-01-02"
+        },
+        {
+          "title": "‘연봉 1억’ 신의 직장에서 무슨 일이…NH농협은행 599명 “퇴사할게요”",
+          "url": "https://www.sedaily.com/article/20133315",
+          "source": "서울경제",
+          "date": "2027-01-02"
+        }
+      ]
+    },
+    "비발디 파크": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "\"이런 경험은 처음\"…외국서도 소문 자자한 한국 겨울 명소",
+          "url": "https://www.hankyung.com/article/202612298560i",
+          "source": "한국경제",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "아쉬움과 설렘 교차하는 밤…호텔가 송구영신 ①안다즈 서울 강남",
+          "url": "https://www.newsis.com/view/NISX20261231_0003930970",
+          "source": "뉴시스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "비발디파크, 오늘 밤 10시 30분 카운트다운쇼…이수지 진행",
+          "url": "https://www.diarypoint.com/news/articleView.html?idxno=9077",
+          "source": "https://www.diarypoint.com/",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "우주소녀": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "발매 7년 지났는데 또 1위…새해 첫날마다 소환되는 이 노래",
+          "url": "https://www.koreadaily.com/article/20261231223546067",
+          "source": "미주중앙일보",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "새해마다 역주행 '이루리'…우주소녀 \"바라는 일 모두 이루시길\"",
+          "url": "https://www.yna.co.kr/view/AKR20270101035400005",
+          "source": "연합뉴스",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "‘이루리’ 또 새해 첫 곡 1위…우주소녀, 7년째 1월 1일 차트 접수",
+          "url": "http://www.jemin.com/news/articleView.html?idxno=856812",
+          "source": "제���일보",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "드레스": {
+      "count": 1,
+      "maxTraffic": 1000,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "연말 시상식에서 가장 빛났던 드레스의 주인공은 누구?",
+          "url": "https://www.wkorea.com/2027/01/01/%EC%97%B0%EB%A7%90-%EC%8B%9C%EC%83%81%EC%8B%9D%EC%97%90%EC%84%9C-%EA%B0%80%EC%9E%A5-%EB%B9%9B%EB%82%AC%EB%8D%98-%EB%93%9C%EB%A0%88%EC%8A%A4%EC%9D%98-%EC%A3%BC%EC%9D%B8%EA%B3%B5%EC%9D%80-%EB%88%84/",
+          "source": "W Korea",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "'10살 연하♥' 공효진, 등 훤히 드러낸 과감한 드레스…고혹적인 아우라",
+          "url": "https://biz.chosun.com/entertainment/tv/2027/01/01/HE4WKZBVMNTDQYTCHE2TCZRQMQ/",
+          "source": "Chosunbiz",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "공효진 뒷태 공개 “올해 마무리”…MBC 최우수상 들고 인사",
+          "url": "https://www.jnilbo.com/news/articleView.html?idxno=90000101896",
+          "source": "전남일보|진일보",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "전기 자동차": {
+      "count": 1,
+      "maxTraffic": 2000,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "[모빌리티 ON] KGM, '렉스턴 PHEV' 팝업스토어 운영 外 : 네이버 블로그",
+          "url": "https://blog.naver.com/PostView.naver?blogId=dealsite&logNo=224539098087&redirect=Dlog",
+          "source": "Naver Blog",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "\"깡통도 최곤데\" 씨라이언6·엘렉트라E7·렉스턴PHEV…기본트림 비교분석",
+          "url": "https://v.daum.net/v/0Q0HhP9UOy",
+          "source": "Daum",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "브랜드는 한국차, 뼈대·배터리는 중국산… 부품도 ‘메이드 인 차이나’ 의존 높아져",
+          "url": "https://www.chosun.com/economy/industry-company/2026/12/25/NMNFLZWFXVEPTOXEDC4T54RBIM/",
+          "source": "조선일보",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "사기": {
+      "count": 1,
+      "maxTraffic": 500,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "캄보디아서 北 25세 남성 구금…12억 달러 비트코인 세탁 혐의",
+          "url": "https://www.munhwa.com/article/11642743",
+          "source": "문화일보",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "20대 北남성 ‘동강력’, 1조6천억 자금세탁 혐의…캄보디아서 구속",
+          "url": "https://www.kyeonggi.com/article/20261231580011",
+          "source": "경기일보",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "’온라인 사기’ 북한 국적 20대 구속…“비트코인 1.6조 원 거래“",
+          "url": "https://www.yonhapnewstv.co.kr/news/AKR20261231131613AD3",
+          "source": "연합뉴스TV",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "광주시": {
+      "count": 1,
+      "maxTraffic": 200,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "경기 광주시, 경기도 특별조정교부금 152억원 확보…현안 사업 29건 추진",
+          "url": "https://www.kyeonggi.com/article/20261231580223",
+          "source": "경기일보",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "양주시, 2026년 특별조정교부금 113억 원 확보",
+          "url": "http://www.nbnnews.co.kr/news/articleView.html?idxno=1082111",
+          "source": "내외뉴스통신",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "양주시, 경기도 특별조정교부금 113억 확보…도로·생활SOC 개선에 투입",
+          "url": "https://www.sedaily.com/article/20133184",
+          "source": "서울경제",
+          "date": "2027-01-01"
+        }
+      ]
+    },
+    "야구선수": {
+      "count": 1,
+      "maxTraffic": 100,
+      "firstSeen": "2027-01-02T10:28:00+09:00",
+      "lastSeen": "2027-01-02T10:28:00+09:00",
+      "news": [
+        {
+          "title": "\"야구 선수들의 무덤\" KBO 출신도 비극…대체 몇 명의 목숨 앗아갔나, 도미니카共 '죽음의 도로'",
+          "url": "https://biz.chosun.com/sports/baseball/2027/01/01/GZSDONBWMZSDGMJUMEYWIOJXGU/",
+          "source": "Chosunbiz",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "‘156㎞ 유망주’ 마이애미 페드로 몬테로, 오토바이 사고로 사망…향년 19세",
+          "url": "https://sports.donga.com/sports/article/all/20261228/135274876/1",
+          "source": "스포츠동아",
+          "date": "2027-01-01"
+        },
+        {
+          "title": "‘야구계 충격 비보’ 하루에 2건이나, 그것도 같은 팀에서…베네수엘라 출신 前 유망주 투수, 교통사고로 사망 ‘향년 22세’",
+          "url": "https://www.sportalkorea.com/news/articleView.html?idxno=2025052909553818875",
+          "source": "스포탈코리아",
+          "date": "2027-01-01"
+        }
+      ]
     }
   },
   "sections": {
@@ -1348,6 +1608,84 @@
         "title": "역대급으로 재미 없던 한국시리즈?…어쩌죠, 삼성 야구는 좀 더 재미없어질 예정입니다만",
         "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5zWExkVTEzNXg1WkhNVWJTb1ZQOXIyVVlRTDVnZm9KSDd4X0FqSUw1enp5cDVOSTY1U0JER3dFemRQU1RpelpwblYxS29ud2pKRVVtRGJ0bmpKN1pGOW9QSDRHUQ?oc=5",
         "source": "MHN스포츠",
+        "date": "2026-12-31"
+      },
+      {
+        "title": "스완지 엄지성, 새해 첫 경기서 리그 8호 골…5경기 연속 공격포인트",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE80bnZwSTNiZk9rNnpLdFFYVzJhTGtMd0ZvZFdSSW1PWEdaTGY4V1NxT1JuOE8zTkdaenRQa3pxTjltRkhlSmU0ckNIRlY4S194dnVYS29EQmt3REkxYkZCRzNRMkNyd00?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "[핌in장충] '권민지 대신 유서연' GS칼텍스 이영택 감독 \"결과적으로 내 판단이 틀렸다\"",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBRNVptb3BtYTc2cTIwMnZEMmcyeW4zQlRlOUZaaU52M2JCLXlOR3pYUXBFLU5PZndjT2dyV202OHloNEJrX2d1UVJlYkp4Q3h3Tmhpd0VWcjBxeEEw?oc=5",
+        "source": "뉴스핌",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "'대한항공 2위 탈환·SOOP 창단 첫 연승'…새해 첫날 V리그 뒤흔든 반전 드라마",
+        "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9sdC1fdmFZSU00SjNMREJMSEZJcDJjcE84dTMtWnA5Q3hzZmR6TnEyaHVJUVZlOVdHNVVzZkhmVkVBWlgwbU1GUE1sblRUa1pnQnc?oc=5",
+        "source": "노컷뉴스",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "'미쳤다!' 6경기 6골 대폭발! 김민수 몸값 422억, 레인저스 역대 최고 이적료 가능…관건은 유럽 무대에서도 골 넣을 수 있을까",
+        "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE50eVI0a3pVTF9jZ2tvTkp1cmEtalBJc0N0XzRQcDFvakVjYnZDeExtdFdLSDY3WjVDZXA2M3RZX1JCd1VrVDNRaGNfbWduSEpQd0xScU9qUnkweVZrZGpkVDRyWElYT3NGN0HSAW9BVV95cUxQSGdFajMzQ0xJSmFMd1A4d0RiOFR5a3o0QllEMHBEdklTZmxqUV9hZmwyeVpKMTZoS3FaWG1TdDV2M0pOb0hKU2RnbUphb1Vka3JubUM3c1RXbUE3aVZtaVgzaXI2aFV1YmFrdGRPUk0?oc=5",
+        "source": "머니투데이",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "‘원투펀치 더블더블’ 우리은행, 박지수 결장한 KB스타즈 격파…1위 싸움 재점화",
+        "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBYelkyU0FTVVUxZHBCUFZSOUtFcHpydTdLem11R19kTTZuQkZ4OVBxVXBOMEtpWlBrZ0ZEd0wtaEFRNTYwTXhqcmtBMERGX3lzX2padmtic2ljT09qdndsdTh3TXRveldESDg0MjdnN2thakJFempr?oc=5",
+        "source": "점프볼",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "여성 당구 인구 3.5%로 증가…LPBA 2030 선수도 90명",
+        "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTFAxYWxMbEJKSGFmbDdSRGd3YmdKSVhSRnA4Y1dJMExwVWhPOV95Q2xEM2JaeXYyZXplZW43cTNIMWFIRHY4UWk3b2diWQ?oc=5",
+        "source": "재경일보",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "FC서울, 공격수 이건희 영입…최전방 자원 보강",
+        "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBSdDdvS1VJaThRUnZnZjNPSTR0TlhxQzZ4S3dkWE53RzYzQ1JPRlZXRE5lTGJ0YVhQeTEyeXEtYm9JcGktWGpULXNGNlVKU19mVWN0SlRaWl85bDh1UlJSZWRZZ1hvZE0?oc=5",
+        "source": "연합뉴스TV",
+        "date": "2027-01-02"
+      },
+      {
+        "title": "감독 경질 논란 광주FC, 새해 첫날 선수 결별 발표로도 '잡음'",
+        "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9uUjY5anlIa1liT2wzQkluU1VObmxFVUNwcHZvczQxZkY1S2k1NzZuSVkydlh5eUhNVGlDalIxcGdSUUkyN2l5UWlSdjk0RDNBRm1VZlpuSVZQMnJyNm9J?oc=5",
+        "source": "뉴스1",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "프로야구 역대급 FA의 그늘…해 넘긴 B등급 6인의 초조한 새해",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE15ZXlDcjNqa1JCVTJWWlVTQ0l6VlRMdUlOQ3JHNzYzb2lUS2FYVF9MdHcybW5ReTE2dzVQbElhMks5WnhTQnpoWUxfNWlNM3FTUW9mS2xCZWR1SWM?oc=5",
+        "source": "연합뉴스",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "\"팬들의 응원에 외롭지 않다\"…'NBA 도전' 이현중의 진심 어린 새해 인사",
+        "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5zSnByVjI3SkhlaVpqLXRSUUJ0Tmp3eGduNlNkcUVwQ2J1VzVqN1E5UW9PenI2dFhmUzdlVGRwWjBNbmpTSnJMeEZ4ZmxCYUVRRHd1eF9mSEl3X0FM?oc=5",
+        "source": "뉴스핌",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "10년 만에 나란히 우승 놓친 '현대가'…벤투·포포비치로 명예 회복 도전",
+        "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5KVzU1VFdyQ291UE5zU2RueHYxRWdla0ZwejNiZzV2dkN0MHJZR2dGdlBMTVh4YlZseExBR3hsRi1oU1JnNUZGWlUyUkNPLTNWMDFYTQ?oc=5",
+        "source": "뉴스1",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "'유격수 전향' 김도영, 장종훈 이어 역대 두 번째·이대호 이어 역대 네 번째 대기록 도전",
+        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE83TEo3TnRPRkVqemhBMlIzTFVWRFRyaEJsSjhIM1poTndwUS1ZRzhUa2VkUUxtUjY3b0hLd1E5QWRwOHA3ZXBFZXZGektRencweXJuSjFZRVNGZ0E?oc=5",
+        "source": "일간스포츠",
+        "date": "2027-01-01"
+      },
+      {
+        "title": "고교야구서 의대 합격자 탄생… 대구북구SC, 韓 클럽 스포츠 새 이정표",
+        "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFA5QnFPZDJtb3o0eHZJdFc1UGwxaW9sTWZSQ2tGbzFTQW96T0JZemREdHdBRUZKWlJyOGRLbmFNWkpKZXJaM21ZbmtEMm0yNkpjWnNYUUhLMWpDSXJUNXBvc2lwNUwtT1ExZE1Z0gFvQVVfeXFMTWI2b0xxX1FEZzhYSWlOREJqQWlSZVdkNnN4eEFCOVZSRjJwTExTZFlFbHNCZVhJMFJ0bzZsWFQ3a1J4NWxNSWVTX2JYS3F3NzBYRGhxdVowcENGZnJvdW55QTI0a05WTHRUS3AyTlE4?oc=5",
+        "source": "한스경제",
         "date": "2026-12-31"
       }
     ]
